@@ -4,7 +4,7 @@ import { useEffect, useRef } from "react";
 import Image from "next/image";
 import * as THREE from "three";
 
-const ICON_SRC = "/images/logo-icon.png";
+const ICON_SRC = "/images/logo-icon-512.png";
 const ICON_RATIO = 675 / 768; // width / height of the source cutout
 
 export default function HeroBadge3D() {

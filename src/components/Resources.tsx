@@ -13,7 +13,7 @@ const DOC_HREFS = [
 const CARD_IMAGES = [
   "/images/stock/wheat-golden-hour.jpg",
   "/images/stock/paulownia-plantation.jpg",
-  "/images/stock/reforestation-planting.png",
+  "/images/stock/reforestation-planting.webp",
 ];
 
 export default function Resources() {
