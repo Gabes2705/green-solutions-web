@@ -64,6 +64,7 @@ const NODES = [
   { lat: 20.3, lng: -10.4, label: "Mauritanie" },
   { lat: -20.3, lng: 57.55, label: "Maurice" },
   { lat: -3.0, lng: 23.5, label: "République démocratique du Congo" },
+  { lat: -6.4, lng: 34.9, label: "Tanzanie" },
 ];
 
 type Point = { x: number; y: number };
@@ -210,7 +211,7 @@ export default function WorldNetwork({
         viewBox="0 0 800 400"
         className="world-network-svg"
         role="img"
-        aria-label={ariaLabel || "Carte du réseau Green Solutions dans 51 pays"}
+        aria-label={ariaLabel || "Carte du réseau Green Solutions dans 52 pays"}
       >
         <defs>
           <linearGradient id="route-gradient" x1="0%" y1="0%" x2="100%" y2="0%">
