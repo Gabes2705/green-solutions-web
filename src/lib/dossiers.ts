@@ -9876,6 +9876,129 @@ export const DOSSIERS: Record<string, Dossier> = {
       "contact": "contact@green-solutions-group.com · Green Solutions Groupe AIM SA, 46, route de la Condémine, 1475 Forel, Switzerland"
     }
   },
+  "tanzanie": {
+    "slug": "tanzanie",
+    "locale": "fr-TZ",
+    "langue": "fr",
+    "pdf": null,
+    "telechargements": [
+      {
+        "langue": "fr",
+        "href": "/documents/countries/dossiers/tanzanie-fr.pdf"
+      },
+      {
+        "langue": "en",
+        "href": "/documents/countries/dossiers/tanzanie-en.pdf"
+      }
+    ],
+    "photos": 5,
+    "credits": [
+      {
+        "titre": "Tanzanian Rice Fields (12757047374).jpg",
+        "auteur": "USAID in Africa",
+        "licence": "Public domain",
+        "source": "commons"
+      },
+      {
+        "titre": "Woman watering crops, Tanzania.jpg",
+        "auteur": "USAID",
+        "licence": "Public domain",
+        "source": "commons"
+      },
+      {
+        "titre": "Tea plantations in Luewa District, Njombe Region, Tanzania.JPG",
+        "auteur": "Gumtau",
+        "licence": "CC BY-SA 4.0",
+        "source": "commons"
+      },
+      {
+        "titre": "Usumbara Mtns, Tanzania (24894196181).jpg",
+        "auteur": "Rod Waddington",
+        "licence": "CC BY-SA 2.0",
+        "source": "commons"
+      },
+      {
+        "titre": "Tanzanian Rice Farmer.JPG",
+        "auteur": "FelicityFeinman",
+        "licence": "CC BY-SA 4.0",
+        "source": "commons"
+      }
+    ],
+    "cover": {
+      "eyebrow": "DOSSIER PAYS",
+      "title": "Tanzanie",
+      "officiel": "RÉPUBLIQUE-UNIE DE TANZANIE",
+      "lieu": "Dodoma",
+      "subtitle": "Eau, climat, engrais et cultures : Étude nationale et étude de chacune des 31 régions.\nBénéfices potentiels de nos produits et échanges extérieurs."
+    },
+    "chiffres": {
+      "kicker": "LA TANZANIE EN CHIFFRES",
+      "title": "Une agriculture de pluie",
+      "items": [
+        {
+          "value": "363 500 ha",
+          "label": "équipés pour l'irrigation en 2024 (FAOSTAT)"
+        },
+        {
+          "value": "5,74 M ha",
+          "label": "de maïs récoltés en 2024, la première culture (FAOSTAT)"
+        },
+        {
+          "value": "70,55 M",
+          "label": "d'habitants en 2025 (Banque mondiale)"
+        },
+        {
+          "value": "31",
+          "label": "régions étudiées une à une, dont 5 à Zanzibar"
+        }
+      ],
+      "note": "Au nord, sur la côte et à Zanzibar, il y a deux saisons des pluies ; au centre, au sud et à l'ouest, une seule saison va de novembre à avril. Presque toutes les récoltes dépendent de la pluie."
+    },
+    "contrainte": null,
+    "stress": {
+      "kicker": "SÉCHERESSE ET STRESS HYDRIQUE",
+      "title": "La pression augmente, mais le risque se lit localement",
+      "type": "bar",
+      "series": [
+        {
+          "name": "Indice mondial du nombre et de la durée des sécheresses",
+          "labels": [
+            "1980–1999",
+            "Depuis 2000"
+          ],
+          "values": [
+            100,
+            129
+          ]
+        }
+      ],
+      "reading": {
+        "head": "Deux indicateurs, pas un raccourci",
+        "body": "À l’échelle mondiale, le nombre et la durée des sécheresses ont augmenté de 29 % depuis 2000 par rapport aux deux décennies précédentes.\n\nLe stress hydrique mesure autre chose : les prélèvements rapportés aux ressources renouvelables disponibles après les besoins environnementaux. Ce signal mondial n’est donc pas une prévision nationale ; il doit être confronté aux pluies, aux nappes, aux saisons et aux usages locaux."
+      }
+    },
+    "usages": null,
+    "economie": null,
+    "productions": null,
+    "filieres": [],
+    "solutions": null,
+    "economies": null,
+    "regions": null,
+    "deploiement": null,
+    "risques": null,
+    "sources": [
+      "Banque mondiale (WDI) et FAO (FAOSTAT) : Population, eau, terres, cultures, engrais et commerce.",
+      "NASA POWER et PVGIS : Climat de chacune des 31 régions.",
+      "Commission nationale de l'irrigation (plan stratégique 2026/27-2030/31), WITS (CNUCED TRAINS), PwC, Fertilizers Act de 2009 et Fertilizers Regulations de 2026.",
+      "UNCCD, Drought in Numbers 2022 : nombre et durée des sécheresses, +29 % depuis 2000 par rapport à 1980–1999.",
+      "ONU-Eau / FAO AQUASTAT, indicateur ODD 6.4.2 : définition et seuils du stress hydrique."
+    ],
+    "closing": {
+      "title": "Un projet adapté à votre exploitation",
+      "body": "Indiquez la culture, le type de sol, le système d'irrigation et l'objectif du projet. Green Solutions propose un protocole comparatif et les indicateurs qui guideront la décision.",
+      "contact": "contact@green-solutions-group.com · Green Solutions Groupe AIM SA, 46, route de la Condémine, 1475 Forel, Suisse"
+    }
+  },
   "togo": {
     "slug": "togo",
     "locale": "fr-TG",
