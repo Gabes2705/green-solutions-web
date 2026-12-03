@@ -59,6 +59,7 @@ const ISO = {
   mauritanie: "MR",
   rdc: "CD",
   congo: "CG",
+  tanzanie: "TZ",
 };
 
 const LANGUES = ["fr", "en", "es", "pt", "ar", "zh", "id", "de", "it", "el", "tr", "pl", "hr"];

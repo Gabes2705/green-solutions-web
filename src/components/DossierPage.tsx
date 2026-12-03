@@ -403,6 +403,7 @@ const RESUMES: Record<string, string[]> = {
   mauritanie: ["fr", "en"],
   rdc: ["fr", "en"],
   congo: ["fr", "en"],
+  tanzanie: ["fr", "en"],
 };
 
 /* Page en arabe, mais dossier complet en anglais : le dossier s'affiche dans sa langue, de gauche à droite. */

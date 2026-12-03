@@ -41,6 +41,7 @@ export const DOSSIER_LANGS: Record<string, string> = {
   "rdc": "fr",
   "senegal": "fr",
   "soudan-sud": "en",
+  "tanzanie": "fr",
   "togo": "fr",
   "turquie": "tr",
   "usa": "en"

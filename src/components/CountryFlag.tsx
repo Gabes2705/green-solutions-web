@@ -414,6 +414,7 @@ const OFFICIELS = new Set([
   "oman",
   "ethiopie",
   "djibouti",
+  "tanzanie",
 ]);
 
 export default function CountryFlag({ id }: { id: string }) {
