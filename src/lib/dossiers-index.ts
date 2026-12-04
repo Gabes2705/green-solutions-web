@@ -31,6 +31,7 @@ export const DOSSIER_LANGS: Record<string, string> = {
   "guadeloupe": "fr",
   "jordanie": "ar",
   "liban": "fr",
+  "libye": "ar",
   "madagascar": "fr",
   "maroc": "fr",
   "martinique": "fr",

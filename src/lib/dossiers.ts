@@ -7274,6 +7274,133 @@ export const DOSSIERS: Record<string, Dossier> = {
       "contact": "contact@green-solutions-group.com · Green Solutions Groupe AIM SA, 46, route de la Condémine, 1475 Forel, Suisse"
     }
   },
+  "libye": {
+    "slug": "libye",
+    "locale": "ar-LY",
+    "langue": "ar",
+    "pdf": null,
+    "telechargements": [
+      {
+        "langue": "ar",
+        "href": "/documents/countries/dossiers/libye-ar.pdf"
+      },
+      {
+        "langue": "en",
+        "href": "/documents/countries/dossiers/libye-en.pdf"
+      },
+      {
+        "langue": "fr",
+        "href": "/documents/countries/dossiers/libye-fr.pdf"
+      }
+    ],
+    "photos": 5,
+    "credits": [
+      {
+        "titre": "آلة الحصاد بجانب آلة الري المحوري.jpg",
+        "auteur": "مصطفي حمد بومخاطرة",
+        "licence": "CC BY-SA 4.0",
+        "source": "commons"
+      },
+      {
+        "titre": "مزارع فيوت منطقة غات ليبيا.jpg",
+        "auteur": "AbdAlrhman Abdulrasol",
+        "licence": "CC BY-SA 4.0",
+        "source": "commons"
+      },
+      {
+        "titre": "Old Farm Marij.jpg",
+        "auteur": "Amanyalbadry",
+        "licence": "CC BY-SA 4.0",
+        "source": "commons"
+      },
+      {
+        "titre": "Green Mountain, Libya.jpg",
+        "auteur": "Syed Wali Peeran",
+        "licence": "CC BY-SA 4.0",
+        "source": "commons"
+      },
+      {
+        "titre": "سنابل القمح في الحقول الزراعية بمدينة الكفرة.jpg",
+        "auteur": "مصطفي حمد بومخاطرة",
+        "licence": "CC BY-SA 4.0",
+        "source": "commons"
+      }
+    ],
+    "cover": {
+      "eyebrow": "ملف بلد",
+      "title": "ليبيا",
+      "officiel": "دولة ليبيا",
+      "lieu": "طرابلس",
+      "subtitle": "المياه والمناخ والأسمدة والمحاصيل: دراسة وطنية ودراسة لكل شعبية من الشعبيات الاثنتين والعشرين.\nالفوائد المحتملة لمنتجاتنا والتجارة الخارجية."
+    },
+    "chiffres": {
+      "kicker": "ليبيا بالأرقام",
+      "title": "زراعة تعتمد على الري",
+      "items": [
+        {
+          "value": "400,000 هكتار",
+          "label": "مجهزة للري في 2024 (FAOSTAT)"
+        },
+        {
+          "value": "83.2%",
+          "label": "من سحب المياه يذهب إلى الزراعة (البنك الدولي، 2022)"
+        },
+        {
+          "value": "752 مليون م³",
+          "label": "من مياه الري يمكن توفيرها سنويًا في السيناريو المركزي"
+        },
+        {
+          "value": "22",
+          "label": "شعبية دُرست واحدة تلو الأخرى، كل منها من خلال مركزها"
+        }
+      ],
+      "note": "تهطل الأمطار على الساحل من أكتوبر إلى مارس، ويكاد الجنوب لا يتلقى أي مطر. تأتي مياه الري كلها تقريبًا من المياه الجوفية التي ينقلها النهر الصناعي العظيم."
+    },
+    "contrainte": null,
+    "stress": {
+      "kicker": "الجفاف والإجهاد المائي",
+      "title": "الضغط يتزايد، لكن المخاطر تبقى محلية",
+      "type": "bar",
+      "series": [
+        {
+          "name": "مؤشر عالمي لعدد فترات الجفاف ومدتها",
+          "labels": [
+            "1980–1999",
+            "منذ 2000"
+          ],
+          "values": [
+            100,
+            129
+          ]
+        }
+      ],
+      "reading": {
+        "head": "مؤشران مختلفان",
+        "body": "عالمياً، ارتفع عدد فترات الجفاف ومدتها بنسبة 29٪ منذ عام 2000 مقارنة بالعقدين السابقين.\n\nأما الإجهاد المائي فيقيس نسبة السحب إلى الموارد المتجددة المتاحة بعد الاحتياجات البيئية. لذلك لا تمثل هذه الإشارة العالمية توقعاً خاصاً بالدولة، بل يجب قراءتها مع الأمطار والمياه الجوفية والمواسم والاستخدامات المحلية."
+      }
+    },
+    "usages": null,
+    "economie": null,
+    "productions": null,
+    "filieres": [],
+    "solutions": null,
+    "economies": null,
+    "regions": null,
+    "deploiement": null,
+    "risques": null,
+    "sources": [
+      "البنك الدولي (WDI) ومنظمة الأغذية والزراعة (FAOSTAT، AQUASTAT): السكان والمياه والأراضي والمحاصيل والأسمدة والتجارة.",
+      "NASA POWER وPVGIS: مناخ كل شعبية من الشعبيات الاثنتين والعشرين.",
+      "WITS (CNUCED TRAINS) وPwC: الرسوم الجمركية والضرائب؛ قرار وزير الزراعة رقم 94 لسنة 2012 بشأن المبيدات.",
+      "اتفاقية الأمم المتحدة لمكافحة التصحر، الجفاف بالأرقام 2022: ارتفاع عدد فترات الجفاف ومدتها 29٪ منذ 2000 مقارنة بـ1980–1999.",
+      "الأمم المتحدة للمياه / أكواستات الفاو، مؤشر الهدف 6.4.2: تعريف الإجهاد المائي وحدوده."
+    ],
+    "closing": {
+      "title": "مشروع يناسب مزرعتك",
+      "body": "حدّد المحصول ونوع التربة ونظام الري وهدف المشروع. تقترح Green Solutions بروتوكولًا مقارنًا والمؤشرات التي ستوجّه القرار.",
+      "contact": "contact@green-solutions-group.com · Green Solutions Groupe AIM SA, 46, route de la Condémine, 1475 Forel, Switzerland"
+    }
+  },
   "madagascar": {
     "slug": "madagascar",
     "locale": "fr-MG",
