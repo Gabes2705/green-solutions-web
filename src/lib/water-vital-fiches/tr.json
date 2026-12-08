@@ -1,0 +1,453 @@
+{
+  "title": "Water Vital® bilgi kartları",
+  "categories": {
+    "science": "Suyun bilimi",
+    "agriculture": "Tarım",
+    "elevage": "Hayvancılık",
+    "piscines": "Yüzme havuzları"
+  },
+  "cta": "Bilgi talep edin",
+  "fiches": [
+    {
+      "id": "structure",
+      "cat": "science",
+      "title": "Suyun yapısı",
+      "sections": [
+        {
+          "items": [
+            { "img": "structure-robinet", "h": "Musluk suyu", "p": "İçilebilir ancak biyolojik olarak ölü bir su." },
+            { "img": "structure-source", "h": "Kaynak suyu", "p": "Doğal olarak canlı bir su." },
+            { "img": "structure-revitalisee", "h": "Yeniden canlandırılmış su", "p": "Yeniden canlandırılmış canlı bir su." }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "resonance",
+      "cat": "science",
+      "title": "Moleküler rezonans ve su teknolojisi",
+      "subtitle": "Suyun doğal yapısını destekleyen fiziksel bir şartlandırma yaklaşımı",
+      "photos": [{ "img": "resonance", "alt": "İki Water Vital® cihazı: Depo modeli ve hat içi model." }],
+      "caption": "Cihaz görselleri temsilidir.",
+      "sections": [
+        {
+          "h": "Moleküler rezonans nedir ve Water Vital® nasıl çalışır?",
+          "text": "Moleküler rezonans, bir molekülün kendi doğal titreşim frekansındaki bir enerjiyle etkileşime girerek daha düzenli ve kararlı bir duruma geçtiği fiziksel bir olgudur. Water Vital®, su moleküllerinin (H₂O) doğal titreşim davranışını desteklemek üzere özel olarak tasarlanmış bir fiziksel etkileşim ortamı kullanır."
+        },
+        {
+          "h": "1. Su molekülünün (H₂O) titreşim hareketleri",
+          "text": "Su molekülünün birkaç doğal titreşim modu vardır.",
+          "items": [
+            { "h": "Simetrik gerilme", "p": "O–H bağlarının aynı anda kısalması." },
+            { "h": "Asimetrik gerilme", "p": "Bir O–H bağı uzarken diğerinin kısalması." },
+            { "h": "Bükülme titreşimi", "p": "H–O–H bağ açısının değişmesi." }
+          ]
+        },
+        {
+          "h": "2. Dinamik hidrojen bağları",
+          "text": "Su molekülleri, sürekli oluşup kopan hidrojen bağlarıyla birbirine bağlanır ve dinamik, esnek bir ağ oluşturur."
+        },
+        {
+          "h": "3. Rezonans ve enerji aktarımı",
+          "text": "Bir molekül kendi doğal titreşim frekansına karşılık gelen bir enerjiyle etkileşime girdiğinde, bu enerji komşu moleküllere aktarılabilir. Bu olguya rezonans yoluyla enerji aktarımı denir."
+        },
+        {
+          "h": "Water Vital® teknolojisinin önerilen çalışma prensibi",
+          "steps": [
+            "Doğal su: H₂O molekülleri ve çözünmüş mineraller.",
+            "Water Vital®: Fiziksel etkileşim ve rezonans hipotezi.",
+            "Moleküller arası etkileşim: Hidrojen bağları ve su-mineral etkileşimleri üzerinde olası etkiler.",
+            "Hedef, fiziksel olarak şartlandırılmış bir su: Kimyasal madde eklemeden suyun kullanımını ve performansını iyileştirmek."
+          ]
+        },
+        {
+          "h": "Sonuçlar: Olası faydalar",
+          "list": [
+            "Kireç oluşumunun azalması.",
+            "Besin maddesi alımının desteklenmesi (tarım).",
+            "Daha iyi su tüketimi ve daha iyi sindirim (hayvancılık).",
+            "Tortu ve birikintilerin azalması (sanayi).",
+            "Atık su parametrelerinin iyileşmesi.",
+            "Yüzme havuzlarının ve evsel su şebekelerinin kalitesinin desteklenmesi."
+          ]
+        },
+        {
+          "h": "Uygulama alanları",
+          "list": ["Hayvancılık", "Tarım", "Sanayi", "Oteller", "Atık sular", "Yüzme havuzları", "Konut ve villa", "Kaynak suyu ve içme suyu"]
+        },
+        {
+          "h": "Moleküler rezonans ve su yapısı üzerine başlıca bilimsel yayınlar",
+          "list": [
+            "S. Woutersen ve H. J. Bakker, Nature 402, 507–509 (1999). DOI: 10.1038/990058. Sıvı suda titreşimsel rezonans yoluyla enerji aktarımı.",
+            "M. L. Cowan et al., R. J. D. Miller, Nature 434, 199–202 (2005). DOI: 10.1038/nature03383. Hidrojen bağı ağının ultra hızlı dinamiği ve enerjinin yeniden dağılımı."
+          ]
+        }
+      ],
+      "note": {
+        "label": "Önemli not:",
+        "text": "Bu çalışmalar Water Vital® teknolojisini doğrudan doğrulamamaktadır. Cihazın kendine özgü mekanizması ve su üzerindeki etkileri, kontrollü ölçümler ve deneysel denemelerle değerlendirilmelidir."
+      }
+    },
+    {
+      "id": "agrumes",
+      "cat": "agriculture",
+      "title": "Narenciye için Water Vital®",
+      "subtitle": "Su, kökler ve mineral beslenme üzerindeki olası etkiler",
+      "lede": "Water Vital® teknolojisinin su yönetimi, minerallerin elverişliliği ve narenciye üretimi üzerindeki etkilerinin bahçede değerlendirilmesine yönelik bir öneri.",
+      "photos": [{ "img": "agrumes", "alt": "Toprakta, su damlalarıyla birlikte bir portakal ağacının kökleri." }],
+      "caption": "Temsili görsel.",
+      "sections": [
+        {
+          "h": "Water Vital® teknolojisinin bahçede doğrulanması gereken olası etkileri",
+          "items": [
+            { "h": "1. Kök gelişimi", "p": "İnce köklerin büyümesini ve toprak hacminin keşfedilmesini değerlendirin." },
+            { "h": "2. Mineraller ve alım", "p": "Kök bölgesindeki mineral elementlerin çözünürlüğünü ve elverişliliğini, ardından yaprak analizleriyle bunların alımını değerlendirin." },
+            { "h": "3. Organik madde ve toprak", "p": "Organik maddenin alınabilir besin maddelerine mineralizasyonunu ve ağaçların tepkisini izleyin." },
+            { "h": "4. Sulama verimliliği", "p": "Uygulanan su hacmini, homojenliği ve metreküp başına üretimi karşılaştırın." },
+            { "h": "5. Verim ve kalibre", "p": "Pazarlanabilir verimi, meyvelerin kalibresini ve homojenliğini ölçün." },
+            { "h": "6. Narenciye kalitesi", "p": "°Brix, asitlik, meyve suyu oranı, renk ve kabuk durumunu analiz edin." }
+          ]
+        },
+        {
+          "h": "Etkiler nasıl doğrulanır",
+          "text": "Benzer koşullarda Water Vital® uygulanan ve uygulanmayan parselleri karşılaştırın. Su, gübre, verim ve kalite verilerini kaydedin. Mineralleri izlemek için toprağı, suyu ve yaprakları kontrol edin. Her değişikliği ayrı ayrı değerlendirin."
+        }
+      ],
+      "note": {
+        "label": "Önemli:",
+        "text": "Water Vital® teknolojisinin kendine özgü etkileri karşılaştırmalı denemelerle kanıtlanmalıdır. Analiz, izleme ve agronomik danışmanlık olmadan sulamayı veya gübrelemeyi azaltmayın. Bahçenin korunması temel önemini korur."
+      }
+    },
+    {
+      "id": "lavage",
+      "cat": "agriculture",
+      "title": "Water Vital®: Yıkama ve paketleme",
+      "subtitle": "Meyve, sebze ve yapraklı sebzelerde hijyen, tazelik ve raf ömrü",
+      "lede": "Maydanoz, marul, taze soğan ve diğer ürünlerin yıkama ve paketleme sırasında suyla temasının iyileştirilmesini değerlendirmek için yerinde deneme.",
+      "photos": [{ "img": "lavage", "alt": "Bir yıkama hattının püskürtme jetleri altında marul, maydanoz, taze soğan ve domatesler." }],
+      "caption": "Temsili görsel.",
+      "sections": [
+        {
+          "h": "Yerinde doğrulanması gereken olası faydalar",
+          "items": [
+            { "h": "1. Yüzey temizliği", "p": "Toprak, toz ve yüzey kalıntılarının giderilmesine yardımcı olmak için suyun yapraklar ve girintili çıkıntılı yüzeyler üzerinde homojen dağılımını destekleyin." },
+            { "h": "2. Yıkamada düzenlilik", "p": "Maydanoz, marul, taze soğan ve diğer hassas ürünlerin daha homojen ıslatılmasını ve durulanmasını hedefleyin." },
+            { "h": "3. Hatların korunması", "p": "Borular, tanklar ve memelerdeki tortuları, basınç kayıplarını ve temizlik sıklığını izleyin." },
+            { "h": "4. Canlılık ve tazelik", "p": "Solmayı ve ağırlık kaybını sınırlayarak canlılığın, sertliğin ve tazeliğin korunmasına yardımcı olabilir. Karşılaştırmayla doğrulanmalıdır." },
+            { "h": "5. Raf ömrü", "p": "Aynı soğuk zinciri koruyarak, homojen yıkama ve durulamanın kaliteye ve raf ömrüne katkısını ölçün." },
+            { "h": "6. Ölçülebilir verimlilik", "p": "Ton başına tüketilen suyu, işlem süresini, yeniden yıkamaları, kayıpları ve paketlemeye uygun miktarı kaydedin." }
+          ]
+        },
+        {
+          "h": "Sonuçlar nasıl doğrulanır?",
+          "text": "Aynı hasat partisini iki gruba ayırın. Birini Water Vital® ile şartlandırılmış suyla, diğerini her zamanki suyla yıkayın. Süre, sıcaklık, izin verilen dezenfektan, kurutma, paketleme ve soğuk zinciri aynı tutun. Temizliği, bulanıklığı, rengi, solmayı, ağırlık kaybını, bozulmayı ve raf ömrünü karşılaştırın."
+        }
+      ],
+      "note": {
+        "label": "Önemli:",
+        "text": "Water Vital® suyu fiziksel olarak şartlandırır; ne bir dezenfektan ne de bir sterilizasyon sistemidir. İçme suyunun, onaylı dezenfektanların, filtrasyonun, HACCP sisteminin, hijyenin veya soğuk zincirin yerini almaz. Sonuçları karşılaştırmalı denemeler ve laboratuvar analizleriyle doğrulayın."
+      }
+    },
+    {
+      "id": "bovins",
+      "cat": "elevage",
+      "title": "Besi sığırı işletmelerinde Water Vital®",
+      "subtitle": "İçme suyu yönetiminden büyümeye ve besi verimliliğine",
+      "lede": "Su tüketimi, sindirim, yemden yararlanma, canlı ağırlık artışı, amonyak, kokular ve su şebekesinin sahada değerlendirilmesine yönelik bir öneri.",
+      "photos": [{ "img": "bovins", "alt": "Paslanmaz çelik bir suluktan su içen besi sığırları." }],
+      "caption": "Temsili görsel.",
+      "sections": [
+        {
+          "h": "İşletmenizde doğrulanması gereken olası faydalar",
+          "items": [
+            { "h": "1. Su tüketimi", "p": "Sığırların günlük tükettiği su hacmini ve su içme düzenliliğini değerlendirin." },
+            { "h": "2. Sindirim ve yemden yararlanma", "p": "Temiz ve yeterli miktarda bulunan su, hidrasyonu, rumenin normal işleyişini ve kuru madde alımını destekler." },
+            { "h": "3. Büyüme ve canlı ağırlık artışı", "p": "Canlı ağırlığı, ortalama günlük canlı ağırlık artışını, vücut kondisyonunu ve besi döneminin süresini izleyin." },
+            { "h": "4. Yem verimliliği ve sağlık takibi", "p": "Kilogram canlı ağırlık artışı başına tüketilen yemi, sağlık sorunlarını, veteriner tedavilerini ve antibiyotik kullanımını karşılaştırın." },
+            { "h": "5. Amonyak ve kokular", "p": "Olası bir azalmayı değerlendirmek için ahırda ve dışkı alanlarında amonyak konsantrasyonunu ve koku yoğunluğunu ölçün." },
+            { "h": "6. Borular ve suluklar", "p": "Tortuları, debiyi, sulukların temizliğini, tıkanmaları ve temizlik sıklığını izleyin." }
+          ]
+        },
+        {
+          "h": "Sonuçlar nasıl doğrulanır?",
+          "text": "Irk, yaş, ağırlık, besleme ve barınma bakımından benzer iki grubu karşılaştırın. Gruplardan biri Water Vital® ile şartlandırılmış su, diğeri standart su alır. Su ve yem tüketimini, canlı ağırlığı, günlük artışı, yem verimliliğini, sağlık sorunlarını, amonyağı, kokuları ve şebekenin temizliğini kaydedin."
+        }
+      ],
+      "note": {
+        "label": "Önemli:",
+        "text": "Water Vital® fiziksel bir su şartlandırma teknolojisidir; bir dezenfektan veya veteriner ilacı değildir. Canlı ağırlık artışını, yem verimliliğinin iyileşmesini, amonyağın, kokuların veya patojenlerin ortadan kalkmasını ya da antibiyotik kullanımının kendiliğinden azalmasını garanti etmez. Su analizlerini, gübre yönetimini, havalandırmayı, hijyeni, beslemeyi, aşılamayı ve veteriner takibini sürdürün. Sonuçları karşılaştırmalı bir denemeyle doğrulayın."
+      }
+    },
+    {
+      "id": "chevres",
+      "cat": "elevage",
+      "title": "Süt keçisi işletmeleri için Water Vital®",
+      "subtitle": "Daha canlı su, daha sağlıklı keçiler, daha fazla süt, daha fazla kâr",
+      "lede": "Water Vital® suyun fiziksel yapısını yeniden düzenler; onu daha canlı, hafif ve biyolojik olarak aktif hâle getirir. Çiftliğinizdeki her damla, keçileriniz için bir sağlık ve verimlilik kaynağına dönüşür.",
+      "tags": ["Elektriksiz", "Kimyasalsız", "Bakım gerektirmez", "30 yıl kullanım ömrü", "5 yıl garanti"],
+      "photos": [
+        { "img": "chevres", "alt": "Bir suluktan su içen süt keçileri." },
+        { "img": "chevres-lait", "alt": "Bir sürünün önünde keçi sütü ve peyniri." }
+      ],
+      "sections": [
+        {
+          "list": [
+            "Su kalitesini iyileştirir.",
+            "Hayvan sağlığını destekler.",
+            "Verimliliği ve kârlılığı artırır.",
+            "Doğaya saygılı teknoloji."
+          ]
+        },
+        {
+          "h": "Süt keçisi işletmeleri için Water Vital® avantajları",
+          "items": [
+            { "h": "Sindirimi ve yemlerin emilimini iyileştirir", "p": "Yemlerden ve minerallerden daha iyi yararlanma." },
+            { "h": "Bağışıklık sistemini güçlendirir", "p": "Enfeksiyon sıklığını ve antibiyotik kullanımını azaltır." },
+            { "h": "Mastitis ve topallık sorunlarını azaltır", "p": "Daha sağlıklı bir ortam ve daha düşük veteriner maliyetleri." },
+            { "h": "Su tüketimini artırır", "p": "Daha iyi süt üretimini ve daha iyi kaliteyi destekler." },
+            { "h": "Süt verimini ve kalitesini artırır", "p": "Daha yüksek yağ ve protein oranlarıyla daha fazla süt." },
+            { "h": "Stresi azaltır ve refahı destekler", "p": "Daha sakin, daha sağlıklı ve daha verimli keçiler." },
+            { "h": "Gübre ve idrar kokularını azaltır", "p": "Amonyak oluşumunu büyük ölçüde sınırlar. Hayvanlar ve insanlar için daha temiz, daha serin ve daha konforlu bir ortam." },
+            { "h": "Besin maddelerinin emilimini ve kullanımını iyileştirir", "p": "Kalsiyum, magnezyum ve diğer minerallerin daha iyi emilimi." }
+          ]
+        },
+        {
+          "h": "İki model",
+          "items": [
+            { "h": "Depo modeli: Su deposunun içinde", "p": "Su deposunun içine dikey olarak yerleştirilir. Depodaki suyun tamamını yeniden düzenler ve etkisini her çıkış noktasına iletir." },
+            { "h": "Hat içi model: Ana boru hattı üzerinde", "p": "Ana su giriş borusu üzerine yatay olarak monte edilir. İçinden geçen suyu yeniden düzenler ve etkisi tüm sisteme yayılır." }
+          ]
+        },
+        {
+          "h": "Nasıl çalışır?",
+          "text": "Water Vital® su moleküllerini daha küçük ve daha homojen kümeler hâlinde yeniden düzenler. Water Vital® öncesi: Büyük, düzensiz ve az sayıda su kümesi. Water Vital® sonrası: Küçük, homojen ve çok sayıda su kümesi.",
+          "list": [
+            "Yüzey gerilimini azaltır (≈%18).",
+            "Küme boyutunu küçültür.",
+            "Hücreye nüfuzu hızlandırır.",
+            "Minerallerin çözünürlüğünü ve dağılımını artırır."
+          ]
+        },
+        {
+          "h": "Uygulama alanları",
+          "list": [
+            "Otomatik suluk sistemleri.",
+            "Su depoları.",
+            "Sağım sistemleri.",
+            "Oğlakların büyümesi.",
+            "Daha temiz ahırlar, daha az koku."
+          ]
+        },
+        {
+          "list": [
+            "Daha az kimyasal ve deterjan.",
+            "Hiçbir kimyasal veya bakteri gerekmez.",
+            "Basit, doğal ve çevre dostu.",
+            "30 yıl kullanım ömrü.",
+            "5 yıl garanti."
+          ]
+        }
+      ],
+      "closing": "Sağlıklı keçiler, daha fazla süt ve daha fazla kâr için canlı su!"
+    },
+    {
+      "id": "lapins",
+      "cat": "elevage",
+      "title": "Daha sağlıklı tavşanlar, daha kaliteli su, daha iyi sonuçlar!",
+      "subtitle": "Water Vital®: Tavşan yetiştiriciliği için doğal, mineral ve anyonik teknoloji",
+      "lede": "Water Vital® içme suyunun kalitesini doğal olarak iyileştirir, sindirimi iyileştirir, bağışıklığı güçlendirir ve daha iyi verimlilik ve hayvan refahı için daha temiz, daha sağlıklı bir ortam oluşturur.",
+      "tags": ["Doğal", "Kimyasalsız", "Sürdürülebilir", "Çevre dostu", "Hat içi tip", "Depo tipi", "5 yıl garanti"],
+      "photos": [{ "img": "lapins", "alt": "Bir işletmede saman üzerinde beyaz tavşanlar." }],
+      "sections": [
+        {
+          "h": "Tavşan işletmeleri için avantajlar",
+          "items": [
+            { "h": "Daha kaliteli içme suyu", "p": "Yüzey gerilimini azaltır ve tadı iyileştirir. Tavşanlar daha fazla su içer ve daha iyi hidrate kalır." },
+            { "h": "Daha iyi sindirim ve yem verimliliği", "p": "Besin maddelerinin emilimini ve yem dönüşümünü iyileştirir. Sindirim bozukluklarını azaltır." },
+            { "h": "Güçlenmiş bağışıklık", "p": "Bağışıklık sistemini güçlendirir ve hastalık riskini azaltır. Antibiyotik kullanımını azaltır." },
+            { "h": "Kokuları ve amonyağı azaltır", "p": "Dışkıda amonyak oluşumunu azaltır. Daha temiz hava, daha iyi ortam." },
+            { "h": "Daha temiz ve daha kuru altlık", "p": "Daha kuru altlıklar, daha az ayak sorunu. Daha iyi hijyen." }
+          ]
+        },
+        {
+          "h": "Uygulama alanları",
+          "items": [
+            { "h": "İçme suyu hatları", "p": "Hatlar boyunca daha temiz ve daha akışkan su." },
+            { "h": "Otomatik suluk sistemleri", "p": "Daha az tıkanma, daha iyi çalışan suluklar." },
+            { "h": "Depoya montaj", "p": "Su depoları ve depolama tankları için ideal." },
+            { "h": "Tüm işletmenin su beslemesi", "p": "Tüm işletmeye dağıtılan yapılandırılmış su." }
+          ]
+        },
+        {
+          "h": "Nasıl çalışır",
+          "text": "Water Vital® molekül gruplarının boyutunu küçülterek suyun fiziksel yapısını yeniden yapılandırır. Öncesi: Daha büyük su grupları. Sonrası: Her hücre tarafından daha kolay özümsenen daha küçük su grupları."
+        },
+        {
+          "h": "Teknik avantajlar",
+          "list": ["Elektrik gerektirmez.", "Kimyasal madde içermez.", "Bakım gerektirmez.", "Basınç kaybı yoktur.", "Kolay montaj."]
+        },
+        {
+          "h": "Sonuçlar",
+          "items": [
+            { "h": "Daha sağlıklı tavşanlar", "p": "Daha az hastalık, daha iyi büyüme." },
+            { "h": "Daha iyi yem dönüşümü", "p": "Daha fazla ağırlık artışı, daha az israf." },
+            { "h": "Azalan ölüm oranı", "p": "Daha az kayıp, daha fazla kârlılık." },
+            { "h": "Daha az koku ve amonyak", "p": "Daha temiz ve daha sağlıklı bir ortam." },
+            { "h": "Sürdürülebilir yetiştiricilik", "p": "Daha iyi bir gelecek için kalıcı sonuçlar." }
+          ]
+        },
+        {
+          "h": "Kolay montaj",
+          "steps": ["Depo", "Hat içi tip Water Vital®", "Suluk şebekesi"],
+          "list": [
+            "Hat içi veya depoya montaj.",
+            "Mevcut sistemlere kolayca entegre olur.",
+            "Bakım gerektirmez.",
+            "Sürekli ve güvenilir çalışma."
+          ]
+        }
+      ],
+      "closing": "Tavşanlarınızın sağlığı ve işletmenizin kârlılığı için akıllıca bir yatırım. Doğal teknoloji, kanıtlanmış sonuçlar, sürdürülebilir gelecek."
+    },
+    {
+      "id": "odeurs",
+      "cat": "elevage",
+      "title": "Hayvansal kaynaklı kokular turizmi etkileyebilir",
+      "subtitle": "Lizbon bölgesi, Portekiz: Daha az koku baskısı, turizmle daha uyumlu bir arada yaşam",
+      "lede": "Hayvancılık işletmelerinin, yerleşim alanlarının ve turistik destinasyonların birbirine yakın olduğu bölgelerde, gübre, idrar ve organik maddelerden kaynaklanan kokular ciddi bir rahatsızlık kaynağı hâline gelebilir. Amonyak (NH₃) oluşumu ve salımı da işletmelerin ve çevrelerindeki alanların çevre kalitesi açısından temel etkenlerdir.",
+      "tags": ["Hayvancılık", "Koku azaltımı", "Turizmin korunması", "Sığırlar", "Domuzlar", "Kanatlılar"],
+      "photos": [
+        { "img": "odeurs-lisbonne", "alt": "Kırmızı çatılarıyla Lizbon ve Tejo Nehri üzerindeki köprü." },
+        { "img": "odeurs-animaux", "alt": "Bir inek, bir domuz ve bir tavuk." }
+      ],
+      "sections": [
+        {
+          "h": "Hayvancılık ve turizm bir arada var olabilir",
+          "text": "Kırsal ve kent çevresi alanlarda kokuların azaltılması şunlara katkı sağlar:",
+          "list": [
+            "Çevre kalitesini iyileştirmek.",
+            "Yöre sakinleri ve ziyaretçiler için rahatsızlığı azaltmak.",
+            "İşletmeleri bulundukları bölgeye daha iyi entegre etmek.",
+            "Turistik bölgelerin imajını korumak.",
+            "Çiftçiler, hayvancılık ve turizm arasında sürdürülebilir bir ilişkiyi desteklemek."
+          ]
+        },
+        {
+          "h": "Water Vital® yaklaşımı",
+          "text": "Water Vital®, hayvancılık işletmelerinde kullanılan suya uygulanan fiziksel bir teknolojidir: Elektrik gerektirmez, suya kimyasal madde eklenmez, periyodik bakım gerektirmez. Water Vital®, suyun fiziksel özelliklerini iyileştirerek ve hayvan tarafından kullanımını destekleyerek sindirim, dışkı kalitesi ve işletme ortamı açısından daha elverişli koşulların oluşmasına katkıda bulunabilir."
+        },
+        {
+          "h": "İşletmeler için faydalar",
+          "list": [
+            "Suyun daha iyi korunması ve elverişliliği.",
+            "Sindirim verimliliğinin desteklenmesi.",
+            "Havada ve dışkıda amonyağın azalması.",
+            "Ayrışma süreçleri için mevcut organik yükün azalması.",
+            "Omurgasızların oluşumuna elverişli koşulların azalması.",
+            "Hayvan barınaklarından kaynaklanan koku yoğunluğunun azalması.",
+            "Hayvanlar, çalışanlar ve komşu topluluklar için daha konforlu bir ortam."
+          ]
+        },
+        {
+          "h": "Olumlu etkiler",
+          "list": ["Daha az rahatsızlık ve huzursuzluk.", "Destinasyonun daha iyi imajı.", "Yerel turizm için faydalar."]
+        },
+        {
+          "h": "Basit montaj",
+          "items": [
+            { "h": "Boru hattı modeli", "p": "İşletmenin ana su besleme hattına monte edilir." },
+            { "h": "Depo modeli", "p": "Doğrudan su deposuna entegre edilir." }
+          ]
+        },
+        {
+          "h": "Water Vital®, su canlandırma teknolojisi",
+          "list": ["Tahmini kullanım ömrü: 30 yıl.", "Garanti: 5 yıl."],
+          "text": "Daha sağlıklı bir ortama ve turizmin ve yerel toplulukların geleceğinin korunmasına katkıda bulunur."
+        }
+      ],
+      "note": {
+        "label": "Not:",
+        "text": "Sonuçlar hayvan türüne, beslemeye, su kalitesine, hayvan yoğunluğuna, havalandırmaya, dışkı yönetimine ve her işletmenin kendine özgü koşullarına göre değişebilir. Water Vital®, faydaları ölçmek için objektif ölçümlere (NH₃, analizler ve saha gözlemleri) dayanır."
+      }
+    },
+    {
+      "id": "navires",
+      "cat": "elevage",
+      "title": "Canlı hayvan taşıyan gemilerde Water Vital® avantajları",
+      "subtitle": "Canlı hayvan taşıyan gemiler için dünya genelinde önerilen su canlandırma teknolojisi",
+      "lede": "Water Vital® suyu girişten itibaren yeniden yapılandırır, deniz suyu sistemini korur, arıtma verimliliğini artırır ve hayvanlar için daha sağlıklı, daha konforlu ve stressiz yaşam koşullarına katkıda bulunur.",
+      "tags": ["M300 3\" modeli", "Kapasite: 100 m³/saat", "Debi: 100 m³/saat", "5 yıl garanti", "30 yıl kullanım ömrü", "Bakım gerektirmez"],
+      "photos": [{ "img": "navire", "alt": "Denizde bir hayvan taşıma gemisi, ön planda sığırlar." }],
+      "sections": [
+        {
+          "h": "Montaj şeması",
+          "text": "Deniz suyu besleme hattının girişine yatay olarak monte edilir.",
+          "steps": ["Deniz suyu", "Water Vital®", "Ön filtrasyon", "Ters ozmoz sistemi", "Tatlı su deposu", "Hayvanların sulanması"]
+        },
+        {
+          "list": [
+            "Su kalitesini iyileştirir.",
+            "Sistemi korur.",
+            "İşletme maliyetlerini azaltır.",
+            "Hayvan sağlığını iyileştirir.",
+            "Kokuları ve amonyağı azaltır.",
+            "Daha güvenli ve daha konforlu taşımacılık."
+          ]
+        },
+        {
+          "h": "Ters ozmoz sistemi için avantajlar",
+          "list": [
+            "Kireçlenmeyi ve mineral birikintilerini azaltır.",
+            "Ters ozmoz membranlarının ömrünü uzatır.",
+            "Membranların daha verimli çalışmasını sağlar.",
+            "Yerinde temizlik (CIP) sıklığını azaltır.",
+            "Kimyasal tüketimini ve sarf malzemesi maliyetlerini azaltır.",
+            "Sistem verimliliğini ve su kalitesini iyileştirir."
+          ]
+        },
+        {
+          "h": "Hayvanlar için avantajlar",
+          "list": [
+            "Hayvanlar daha fazla su içer.",
+            "Sindirimi ve besin maddelerinin emilimini iyileştirir.",
+            "Gemideki kokuları ve amonyağı azaltır.",
+            "Stresi en aza indirir ve hayvan sağlığını iyileştirir.",
+            "Uzun yolculuklar daha güvenli ve daha konforlu hâle gelir.",
+            "Gemideki hava kalitesini iyileştirir."
+          ]
+        },
+        {
+          "h": "Neden Water Vital®?",
+          "list": [
+            "Toksisite veya kimyasal madde içermez.",
+            "Ortamın enerjisiyle çalışır.",
+            "Benzersiz akıllı akışkan (Smart Fluid) teknolojisi.",
+            "Uzun kullanım ömrü ve yüksek performans.",
+            "Kolay montaj.",
+            "Bakım gerektirmez."
+          ]
+        },
+        {
+          "h": "Suyun yapısı: Öncesi ve sonrası",
+          "items": [
+            { "h": "Öncesi", "p": "Büyük moleküler kümeler. Daha az aktif su." },
+            { "h": "Sonrası", "p": "Daha küçük moleküler kümeler. Daha aktif ve yapılandırılmış su." }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "piscine",
+      "cat": "piscines",
+      "title": "Water Vital® öncesi ve sonrası bir yüzme havuzu",
+      "sections": [
+        {
+          "items": [
+            { "img": "piscine-avant", "h": "Öncesi" },
+            { "img": "piscine-apres", "h": "Sonrası", "p": "Water Vital® teknolojisinin devreye alınmasından 21 gün sonra, başka hiçbir arıtma uygulanmadan." }
+          ]
+        }
+      ]
+    }
+  ]
+}

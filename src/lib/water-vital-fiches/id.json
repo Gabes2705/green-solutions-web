@@ -1,0 +1,453 @@
+{
+  "title": "Lembar informasi Water Vital®",
+  "categories": {
+    "science": "Ilmu tentang air",
+    "agriculture": "Pertanian",
+    "elevage": "Peternakan",
+    "piscines": "Kolam renang"
+  },
+  "cta": "Minta informasi",
+  "fiches": [
+    {
+      "id": "structure",
+      "cat": "science",
+      "title": "Struktur air",
+      "sections": [
+        {
+          "items": [
+            { "img": "structure-robinet", "h": "Air keran", "p": "Air yang layak minum, tetapi mati secara biologis." },
+            { "img": "structure-source", "h": "Air mata air", "p": "Air yang hidup secara alami." },
+            { "img": "structure-revitalisee", "h": "Air yang direvitalisasi", "p": "Air hidup yang telah direvitalisasi." }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "resonance",
+      "cat": "science",
+      "title": "Resonansi molekuler dan teknologi air",
+      "subtitle": "Pendekatan pengondisian fisik yang mendukung struktur alami air",
+      "photos": [{ "img": "resonance", "alt": "Dua perangkat Water Vital®: model untuk tangki dan model in-line." }],
+      "caption": "Gambar perangkat bersifat representatif.",
+      "sections": [
+        {
+          "h": "Apa itu resonansi molekuler dan bagaimana Water Vital® bekerja?",
+          "text": "Resonansi molekuler adalah fenomena fisik ketika sebuah molekul berinteraksi dengan energi pada frekuensi getaran alaminya, sehingga mencapai keadaan yang lebih teratur dan stabil. Water Vital® menggunakan lingkungan interaksi fisik yang dirancang khusus untuk mendukung perilaku getaran alami molekul air (H₂O)."
+        },
+        {
+          "h": "1. Gerakan vibrasi molekul air (H₂O)",
+          "text": "Molekul air memiliki beberapa mode getaran alami.",
+          "items": [
+            { "h": "Regangan simetris", "p": "Pemendekan kedua ikatan O–H secara bersamaan." },
+            { "h": "Regangan asimetris", "p": "Satu ikatan O–H memendek sementara yang lain memanjang." },
+            { "h": "Getaran tekuk", "p": "Perubahan sudut ikatan H–O–H." }
+          ]
+        },
+        {
+          "h": "2. Ikatan hidrogen dinamis",
+          "text": "Molekul air terhubung oleh ikatan hidrogen yang terus-menerus terbentuk dan putus, sehingga menciptakan jaringan yang dinamis dan fleksibel."
+        },
+        {
+          "h": "3. Resonansi dan transfer energi",
+          "text": "Ketika sebuah molekul berinteraksi dengan energi yang sesuai dengan frekuensi getaran alaminya, energi tersebut dapat dipindahkan ke molekul-molekul di sekitarnya. Fenomena ini disebut transfer energi resonansi."
+        },
+        {
+          "h": "Prinsip kerja Water Vital® yang diusulkan",
+          "steps": [
+            "Air alami: Molekul H₂O dan mineral terlarut.",
+            "Water Vital®: Interaksi fisik dan hipotesis resonansi.",
+            "Interaksi antarmolekul: Kemungkinan pengaruh pada ikatan hidrogen dan interaksi air-mineral.",
+            "Tujuannya, air yang dikondisikan secara fisik: Meningkatkan pemanfaatan dan kinerja air tanpa penambahan bahan kimia."
+          ]
+        },
+        {
+          "h": "Hasil: Manfaat potensial",
+          "list": [
+            "Mengurangi pembentukan kerak kapur.",
+            "Mendukung penyerapan nutrisi (pertanian).",
+            "Konsumsi air dan pencernaan yang lebih baik (peternakan).",
+            "Mengurangi endapan dan penumpukan (industri).",
+            "Memperbaiki parameter air limbah.",
+            "Mendukung kualitas kolam renang dan jaringan air rumah tangga."
+          ]
+        },
+        {
+          "h": "Bidang penerapan",
+          "list": ["Peternakan", "Pertanian", "Industri", "Hotel", "Air limbah", "Kolam renang", "Rumah dan vila", "Air mata air dan air minum"]
+        },
+        {
+          "h": "Publikasi ilmiah utama tentang resonansi molekuler dan struktur air",
+          "list": [
+            "S. Woutersen dan H. J. Bakker, Nature 402, 507–509 (1999). DOI: 10.1038/990058. Transfer energi resonansi vibrasi dalam air cair.",
+            "M. L. Cowan et al., R. J. D. Miller, Nature 434, 199–202 (2005). DOI: 10.1038/nature03383. Dinamika ultracepat jaringan ikatan hidrogen dan redistribusi energi."
+          ]
+        }
+      ],
+      "note": {
+        "label": "Catatan penting:",
+        "text": "Studi-studi ini tidak secara langsung memvalidasi teknologi Water Vital®. Mekanisme spesifik perangkat dan pengaruhnya terhadap air harus dievaluasi melalui pengukuran terkontrol dan uji eksperimental."
+      }
+    },
+    {
+      "id": "agrumes",
+      "cat": "agriculture",
+      "title": "Water Vital® untuk jeruk",
+      "subtitle": "Potensi pengaruh terhadap air, akar, dan nutrisi mineral",
+      "lede": "Usulan evaluasi di kebun tentang pengaruh Water Vital® terhadap pengelolaan air, ketersediaan mineral, dan produksi jeruk.",
+      "photos": [{ "img": "agrumes", "alt": "Akar pohon jeruk di dalam tanah, dengan tetesan air." }],
+      "caption": "Gambar ilustrasi.",
+      "sections": [
+        {
+          "h": "Potensi pengaruh Water Vital® yang perlu divalidasi di kebun",
+          "items": [
+            { "h": "1. Perkembangan akar", "p": "Mengevaluasi pertumbuhan akar halus dan jangkauannya dalam volume tanah." },
+            { "h": "2. Mineral dan penyerapan", "p": "Mengevaluasi kelarutan dan ketersediaan unsur mineral di zona perakaran, lalu penyerapannya melalui analisis daun." },
+            { "h": "3. Bahan organik dan tanah", "p": "Memantau mineralisasi bahan organik menjadi nutrisi yang dapat diserap serta respons pohon." },
+            { "h": "4. Efisiensi irigasi", "p": "Membandingkan volume air yang diberikan, keseragaman, dan produksi per meter kubik." },
+            { "h": "5. Hasil dan ukuran buah", "p": "Mengukur hasil yang layak jual, ukuran, dan keseragaman buah." },
+            { "h": "6. Kualitas jeruk", "p": "Menganalisis °Brix, keasaman, kadar sari buah, warna, dan kondisi kulit." }
+          ]
+        },
+        {
+          "h": "Cara memverifikasi pengaruhnya",
+          "text": "Bandingkan blok dengan dan tanpa Water Vital® dalam kondisi yang serupa. Catat air, pupuk, hasil, dan kualitas. Periksa tanah, air, dan daun untuk memantau mineral. Evaluasi setiap perubahan secara terpisah."
+        }
+      ],
+      "note": {
+        "label": "Penting:",
+        "text": "Pengaruh spesifik Water Vital® harus dibuktikan melalui uji perbandingan. Jangan mengurangi irigasi atau pemupukan tanpa analisis, pemantauan, dan saran agronomis. Perlindungan kebun tetap penting."
+      }
+    },
+    {
+      "id": "lavage",
+      "cat": "agriculture",
+      "title": "Water Vital®: Pencucian dan pengemasan",
+      "subtitle": "Higiene, kesegaran, dan masa simpan buah, sayuran, dan sayuran daun",
+      "lede": "Uji di lokasi untuk mengevaluasi peningkatan kontak air dengan peterseli, selada, daun bawang, dan produk lainnya selama pencucian dan pengemasan.",
+      "photos": [{ "img": "lavage", "alt": "Selada, peterseli, daun bawang, dan tomat di bawah semprotan jalur pencucian." }],
+      "caption": "Gambar ilustrasi.",
+      "sections": [
+        {
+          "h": "Manfaat potensial yang perlu divalidasi di lokasi",
+          "items": [
+            { "h": "1. Pembersihan permukaan", "p": "Mendorong distribusi air yang merata pada daun dan lekukan untuk membantu menghilangkan tanah, debu, dan residu permukaan." },
+            { "h": "2. Keteraturan pencucian", "p": "Mengupayakan pembasahan dan pembilasan yang lebih merata pada peterseli, selada, daun bawang, dan produk rapuh lainnya." },
+            { "h": "3. Perlindungan jalur", "p": "Memantau endapan di pipa, bak, dan nozel, kehilangan tekanan, serta frekuensi pembersihan." },
+            { "h": "4. Vitalitas dan kesegaran", "p": "Dapat membantu menjaga vitalitas, kerenyahan, dan kesegaran, dengan membatasi kelayuan dan susut bobot. Perlu diverifikasi melalui perbandingan." },
+            { "h": "5. Masa simpan", "p": "Mengukur kontribusi pencucian dan pembilasan yang merata terhadap kualitas dan daya simpan, dengan rantai dingin yang sama." },
+            { "h": "6. Efisiensi yang terukur", "p": "Mencatat air yang digunakan per ton, durasi proses, pencucian ulang, kehilangan, dan jumlah yang layak dikemas." }
+          ]
+        },
+        {
+          "h": "Bagaimana memverifikasi hasilnya?",
+          "text": "Bagi satu lot panen yang sama menjadi dua kelompok. Cuci satu kelompok dengan air yang dikondisikan oleh Water Vital® dan kelompok lainnya dengan air biasa. Pertahankan durasi, suhu, disinfektan yang diizinkan, pengeringan, pengemasan, dan rantai dingin tetap sama. Bandingkan kebersihan, kekeruhan, warna, kelayuan, susut bobot, kerusakan, dan masa simpan."
+        }
+      ],
+      "note": {
+        "label": "Penting:",
+        "text": "Water Vital® mengondisikan air secara fisik; alat ini bukan disinfektan maupun sistem sterilisasi. Alat ini tidak menggantikan air minum, disinfektan yang disetujui, filtrasi, sistem HACCP, higiene, ataupun rantai dingin. Konfirmasikan hasil melalui uji perbandingan dan analisis laboratorium."
+      }
+    },
+    {
+      "id": "bovins",
+      "cat": "elevage",
+      "title": "Water Vital® di peternakan penggemukan sapi",
+      "subtitle": "Dari pengelolaan air minum hingga pertumbuhan dan efisiensi penggemukan",
+      "lede": "Usulan evaluasi lapangan terhadap konsumsi air, pencernaan, pemanfaatan pakan, pertambahan bobot, amonia, bau, dan jaringan air.",
+      "photos": [{ "img": "bovins", "alt": "Sapi penggemukan minum dari tempat minum baja tahan karat." }],
+      "caption": "Gambar ilustrasi.",
+      "sections": [
+        {
+          "h": "Manfaat potensial yang perlu divalidasi di peternakan Anda",
+          "items": [
+            { "h": "1. Konsumsi air", "p": "Mengevaluasi volume harian yang dikonsumsi dan keteraturan minum sapi." },
+            { "h": "2. Pencernaan dan pemanfaatan pakan", "p": "Air yang bersih dan tersedia dalam jumlah cukup mendukung hidrasi, fungsi normal rumen, dan asupan bahan kering." },
+            { "h": "3. Pertumbuhan dan pertambahan bobot", "p": "Memantau bobot hidup, pertambahan bobot harian rata-rata, kondisi tubuh, dan durasi siklus penggemukan." },
+            { "h": "4. Efisiensi pakan dan pemantauan kesehatan", "p": "Membandingkan pakan yang dikonsumsi per kilogram pertambahan bobot, masalah kesehatan, perawatan veteriner, dan penggunaan antibiotik." },
+            { "h": "5. Amonia dan bau", "p": "Mengukur konsentrasi amonia dan intensitas bau di kandang dan area kotoran untuk mengevaluasi kemungkinan penurunannya." },
+            { "h": "6. Pipa dan tempat minum", "p": "Memantau endapan, debit, kebersihan tempat minum, penyumbatan, dan frekuensi pembersihan." }
+          ]
+        },
+        {
+          "h": "Bagaimana memverifikasi hasilnya?",
+          "text": "Bandingkan dua kelompok yang serupa dalam hal ras, umur, bobot, pakan, dan kandang. Satu kelompok menerima air yang dikondisikan oleh Water Vital® dan kelompok lainnya air standar. Catat konsumsi air dan pakan, bobot hidup, pertambahan bobot harian, efisiensi pakan, masalah kesehatan, amonia, bau, dan kebersihan jaringan."
+        }
+      ],
+      "note": {
+        "label": "Penting:",
+        "text": "Water Vital® adalah teknologi fisik untuk pengondisian air, bukan disinfektan atau obat hewan. Teknologi ini tidak menjamin pertambahan bobot, peningkatan efisiensi pakan, penghilangan amonia, bau, atau patogen, maupun pengurangan antibiotik secara otomatis. Tetap lakukan analisis air, pengelolaan kotoran, ventilasi, higiene, pemberian pakan, vaksinasi, dan pemantauan veteriner. Validasi hasil melalui uji perbandingan."
+      }
+    },
+    {
+      "id": "chevres",
+      "cat": "elevage",
+      "title": "Water Vital® untuk peternakan kambing perah",
+      "subtitle": "Air yang lebih hidup, kambing yang lebih sehat, susu lebih banyak, keuntungan lebih besar",
+      "lede": "Water Vital® menata ulang struktur fisik air dan membuatnya lebih hidup, ringan, dan aktif secara biologis. Setiap tetes air di peternakan Anda menjadi sumber kesehatan dan produktivitas bagi kambing Anda.",
+      "tags": ["Tanpa listrik", "Tanpa bahan kimia", "Tanpa perawatan", "Masa pakai 30 tahun", "Garansi 5 tahun"],
+      "photos": [
+        { "img": "chevres", "alt": "Kambing perah minum dari tempat minum." },
+        { "img": "chevres-lait", "alt": "Susu dan keju kambing di depan sekawanan kambing." }
+      ],
+      "sections": [
+        {
+          "list": [
+            "Meningkatkan kualitas air.",
+            "Mendukung kesehatan hewan.",
+            "Meningkatkan produktivitas dan profitabilitas.",
+            "Teknologi yang ramah alam."
+          ]
+        },
+        {
+          "h": "Keunggulan Water Vital® untuk peternakan kambing perah",
+          "items": [
+            { "h": "Meningkatkan pencernaan dan penyerapan pakan", "p": "Pemanfaatan pakan dan mineral yang lebih baik." },
+            { "h": "Memperkuat sistem kekebalan tubuh", "p": "Mengurangi kejadian infeksi dan penggunaan antibiotik." },
+            { "h": "Mengurangi masalah mastitis dan kepincangan", "p": "Lingkungan yang lebih sehat dan biaya veteriner yang lebih rendah." },
+            { "h": "Meningkatkan konsumsi air", "p": "Mendukung produksi susu yang lebih baik dan kualitas yang lebih baik." },
+            { "h": "Meningkatkan produksi dan kualitas susu", "p": "Susu lebih banyak, dengan kadar lemak dan protein yang lebih baik." },
+            { "h": "Mengurangi stres dan mendukung kesejahteraan", "p": "Kambing yang lebih tenang, lebih sehat, dan lebih produktif." },
+            { "h": "Mengurangi bau kotoran dan urine", "p": "Sangat membatasi pembentukan amonia. Lingkungan yang lebih bersih, lebih segar, dan lebih nyaman bagi hewan dan manusia." },
+            { "h": "Meningkatkan penyerapan dan pemanfaatan nutrisi", "p": "Penyerapan kalsium, magnesium, dan mineral lainnya yang lebih baik." }
+          ]
+        },
+        {
+          "h": "Dua model",
+          "items": [
+            { "h": "Model tangki: Di dalam tangki air", "p": "Dipasang secara vertikal di dalam tangki air. Alat ini menata ulang seluruh air di tangki dan meneruskan pengaruhnya ke setiap titik keluaran." },
+            { "h": "Model in-line: Pada pipa utama", "p": "Dipasang secara horizontal pada pipa utama masuknya air. Alat ini menata ulang air yang melewatinya dan pengaruhnya menyebar ke seluruh sistem." }
+          ]
+        },
+        {
+          "h": "Bagaimana cara kerjanya?",
+          "text": "Water Vital® menata ulang molekul air menjadi kelompok yang lebih kecil dan lebih seragam. Sebelum Water Vital®: Kelompok air yang besar, tidak teratur, dan sedikit jumlahnya. Sesudah Water Vital®: Kelompok air yang kecil, seragam, dan banyak jumlahnya.",
+          "list": [
+            "Mengurangi tegangan permukaan (≈18 %).",
+            "Mengurangi ukuran kelompok molekul.",
+            "Mempercepat penetrasi ke dalam sel.",
+            "Meningkatkan kelarutan dan dispersi mineral."
+          ]
+        },
+        {
+          "h": "Bidang penerapan",
+          "list": [
+            "Sistem minum otomatis.",
+            "Tangki air.",
+            "Sistem pemerahan.",
+            "Pertumbuhan anak kambing.",
+            "Kandang lebih bersih, bau lebih sedikit."
+          ]
+        },
+        {
+          "list": [
+            "Lebih sedikit bahan kimia dan deterjen.",
+            "Tidak memerlukan bahan kimia ataupun bakteri.",
+            "Sederhana, alami, dan ramah lingkungan.",
+            "Masa pakai 30 tahun.",
+            "Garansi 5 tahun."
+          ]
+        }
+      ],
+      "closing": "Air yang hidup untuk kambing yang sehat, susu lebih banyak, keuntungan lebih besar!"
+    },
+    {
+      "id": "lapins",
+      "cat": "elevage",
+      "title": "Kelinci lebih sehat, kualitas air lebih baik, hasil lebih baik!",
+      "subtitle": "Water Vital®: Teknologi alami, mineral, dan anionik untuk peternakan kelinci",
+      "lede": "Water Vital® secara alami meningkatkan kualitas air minum, memperbaiki pencernaan, memperkuat kekebalan, dan menciptakan lingkungan yang lebih bersih dan lebih sehat, demi produktivitas yang lebih baik dan kesejahteraan hewan.",
+      "tags": ["Alami", "Tanpa bahan kimia", "Tahan lama", "Ramah lingkungan", "Tipe pipa", "Tipe tangki", "Garansi 5 tahun"],
+      "photos": [{ "img": "lapins", "alt": "Kelinci putih di peternakan, di atas jerami." }],
+      "sections": [
+        {
+          "h": "Keunggulan untuk peternakan kelinci",
+          "items": [
+            { "h": "Air minum berkualitas lebih baik", "p": "Mengurangi tegangan permukaan dan memperbaiki rasa. Kelinci minum lebih banyak dan tetap terhidrasi lebih baik." },
+            { "h": "Pencernaan dan efisiensi pakan yang lebih baik", "p": "Meningkatkan penyerapan nutrisi dan konversi pakan. Mengurangi gangguan pencernaan." },
+            { "h": "Kekebalan yang lebih kuat", "p": "Memperkuat sistem kekebalan tubuh dan mengurangi risiko penyakit. Mengurangi penggunaan antibiotik." },
+            { "h": "Mengurangi bau dan amonia", "p": "Mengurangi pembentukan amonia dalam kotoran. Udara lebih bersih, lingkungan lebih baik." },
+            { "h": "Alas kandang lebih bersih dan lebih kering", "p": "Alas kandang lebih kering, lebih sedikit masalah kaki. Higiene lebih baik." }
+          ]
+        },
+        {
+          "h": "Bidang penerapan",
+          "items": [
+            { "h": "Pipa air minum", "p": "Air yang lebih bersih dan lebih lancar di sepanjang pipa." },
+            { "h": "Sistem minum otomatis", "p": "Lebih sedikit penyumbatan, tempat minum bekerja lebih baik." },
+            { "h": "Pemasangan di tangki", "p": "Ideal untuk tangki dan bak penampungan." },
+            { "h": "Pasokan air untuk seluruh peternakan", "p": "Air terstruktur yang didistribusikan ke seluruh peternakan." }
+          ]
+        },
+        {
+          "h": "Cara kerjanya",
+          "text": "Water Vital® merestrukturisasi struktur fisik air dengan mengurangi ukuran kelompok molekul. Sebelum: Kelompok air yang lebih besar. Sesudah: Kelompok air yang lebih kecil, lebih mudah diserap oleh setiap sel."
+        },
+        {
+          "h": "Keunggulan teknis",
+          "list": ["Tanpa listrik.", "Tanpa bahan kimia.", "Tanpa perawatan.", "Tanpa kehilangan tekanan.", "Pemasangan mudah."]
+        },
+        {
+          "h": "Hasil",
+          "items": [
+            { "h": "Kelinci lebih sehat", "p": "Lebih sedikit penyakit, pertumbuhan lebih baik." },
+            { "h": "Konversi pakan lebih baik", "p": "Pertambahan bobot lebih besar, pemborosan lebih sedikit." },
+            { "h": "Mortalitas berkurang", "p": "Kerugian lebih sedikit, profitabilitas lebih tinggi." },
+            { "h": "Bau dan amonia berkurang", "p": "Lingkungan yang lebih bersih dan lebih sehat." },
+            { "h": "Peternakan berkelanjutan", "p": "Hasil yang tahan lama untuk masa depan yang lebih baik." }
+          ]
+        },
+        {
+          "h": "Pemasangan mudah",
+          "steps": ["Tangki", "Water Vital® tipe pipa", "Jaringan air minum"],
+          "list": [
+            "Pemasangan pada pipa atau pada tangki.",
+            "Mudah diintegrasikan ke sistem yang sudah ada.",
+            "Tidak memerlukan perawatan apa pun.",
+            "Beroperasi terus-menerus dan andal."
+          ]
+        }
+      ],
+      "closing": "Investasi cerdas untuk kesehatan kelinci Anda dan profitabilitas peternakan Anda. Teknologi alami, hasil terbukti, masa depan berkelanjutan."
+    },
+    {
+      "id": "odeurs",
+      "cat": "elevage",
+      "title": "Bau dari hewan ternak dapat berdampak pada pariwisata",
+      "subtitle": "Wilayah Lisbon, Portugal: Tekanan bau berkurang, hidup berdampingan lebih baik dengan pariwisata",
+      "lede": "Di wilayah tempat peternakan, kawasan permukiman, dan destinasi wisata berdekatan, bau dari kotoran, urine, dan bahan organik dapat menjadi gangguan yang signifikan. Pembentukan dan emisi amonia (NH₃) juga merupakan faktor kunci bagi kualitas lingkungan peternakan dan kawasan sekitarnya.",
+      "tags": ["Peternakan", "Pengurangan bau", "Perlindungan pariwisata", "Sapi", "Babi", "Unggas"],
+      "photos": [
+        { "img": "odeurs-lisbonne", "alt": "Lisbon dengan atap-atap merahnya dan jembatan di atas Sungai Tagus." },
+        { "img": "odeurs-animaux", "alt": "Seekor sapi, seekor babi, dan seekor ayam." }
+      ],
+      "sections": [
+        {
+          "h": "Peternakan dan pariwisata dapat hidup berdampingan",
+          "text": "Mengurangi bau di kawasan perdesaan dan pinggiran kota berkontribusi untuk:",
+          "list": [
+            "Meningkatkan kualitas lingkungan.",
+            "Mengurangi gangguan bagi penduduk dan pengunjung.",
+            "Mengintegrasikan peternakan dengan lebih baik ke dalam wilayahnya.",
+            "Melindungi citra kawasan wisata.",
+            "Mendorong hubungan yang berkelanjutan antara petani, peternakan, dan pariwisata."
+          ]
+        },
+        {
+          "h": "Pendekatan Water Vital®",
+          "text": "Water Vital® adalah teknologi fisik yang diterapkan pada air yang digunakan di peternakan: Tanpa listrik, tanpa penambahan bahan kimia ke dalam air, tanpa perawatan berkala. Dengan memperbaiki sifat fisik air dan mendukung pemanfaatannya oleh hewan, Water Vital® dapat membantu menciptakan kondisi yang lebih menguntungkan dalam hal pencernaan, kualitas kotoran, dan lingkungan peternakan."
+        },
+        {
+          "h": "Manfaat bagi peternakan",
+          "list": [
+            "Penyimpanan dan ketersediaan air yang lebih baik.",
+            "Mendukung efisiensi pencernaan.",
+            "Mengurangi amonia di udara dan dalam kotoran.",
+            "Lebih sedikit beban organik yang tersedia untuk proses dekomposisi.",
+            "Mengurangi kondisi yang mendukung berkembangnya invertebrata.",
+            "Mengurangi intensitas bau dari bangunan peternakan.",
+            "Lingkungan yang lebih nyaman bagi hewan, pekerja, dan masyarakat sekitar."
+          ]
+        },
+        {
+          "h": "Dampak positif",
+          "list": ["Lebih sedikit gangguan dan ketidaknyamanan.", "Citra destinasi yang lebih baik.", "Manfaat bagi pariwisata lokal."]
+        },
+        {
+          "h": "Pemasangan sederhana",
+          "items": [
+            { "h": "Model pada pipa", "p": "Dipasang pada pipa utama pasokan air peternakan." },
+            { "h": "Model untuk tangki", "p": "Terintegrasi langsung di dalam tangki air." }
+          ]
+        },
+        {
+          "h": "Water Vital®, teknologi vitalisasi air",
+          "list": ["Perkiraan masa pakai: 30 tahun.", "Garansi: 5 tahun."],
+          "text": "Berkontribusi pada lingkungan yang lebih sehat serta perlindungan masa depan pariwisata dan masyarakat setempat."
+        }
+      ],
+      "note": {
+        "label": "Perlu dicatat:",
+        "text": "Hasil dapat bervariasi tergantung pada spesies hewan, pakan, kualitas air, kepadatan ternak, ventilasi, pengelolaan kotoran, dan kondisi spesifik setiap peternakan. Water Vital® mengandalkan pengukuran objektif (NH₃, analisis, dan pengamatan lapangan) untuk mengukur manfaatnya."
+      }
+    },
+    {
+      "id": "navires",
+      "cat": "elevage",
+      "title": "Keunggulan Water Vital® pada kapal pengangkut ternak hidup",
+      "subtitle": "Teknologi revitalisasi air, direkomendasikan di seluruh dunia untuk kapal pengangkut ternak hidup",
+      "lede": "Water Vital® merestrukturisasi air sejak masuk, melindungi sistem air laut, meningkatkan efisiensi pengolahan, dan berkontribusi pada kondisi hidup yang lebih sehat, lebih nyaman, dan bebas stres bagi hewan.",
+      "tags": ["Model M300 3\"", "Kapasitas: 100 m³/jam", "Debit: 100 m³/jam", "Garansi 5 tahun", "Masa pakai 30 tahun", "Tanpa perawatan"],
+      "photos": [{ "img": "navire", "alt": "Kapal pengangkut ternak di laut, dengan sapi di latar depan." }],
+      "sections": [
+        {
+          "h": "Skema pemasangan",
+          "text": "Dipasang secara horizontal di saluran masuk jalur pasokan air laut.",
+          "steps": ["Air laut", "Water Vital®", "Prafiltrasi", "Sistem osmosis balik", "Tangki air tawar", "Air minum hewan"]
+        },
+        {
+          "list": [
+            "Meningkatkan kualitas air.",
+            "Melindungi sistem.",
+            "Mengurangi biaya operasional.",
+            "Meningkatkan kesehatan hewan.",
+            "Mengurangi bau dan amonia.",
+            "Pengangkutan yang lebih aman dan lebih nyaman."
+          ]
+        },
+        {
+          "h": "Keunggulan untuk sistem osmosis balik",
+          "list": [
+            "Mengurangi kerak dan endapan mineral.",
+            "Memperpanjang masa pakai membran osmosis balik.",
+            "Memastikan membran beroperasi lebih efisien.",
+            "Mengurangi frekuensi pembersihan di tempat (CIP).",
+            "Mengurangi konsumsi bahan kimia dan biaya bahan habis pakai.",
+            "Meningkatkan efisiensi sistem dan kualitas air."
+          ]
+        },
+        {
+          "h": "Keunggulan untuk hewan",
+          "list": [
+            "Hewan minum lebih banyak air.",
+            "Meningkatkan pencernaan dan penyerapan nutrisi.",
+            "Mengurangi bau dan amonia di kapal.",
+            "Meminimalkan stres dan meningkatkan kesehatan hewan.",
+            "Pelayaran panjang menjadi lebih aman dan lebih nyaman.",
+            "Meningkatkan kualitas udara di atas kapal."
+          ]
+        },
+        {
+          "h": "Mengapa memilih Water Vital®?",
+          "list": [
+            "Tanpa toksisitas dan tanpa bahan kimia.",
+            "Bekerja dengan energi dari lingkungan.",
+            "Teknologi fluida cerdas (Smart Fluid) yang unik.",
+            "Masa pakai panjang dan kinerja tinggi.",
+            "Pemasangan mudah.",
+            "Tidak memerlukan perawatan apa pun."
+          ]
+        },
+        {
+          "h": "Struktur air: Sebelum dan sesudah",
+          "items": [
+            { "h": "Sebelum", "p": "Kelompok molekul yang besar. Air kurang aktif." },
+            { "h": "Sesudah", "p": "Kelompok molekul yang lebih kecil. Air lebih aktif dan terstruktur." }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "piscine",
+      "cat": "piscines",
+      "title": "Kolam renang sebelum dan sesudah Water Vital®",
+      "sections": [
+        {
+          "items": [
+            { "img": "piscine-avant", "h": "Sebelum" },
+            { "img": "piscine-apres", "h": "Sesudah", "p": "21 hari setelah teknologi Water Vital® mulai beroperasi, tanpa tambahan perlakuan lain apa pun." }
+          ]
+        }
+      ]
+    }
+  ]
+}

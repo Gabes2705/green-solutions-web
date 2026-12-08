@@ -1,0 +1,453 @@
+{
+  "title": "Las fichas Water Vital®",
+  "categories": {
+    "science": "La ciencia del agua",
+    "agriculture": "Agricultura",
+    "elevage": "Ganadería",
+    "piscines": "Piscinas"
+  },
+  "cta": "Solicitar información",
+  "fiches": [
+    {
+      "id": "structure",
+      "cat": "science",
+      "title": "La estructura del agua",
+      "sections": [
+        {
+          "items": [
+            { "img": "structure-robinet", "h": "Agua del grifo", "p": "Un agua potable, pero biológicamente muerta." },
+            { "img": "structure-source", "h": "Agua de manantial", "p": "Un agua viva de forma natural." },
+            { "img": "structure-revitalisee", "h": "Agua revitalizada", "p": "Un agua viva revitalizada." }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "resonance",
+      "cat": "science",
+      "title": "Resonancia molecular y tecnología del agua",
+      "subtitle": "Un enfoque de acondicionamiento físico que respalda la estructura natural del agua",
+      "photos": [{ "img": "resonance", "alt": "Los dos equipos Water Vital®: El modelo para depósito y el modelo en línea." }],
+      "caption": "Las imágenes de los equipos son representativas.",
+      "sections": [
+        {
+          "h": "¿Qué es la resonancia molecular y cómo funciona Water Vital®?",
+          "text": "La resonancia molecular es un fenómeno físico por el cual una molécula interactúa con una energía a su frecuencia de vibración natural, lo que conduce a un estado más organizado y estable. Water Vital® utiliza un entorno de interacción física especialmente diseñado para respaldar el comportamiento vibratorio natural de las moléculas de agua (H₂O)."
+        },
+        {
+          "h": "1. Movimientos vibracionales de la molécula de agua (H₂O)",
+          "text": "La molécula de agua tiene varios modos de vibración naturales.",
+          "items": [
+            { "h": "Estiramiento simétrico", "p": "Acortamiento simultáneo de los enlaces O–H." },
+            { "h": "Estiramiento asimétrico", "p": "Acortamiento de un enlace O–H mientras el otro se alarga." },
+            { "h": "Vibración de flexión", "p": "Variación del ángulo del enlace H–O–H." }
+          ]
+        },
+        {
+          "h": "2. Enlaces de hidrógeno dinámicos",
+          "text": "Las moléculas de agua están unidas por enlaces de hidrógeno que se forman y se rompen continuamente, creando una red dinámica y flexible."
+        },
+        {
+          "h": "3. Resonancia y transferencia de energía",
+          "text": "Cuando una molécula interactúa con una energía que corresponde a su frecuencia de vibración natural, la energía puede transferirse a las moléculas vecinas. Este fenómeno se denomina transferencia de energía por resonancia."
+        },
+        {
+          "h": "Principio de funcionamiento propuesto de Water Vital®",
+          "steps": [
+            "Agua natural: Moléculas de H₂O y minerales disueltos.",
+            "Water Vital®: Interacción física e hipótesis de resonancia.",
+            "Interacción intermolecular: Posibles efectos sobre los enlaces de hidrógeno y las interacciones agua-minerales.",
+            "Objetivo, un agua acondicionada físicamente: Mejorar el aprovechamiento y el rendimiento del agua sin añadir productos químicos."
+          ]
+        },
+        {
+          "h": "Resultados: Beneficios potenciales",
+          "list": [
+            "Reducción de la formación de cal.",
+            "Apoyo a la absorción de nutrientes (agricultura).",
+            "Mejor consumo de agua y mejor digestión (ganadería).",
+            "Reducción de depósitos y acumulaciones (industria).",
+            "Mejora de los parámetros de las aguas residuales.",
+            "Apoyo a la calidad de las piscinas y de las redes de agua domésticas."
+          ]
+        },
+        {
+          "h": "Campos de aplicación",
+          "list": ["Ganadería", "Agricultura", "Industria", "Hoteles", "Aguas residuales", "Piscinas", "Vivienda y villa", "Agua de manantial y agua potable"]
+        },
+        {
+          "h": "Principales publicaciones científicas sobre la resonancia molecular y la estructura del agua",
+          "list": [
+            "S. Woutersen y H. J. Bakker, Nature 402, 507–509 (1999). DOI: 10.1038/990058. Transferencia de energía por resonancia vibracional en el agua líquida.",
+            "M. L. Cowan et al., R. J. D. Miller, Nature 434, 199–202 (2005). DOI: 10.1038/nature03383. Dinámica ultrarrápida de la red de enlaces de hidrógeno y redistribución de la energía."
+          ]
+        }
+      ],
+      "note": {
+        "label": "Nota importante:",
+        "text": "Estos estudios no validan directamente la tecnología Water Vital®. El mecanismo específico del equipo y sus efectos sobre el agua deben evaluarse mediante mediciones controladas y ensayos experimentales."
+      }
+    },
+    {
+      "id": "agrumes",
+      "cat": "agriculture",
+      "title": "Water Vital® para cítricos",
+      "subtitle": "Efectos potenciales sobre el agua, las raíces y la nutrición mineral",
+      "lede": "Una propuesta de evaluación en finca de los efectos de Water Vital® sobre la gestión del agua, la disponibilidad de minerales y la producción de cítricos.",
+      "photos": [{ "img": "agrumes", "alt": "Raíces de un naranjo en el suelo, con gotas de agua." }],
+      "caption": "Imagen ilustrativa.",
+      "sections": [
+        {
+          "h": "Efectos potenciales de Water Vital® que deben validarse en la finca",
+          "items": [
+            { "h": "1. Desarrollo radicular", "p": "Evaluar el crecimiento de las raíces finas y la exploración del volumen de suelo." },
+            { "h": "2. Minerales y absorción", "p": "Evaluar la solubilidad y la disponibilidad de los elementos minerales en la zona radicular y, después, su absorción mediante análisis foliares." },
+            { "h": "3. Materia orgánica y suelo", "p": "Seguir la mineralización de la materia orgánica en nutrientes asimilables y la respuesta de los árboles." },
+            { "h": "4. Eficiencia del riego", "p": "Comparar el volumen de agua aplicado, la uniformidad y la producción por metro cúbico." },
+            { "h": "5. Rendimiento y calibre", "p": "Medir el rendimiento comercializable, el calibre y la uniformidad de los frutos." },
+            { "h": "6. Calidad de los cítricos", "p": "Analizar los °Brix, la acidez, el contenido de zumo, el color y el estado de la corteza." }
+          ]
+        },
+        {
+          "h": "Cómo comprobar los efectos",
+          "text": "Compare parcelas con y sin Water Vital® en condiciones similares. Registre el agua, los fertilizantes, el rendimiento y la calidad. Controle el suelo, el agua y las hojas para seguir los minerales. Evalúe cada cambio por separado."
+        }
+      ],
+      "note": {
+        "label": "Importante:",
+        "text": "Los efectos específicos de Water Vital® deben demostrarse mediante ensayos comparativos. No reduzca el riego ni la fertilización sin análisis, seguimiento y asesoramiento agronómico. La protección del huerto sigue siendo esencial."
+      }
+    },
+    {
+      "id": "lavage",
+      "cat": "agriculture",
+      "title": "Water Vital®: Lavado y envasado",
+      "subtitle": "Higiene, frescura y vida útil de frutas, hortalizas y hortalizas de hoja",
+      "lede": "Ensayo in situ para evaluar la mejora del contacto del agua con el perejil, la lechuga, la cebolleta y otros productos durante el lavado y el envasado.",
+      "photos": [{ "img": "lavage", "alt": "Lechuga, perejil, cebolletas y tomates bajo los chorros de una línea de lavado." }],
+      "caption": "Imagen ilustrativa.",
+      "sections": [
+        {
+          "h": "Beneficios potenciales que deben validarse in situ",
+          "items": [
+            { "h": "1. Limpieza de las superficies", "p": "Favorecer un reparto uniforme del agua sobre las hojas y los relieves para ayudar a eliminar tierra, polvo y residuos superficiales." },
+            { "h": "2. Regularidad del lavado", "p": "Buscar un mojado y un aclarado más homogéneos del perejil, la lechuga, la cebolleta y otros productos delicados." },
+            { "h": "3. Protección de las líneas", "p": "Seguir los depósitos en tuberías, tanques y boquillas, las pérdidas de presión y la frecuencia de limpieza." },
+            { "h": "4. Vitalidad y frescura", "p": "Puede ayudar a conservar la vitalidad, la firmeza y la frescura, limitando el marchitamiento y la pérdida de peso. Debe comprobarse por comparación." },
+            { "h": "5. Vida útil", "p": "Medir lo que aportan un lavado y un aclarado homogéneos a la calidad y a la conservación, con la misma cadena de frío." },
+            { "h": "6. Eficiencia medible", "p": "Registrar el agua consumida por tonelada, la duración del proceso, los relavados, las pérdidas y la cantidad apta para el envasado." }
+          ]
+        },
+        {
+          "h": "¿Cómo comprobar los resultados?",
+          "text": "Dividir un mismo lote de cosecha en dos grupos. Lavar uno con agua acondicionada por Water Vital® y el otro con el agua habitual. Mantener idénticos la duración, la temperatura, el desinfectante autorizado, el secado, el envasado y la cadena de frío. Comparar limpieza, turbidez, color, marchitamiento, pérdida de peso, deterioro y vida útil."
+        }
+      ],
+      "note": {
+        "label": "Importante:",
+        "text": "Water Vital® acondiciona el agua de forma física; no es un desinfectante ni un sistema de esterilización. No sustituye al agua potable, a los desinfectantes autorizados, a la filtración, al sistema APPCC, a la higiene ni a la cadena de frío. Confirmar los resultados mediante ensayos comparativos y análisis de laboratorio."
+      }
+    },
+    {
+      "id": "bovins",
+      "cat": "elevage",
+      "title": "Water Vital® en cebaderos de vacuno",
+      "subtitle": "De la gestión del agua de bebida al crecimiento y la eficiencia del cebo",
+      "lede": "Una propuesta de evaluación en campo del consumo de agua, la digestión, el aprovechamiento del pienso, la ganancia de peso, el amoniaco, los olores y la red de agua.",
+      "photos": [{ "img": "bovins", "alt": "Terneros de cebo bebiendo en un bebedero de acero inoxidable." }],
+      "caption": "Imagen ilustrativa.",
+      "sections": [
+        {
+          "h": "Beneficios potenciales que deben validarse en su explotación",
+          "items": [
+            { "h": "1. Consumo de agua", "p": "Evaluar el volumen diario consumido y la regularidad con la que beben los animales." },
+            { "h": "2. Digestión y aprovechamiento del pienso", "p": "Un agua limpia y disponible en cantidad suficiente favorece la hidratación, el funcionamiento normal del rumen y la ingestión de materia seca." },
+            { "h": "3. Crecimiento y ganancia de peso", "p": "Seguir el peso vivo, la ganancia media diaria, la condición corporal y la duración del ciclo de cebo." },
+            { "h": "4. Eficiencia alimentaria y seguimiento sanitario", "p": "Comparar el pienso consumido por kilogramo de ganancia, los problemas sanitarios, los tratamientos veterinarios y el uso de antibióticos." },
+            { "h": "5. Amoniaco y olores", "p": "Medir la concentración de amoniaco y la intensidad de los olores en la nave y en las zonas de deyecciones para evaluar cualquier posible reducción." },
+            { "h": "6. Tuberías y bebederos", "p": "Seguir los depósitos, el caudal, la limpieza de los bebederos, las obstrucciones y la frecuencia de limpieza." }
+          ]
+        },
+        {
+          "h": "¿Cómo comprobar los resultados?",
+          "text": "Compare dos grupos similares en raza, edad, peso, alimentación y alojamiento. Un grupo recibe agua acondicionada por Water Vital® y el otro agua estándar. Registre el consumo de agua y de pienso, el peso vivo, la ganancia diaria, la eficiencia alimentaria, los problemas sanitarios, el amoniaco, los olores y la limpieza de la red."
+        }
+      ],
+      "note": {
+        "label": "Importante:",
+        "text": "Water Vital® es una tecnología física de acondicionamiento del agua, no un desinfectante ni un medicamento veterinario. No garantiza la ganancia de peso, la mejora de la eficiencia alimentaria, la eliminación del amoniaco, de los olores o de los agentes patógenos, ni la reducción automática de los antibióticos. Mantenga los análisis de agua, la gestión de las deyecciones, la ventilación, la higiene, la alimentación, la vacunación y el seguimiento veterinario. Valide los resultados mediante un ensayo comparativo."
+      }
+    },
+    {
+      "id": "chevres",
+      "cat": "elevage",
+      "title": "Water Vital® para explotaciones de cabras lecheras",
+      "subtitle": "Un agua más viva, cabras más sanas, más leche, más beneficio",
+      "lede": "Water Vital® reorganiza la estructura física del agua y la hace más viva, ligera y biológicamente activa. Cada gota de su explotación se convierte en una fuente de salud y productividad para sus cabras.",
+      "tags": ["Sin electricidad", "Sin productos químicos", "Sin mantenimiento", "Vida útil de 30 años", "Garantía de 5 años"],
+      "photos": [
+        { "img": "chevres", "alt": "Cabras lecheras bebiendo en un bebedero." },
+        { "img": "chevres-lait", "alt": "Leche y queso de cabra delante de un rebaño." }
+      ],
+      "sections": [
+        {
+          "list": [
+            "Mejora la calidad del agua.",
+            "Respalda la salud animal.",
+            "Aumenta la productividad y la rentabilidad.",
+            "Tecnología respetuosa con la naturaleza."
+          ]
+        },
+        {
+          "h": "Las ventajas de Water Vital® para las explotaciones de cabras lecheras",
+          "items": [
+            { "h": "Mejora la digestión y la absorción de los alimentos", "p": "Mejor aprovechamiento de los alimentos y los minerales." },
+            { "h": "Refuerza el sistema inmunitario", "p": "Reduce la incidencia de infecciones y el uso de antibióticos." },
+            { "h": "Reduce los problemas de mamitis y cojeras", "p": "Un entorno más sano y menores costes veterinarios." },
+            { "h": "Aumenta el consumo de agua", "p": "Favorece una mayor producción de leche y una mejor calidad." },
+            { "h": "Aumenta el rendimiento y la calidad de la leche", "p": "Más leche, con mejores contenidos de grasa y proteína." },
+            { "h": "Reduce el estrés y favorece el bienestar", "p": "Cabras más tranquilas, más sanas y más productivas." },
+            { "h": "Reduce los olores de estiércol y orina", "p": "Limita en gran medida la formación de amoniaco. Un entorno más limpio, más fresco y más cómodo para los animales y las personas." },
+            { "h": "Mejora la absorción y el aprovechamiento de los nutrientes", "p": "Mejor absorción del calcio, el magnesio y los demás minerales." }
+          ]
+        },
+        {
+          "h": "Dos modelos",
+          "items": [
+            { "h": "Modelo depósito: Dentro del depósito de agua", "p": "Se instala en vertical dentro del depósito de agua. Reorganiza toda el agua del depósito y transmite su efecto a cada punto de salida." },
+            { "h": "Modelo en línea: En la tubería principal", "p": "Se monta en horizontal en la tubería principal de entrada de agua. Reorganiza el agua que lo atraviesa y su efecto se propaga por todo el sistema." }
+          ]
+        },
+        {
+          "h": "¿Cómo funciona?",
+          "text": "Water Vital® reorganiza las moléculas de agua en agrupaciones más pequeñas y uniformes. Antes de Water Vital®: Agrupaciones de agua grandes, irregulares y poco numerosas. Después de Water Vital®: Agrupaciones de agua pequeñas, uniformes y numerosas.",
+          "list": [
+            "Reduce la tensión superficial (≈18 %).",
+            "Reduce el tamaño de las agrupaciones.",
+            "Acelera la penetración celular.",
+            "Aumenta la solubilidad y la dispersión de los minerales."
+          ]
+        },
+        {
+          "h": "Campos de aplicación",
+          "list": [
+            "Sistemas de bebederos automáticos.",
+            "Depósitos de agua.",
+            "Sistemas de ordeño.",
+            "Crianza de cabritos.",
+            "Establos más limpios, menos olores."
+          ]
+        },
+        {
+          "list": [
+            "Menos productos químicos y detergentes.",
+            "No se necesitan productos químicos ni bacterias.",
+            "Sencillo, natural y ecológico.",
+            "Vida útil de 30 años.",
+            "Garantía de 5 años."
+          ]
+        }
+      ],
+      "closing": "¡Un agua viva para cabras sanas, más leche, más beneficios!"
+    },
+    {
+      "id": "lapins",
+      "cat": "elevage",
+      "title": "¡Conejos más sanos, un agua de mejor calidad, mejores resultados!",
+      "subtitle": "Water Vital®: Tecnología natural, mineral y aniónica para la cunicultura",
+      "lede": "Water Vital® mejora de forma natural la calidad del agua de bebida, mejora la digestión, refuerza la inmunidad y crea un entorno más limpio y más sano, para una mejor productividad y el bienestar animal.",
+      "tags": ["Natural", "Sin productos químicos", "Duradero", "Ecológico", "Tipo en tubería", "Tipo depósito", "Garantía de 5 años"],
+      "photos": [{ "img": "lapins", "alt": "Conejos blancos en una granja, sobre paja." }],
+      "sections": [
+        {
+          "h": "Ventajas para las granjas cunícolas",
+          "items": [
+            { "h": "Agua de bebida de mejor calidad", "p": "Reduce la tensión superficial y mejora el sabor. Los conejos beben más y se mantienen mejor hidratados." },
+            { "h": "Mejor digestión y eficiencia alimentaria", "p": "Mejora la absorción de nutrientes y la conversión alimenticia. Reduce los trastornos digestivos." },
+            { "h": "Inmunidad reforzada", "p": "Refuerza el sistema inmunitario y reduce el riesgo de enfermedades. Reduce el uso de antibióticos." },
+            { "h": "Reduce los olores y el amoniaco", "p": "Reduce la formación de amoniaco en las deyecciones. Aire más limpio, mejor entorno." },
+            { "h": "Cama más limpia y más seca", "p": "Camas más secas, menos problemas en las patas. Mejor higiene." }
+          ]
+        },
+        {
+          "h": "Campos de aplicación",
+          "items": [
+            { "h": "Tuberías de agua de bebida", "p": "Un agua más limpia y más fluida a lo largo de las tuberías." },
+            { "h": "Sistemas de bebederos automáticos", "p": "Menos obstrucciones, bebederos que funcionan mejor." },
+            { "h": "Instalación en el depósito", "p": "Ideal para depósitos y tanques de almacenamiento." },
+            { "h": "Suministro de agua de toda la granja", "p": "Un agua estructurada distribuida por toda la granja." }
+          ]
+        },
+        {
+          "h": "Cómo funciona",
+          "text": "Water Vital® reestructura la estructura física del agua reduciendo el tamaño de los grupos de moléculas. Antes: Grupos de agua más grandes. Después: Grupos de agua más pequeños, que cada célula asimila con más facilidad."
+        },
+        {
+          "h": "Ventajas técnicas",
+          "list": ["Sin electricidad.", "Sin productos químicos.", "Sin mantenimiento.", "Sin pérdida de presión.", "Instalación sencilla."]
+        },
+        {
+          "h": "Resultados",
+          "items": [
+            { "h": "Conejos más sanos", "p": "Menos enfermedades, mejor crecimiento." },
+            { "h": "Mejor conversión alimenticia", "p": "Más ganancia de peso, menos desperdicio." },
+            { "h": "Menor mortalidad", "p": "Menos pérdidas, más rentabilidad." },
+            { "h": "Menos olores y menos amoniaco", "p": "Un entorno más limpio y más sano." },
+            { "h": "Cunicultura sostenible", "p": "Resultados duraderos para un futuro mejor." }
+          ]
+        },
+        {
+          "h": "Instalación sencilla",
+          "steps": ["Depósito", "Water Vital® tipo en tubería", "Red de bebederos"],
+          "list": [
+            "Instalación en tubería o en depósito.",
+            "Se integra fácilmente en los sistemas existentes.",
+            "No requiere mantenimiento.",
+            "Funcionamiento continuo y fiable."
+          ]
+        }
+      ],
+      "closing": "Una inversión inteligente para la salud de sus conejos y la rentabilidad de su granja. Tecnología natural, resultados probados, futuro sostenible."
+    },
+    {
+      "id": "odeurs",
+      "cat": "elevage",
+      "title": "Los olores de origen animal pueden afectar al turismo",
+      "subtitle": "Región de Lisboa, Portugal: Menos presión de olores, mejor convivencia con el turismo",
+      "lede": "En las zonas donde las explotaciones ganaderas, las zonas residenciales y los destinos turísticos están cerca, los olores procedentes del estiércol, la orina y la materia orgánica pueden convertirse en una molestia importante. La formación y la emisión de amoniaco (NH₃) son también factores clave para la calidad ambiental de las explotaciones y de las zonas circundantes.",
+      "tags": ["Ganadería", "Reducción de olores", "Protección del turismo", "Vacuno", "Porcino", "Aves"],
+      "photos": [
+        { "img": "odeurs-lisbonne", "alt": "Lisboa, sus tejados rojos y el puente sobre el Tajo." },
+        { "img": "odeurs-animaux", "alt": "Una vaca, un cerdo y una gallina." }
+      ],
+      "sections": [
+        {
+          "h": "La ganadería y el turismo pueden convivir",
+          "text": "Reducir los olores en las zonas rurales y periurbanas contribuye a:",
+          "list": [
+            "Mejorar la calidad ambiental.",
+            "Reducir las molestias para los vecinos y los visitantes.",
+            "Integrar mejor las explotaciones en su territorio.",
+            "Proteger la imagen de las zonas turísticas.",
+            "Favorecer una relación duradera entre agricultores, ganadería y turismo."
+          ]
+        },
+        {
+          "h": "El enfoque Water Vital®",
+          "text": "Water Vital® es una tecnología física aplicada al agua que se utiliza en las explotaciones ganaderas: Sin electricidad, sin añadir productos químicos al agua, sin mantenimiento periódico. Al mejorar las propiedades físicas del agua y favorecer su aprovechamiento por el animal, Water Vital® puede contribuir a crear condiciones más favorables en cuanto a la digestión, la calidad de las deyecciones y el entorno de la explotación."
+        },
+        {
+          "h": "Beneficios para las explotaciones ganaderas",
+          "list": [
+            "Mejor conservación y disponibilidad del agua.",
+            "Apoyo a la eficiencia digestiva.",
+            "Reducción del amoniaco en el aire y en las deyecciones.",
+            "Menos carga orgánica disponible para los procesos de descomposición.",
+            "Reducción de las condiciones favorables a la formación de invertebrados.",
+            "Reducción de la intensidad de los olores procedentes de las naves ganaderas.",
+            "Un entorno más cómodo para los animales, los trabajadores y las comunidades vecinas."
+          ]
+        },
+        {
+          "h": "Impactos positivos",
+          "list": ["Menos molestias e incomodidad.", "Mejor imagen del destino.", "Beneficios para el turismo local."]
+        },
+        {
+          "h": "Instalación sencilla",
+          "items": [
+            { "h": "Modelo en tubería", "p": "Se instala en la tubería principal de suministro de agua de la explotación." },
+            { "h": "Modelo para depósito", "p": "Se integra directamente en el depósito de agua." }
+          ]
+        },
+        {
+          "h": "Water Vital®, tecnología de vitalización del agua",
+          "list": ["Vida útil estimada: 30 años.", "Garantía: 5 años."],
+          "text": "Contribuye a un entorno más sano y a proteger el futuro del turismo y de las comunidades locales."
+        }
+      ],
+      "note": {
+        "label": "Nota:",
+        "text": "Los resultados pueden variar según la especie animal, la alimentación, la calidad del agua, la densidad de animales, la ventilación, la gestión de las deyecciones y las condiciones específicas de cada explotación. Water Vital® se basa en mediciones objetivas (NH₃, análisis y observaciones en campo) para cuantificar los beneficios."
+      }
+    },
+    {
+      "id": "navires",
+      "cat": "elevage",
+      "title": "Las ventajas de Water Vital® en los buques de transporte de ganado vivo",
+      "subtitle": "Tecnología de revitalización del agua, recomendada en todo el mundo para los buques de transporte de ganado vivo",
+      "lede": "Water Vital® reestructura el agua desde su entrada, protege el sistema de agua de mar, mejora la eficiencia del tratamiento y contribuye a unas condiciones de vida más sanas, más cómodas y sin estrés para los animales.",
+      "tags": ["Modelo M300 3\"", "Capacidad: 100 m³/hora", "Caudal: 100 m³/hora", "Garantía de 5 años", "Vida útil de 30 años", "Sin mantenimiento"],
+      "photos": [{ "img": "navire", "alt": "Buque de transporte de ganado en el mar, con vacuno en primer plano." }],
+      "sections": [
+        {
+          "h": "Esquema de instalación",
+          "text": "Se instala en horizontal a la entrada de la línea de suministro de agua de mar.",
+          "steps": ["Agua de mar", "Water Vital®", "Prefiltración", "Sistema de ósmosis inversa", "Depósito de agua dulce", "Bebida de los animales"]
+        },
+        {
+          "list": [
+            "Mejora la calidad del agua.",
+            "Protege el sistema.",
+            "Reduce los costes de explotación.",
+            "Mejora la salud animal.",
+            "Reduce los olores y el amoniaco.",
+            "Transporte más seguro y más cómodo."
+          ]
+        },
+        {
+          "h": "Ventajas para el sistema de ósmosis inversa",
+          "list": [
+            "Reduce las incrustaciones y los depósitos minerales.",
+            "Prolonga la vida útil de las membranas de ósmosis inversa.",
+            "Garantiza un funcionamiento más eficiente de las membranas.",
+            "Reduce la frecuencia de limpieza in situ (CIP).",
+            "Reduce el consumo de productos químicos y los costes de consumibles.",
+            "Mejora la eficiencia del sistema y la calidad del agua."
+          ]
+        },
+        {
+          "h": "Ventajas para los animales",
+          "list": [
+            "Los animales beben más agua.",
+            "Mejora la digestión y la absorción de nutrientes.",
+            "Reduce los olores y el amoniaco en el buque.",
+            "Minimiza el estrés y mejora la salud de los animales.",
+            "Los viajes largos se vuelven más seguros y más cómodos.",
+            "Mejora la calidad del aire a bordo."
+          ]
+        },
+        {
+          "h": "¿Por qué elegir Water Vital®?",
+          "list": [
+            "Sin toxicidad ni productos químicos.",
+            "Funciona con la energía del entorno.",
+            "Tecnología única de fluido inteligente (Smart Fluid).",
+            "Larga vida útil y alto rendimiento.",
+            "Instalación sencilla.",
+            "No requiere mantenimiento."
+          ]
+        },
+        {
+          "h": "Estructura del agua: Antes y después",
+          "items": [
+            { "h": "Antes", "p": "Grandes agrupaciones moleculares. Agua menos activa." },
+            { "h": "Después", "p": "Agrupaciones moleculares más pequeñas. Agua más activa y estructurada." }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "piscine",
+      "cat": "piscines",
+      "title": "Una piscina antes y después de Water Vital®",
+      "sections": [
+        {
+          "items": [
+            { "img": "piscine-avant", "h": "Antes" },
+            { "img": "piscine-apres", "h": "Después", "p": "21 días después de la puesta en marcha de la tecnología Water Vital®, sin ningún otro tratamiento." }
+          ]
+        }
+      ]
+    }
+  ]
+}
