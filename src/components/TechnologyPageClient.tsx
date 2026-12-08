@@ -5,6 +5,7 @@ import { useLanguage } from "@/lib/LanguageContext";
 import LanguageSwitcher from "@/components/LanguageSwitcher";
 import Reveal from "@/components/Reveal";
 import EvergreenTomate from "@/components/EvergreenTomate";
+import EcofertUree from "@/components/EcofertUree";
 import WaterVitalAlgues from "@/components/WaterVitalAlgues";
 import WaterVitalMais from "@/components/WaterVitalMais";
 import { algues } from "@/lib/water-vital-algues-i18n";
@@ -248,6 +249,8 @@ export default function TechnologyPageClient() {
         })}
 
         {id === "retention-eau" && <EvergreenTomate langue={language} />}
+
+        {id === "fertilisation" && <EcofertUree langue={language} />}
 
         {id === "eau-restructuree" && <WaterVitalMais langue={language} />}
 
