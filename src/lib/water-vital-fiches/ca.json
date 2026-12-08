@@ -1,0 +1,453 @@
+{
+  "title": "Les fitxes Water Vital®",
+  "categories": {
+    "science": "La ciència de l'aigua",
+    "agriculture": "Agricultura",
+    "elevage": "Ramaderia",
+    "piscines": "Piscines"
+  },
+  "cta": "Sol·licitar informació",
+  "fiches": [
+    {
+      "id": "structure",
+      "cat": "science",
+      "title": "L'estructura de l'aigua",
+      "sections": [
+        {
+          "items": [
+            { "img": "structure-robinet", "h": "Aigua de l'aixeta", "p": "Una aigua potable però biològicament morta." },
+            { "img": "structure-source", "h": "Aigua de font", "p": "Una aigua viva de manera natural." },
+            { "img": "structure-revitalisee", "h": "Aigua revitalitzada", "p": "Una aigua viva revitalitzada." }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "resonance",
+      "cat": "science",
+      "title": "Ressonància molecular i tecnologia de l'aigua",
+      "subtitle": "Un enfocament de condicionament físic que dona suport a l'estructura natural de l'aigua",
+      "photos": [{ "img": "resonance", "alt": "Els dos aparells Water Vital®: El model per a dipòsit i el model en línia." }],
+      "caption": "Les imatges dels dispositius són representatives.",
+      "sections": [
+        {
+          "h": "Què és la ressonància molecular i com funciona Water Vital®?",
+          "text": "La ressonància molecular és un fenomen físic pel qual una molècula interactua amb una energia a la seva freqüència vibratòria natural, cosa que condueix a un estat més organitzat i estable. Water Vital® utilitza un entorn d'interacció física especialment dissenyat per donar suport al comportament vibratori natural de les molècules d'aigua (H₂O)."
+        },
+        {
+          "h": "1. Moviments vibracionals de la molècula d'aigua (H₂O)",
+          "text": "La molècula d'aigua té diversos modes de vibració naturals.",
+          "items": [
+            { "h": "Estirament simètric", "p": "Escurçament simultani dels enllaços O–H." },
+            { "h": "Estirament asimètric", "p": "Escurçament d'un enllaç O–H mentre l'altre s'allarga." },
+            { "h": "Vibració de flexió", "p": "Modificació de l'angle de l'enllaç H–O–H." }
+          ]
+        },
+        {
+          "h": "2. Enllaços d'hidrogen dinàmics",
+          "text": "Les molècules d'aigua estan unides per enllaços d'hidrogen que es formen i es trenquen contínuament i creen una xarxa dinàmica i flexible."
+        },
+        {
+          "h": "3. Ressonància i transferència d'energia",
+          "text": "Quan una molècula interactua amb una energia que correspon a la seva freqüència vibratòria natural, l'energia es pot transferir a les molècules veïnes. Aquest fenomen s'anomena transferència d'energia per ressonància."
+        },
+        {
+          "h": "Principi de funcionament proposat de Water Vital®",
+          "steps": [
+            "Aigua natural: Molècules d'H₂O i minerals dissolts.",
+            "Water Vital®: Interacció física i hipòtesi de ressonància.",
+            "Interacció intermolecular: Efectes possibles sobre els enllaços d'hidrogen i les interaccions aigua-minerals.",
+            "Objectiu, una aigua condicionada físicament: Millorar l'aprofitament i el rendiment de l'aigua sense afegir-hi productes químics."
+          ]
+        },
+        {
+          "h": "Resultats: Beneficis potencials",
+          "list": [
+            "Reducció de la formació de calç.",
+            "Suport a l'absorció de nutrients (agricultura).",
+            "Millor consum d'aigua i millor digestió (ramaderia).",
+            "Reducció dels dipòsits i de les acumulacions (indústria).",
+            "Millora dels paràmetres de les aigües residuals.",
+            "Suport a la qualitat de les piscines i de les xarxes d'aigua domèstiques."
+          ]
+        },
+        {
+          "h": "Àmbits d'aplicació",
+          "list": ["Ramaderia", "Agricultura", "Indústria", "Hotels", "Aigües residuals", "Piscines", "Habitatge i vil·la", "Aigua de font i aigua potable"]
+        },
+        {
+          "h": "Principals publicacions científiques sobre la ressonància molecular i l'estructura de l'aigua",
+          "list": [
+            "S. Woutersen i H. J. Bakker, Nature 402, 507–509 (1999). DOI: 10.1038/990058. Transferència d'energia per ressonància vibracional en l'aigua líquida.",
+            "M. L. Cowan et al., R. J. D. Miller, Nature 434, 199–202 (2005). DOI: 10.1038/nature03383. Dinàmica ultraràpida de la xarxa d'enllaços d'hidrogen i redistribució de l'energia."
+          ]
+        }
+      ],
+      "note": {
+        "label": "Observació important:",
+        "text": "Aquests estudis no validen directament la tecnologia Water Vital®. El mecanisme específic de l'aparell i els seus efectes sobre l'aigua s'han d'avaluar mitjançant mesuraments controlats i assajos experimentals."
+      }
+    },
+    {
+      "id": "agrumes",
+      "cat": "agriculture",
+      "title": "Water Vital® per als cítrics",
+      "subtitle": "Efectes potencials sobre l'aigua, les arrels i la nutrició mineral",
+      "lede": "Una proposta d'avaluació a la plantació dels efectes de Water Vital® sobre la gestió de l'aigua, la disponibilitat dels minerals i la producció de cítrics.",
+      "photos": [{ "img": "agrumes", "alt": "Arrels d'un taronger al sòl, amb gotes d'aigua." }],
+      "caption": "Imatge il·lustrativa.",
+      "sections": [
+        {
+          "h": "Efectes potencials de Water Vital® que cal validar a la plantació",
+          "items": [
+            { "h": "1. Desenvolupament radicular", "p": "Avaluar el creixement de les arrels fines i l'exploració del volum de sòl." },
+            { "h": "2. Minerals i absorció", "p": "Avaluar la solubilitat i la disponibilitat dels elements minerals a la zona radicular i, després, la seva absorció mitjançant anàlisis foliars." },
+            { "h": "3. Matèria orgànica i sòl", "p": "Fer el seguiment de la mineralització de la matèria orgànica en nutrients assimilables i de la resposta dels arbres." },
+            { "h": "4. Eficiència del reg", "p": "Comparar el volum d'aigua aplicat, la uniformitat i la producció per metre cúbic." },
+            { "h": "5. Rendiment i calibre", "p": "Mesurar el rendiment comercialitzable, el calibre i la uniformitat dels fruits." },
+            { "h": "6. Qualitat dels cítrics", "p": "Analitzar el °Brix, l'acidesa, el contingut de suc, el color i l'estat de la pell." }
+          ]
+        },
+        {
+          "h": "Com verificar els efectes",
+          "text": "Compareu blocs amb Water Vital® i sense en condicions similars. Registreu l'aigua, els adobs, el rendiment i la qualitat. Controleu el sòl, l'aigua i les fulles per fer el seguiment dels minerals. Avalueu cada modificació per separat."
+        }
+      ],
+      "note": {
+        "label": "Important:",
+        "text": "Els efectes específics de Water Vital® s'han de demostrar mitjançant assajos comparatius. No reduïu el reg ni la fertilització sense anàlisis, seguiment i assessorament agronòmic. La protecció de la plantació continua sent essencial."
+      }
+    },
+    {
+      "id": "lavage",
+      "cat": "agriculture",
+      "title": "Water Vital®: Rentatge i envasament",
+      "subtitle": "Higiene, frescor i vida útil de fruites, hortalisses i verdures de fulla",
+      "lede": "Assaig in situ per avaluar la millora del contacte de l'aigua amb el julivert, l'enciam, les cebetes tendres i altres productes durant el rentatge i l'envasament.",
+      "photos": [{ "img": "lavage", "alt": "Enciam, julivert, cebetes tendres i tomàquets sota els raigs d'una línia de rentatge." }],
+      "caption": "Imatge il·lustrativa.",
+      "sections": [
+        {
+          "h": "Beneficis potencials que cal validar in situ",
+          "items": [
+            { "h": "1. Neteja de les superfícies", "p": "Afavorir una distribució uniforme de l'aigua sobre les fulles i els relleus per ajudar a eliminar terra, pols i residus superficials." },
+            { "h": "2. Regularitat del rentatge", "p": "Aconseguir un mullat i un esbandit més homogenis del julivert, l'enciam, les cebetes tendres i altres productes delicats." },
+            { "h": "3. Protecció de les línies", "p": "Fer el seguiment dels dipòsits a les canonades, els tancs i els broquets, de les pèrdues de pressió i de la freqüència de neteja." },
+            { "h": "4. Vitalitat i frescor", "p": "Pot ajudar a preservar la vitalitat, la fermesa i la frescor, i limitar el pansiment i la pèrdua de pes. Cal verificar-ho per comparació." },
+            { "h": "5. Vida útil", "p": "Mesurar l'aportació d'un rentatge i un esbandit homogenis a la qualitat i la conservació, amb la mateixa cadena de fred." },
+            { "h": "6. Eficiència mesurable", "p": "Registrar l'aigua consumida per tona, la durada del procés, els rentatges repetits, les pèrdues i la quantitat apta per a l'envasament." }
+          ]
+        },
+        {
+          "h": "Com verificar els resultats?",
+          "text": "Separar un mateix lot de collita en dos grups. Rentar-ne un amb aigua condicionada per Water Vital® i l'altre amb l'aigua habitual. Mantenir idèntics la durada, la temperatura, el desinfectant autoritzat, l'assecatge, l'envasament i la cadena de fred. Comparar la netedat, la terbolesa, el color, el pansiment, la pèrdua de pes, l'alteració i la vida útil."
+        }
+      ],
+      "note": {
+        "label": "Important:",
+        "text": "Water Vital® condiciona físicament l'aigua; no és ni un desinfectant ni un sistema d'esterilització. No substitueix l'aigua potable, els desinfectants autoritzats, la filtració, el sistema APPCC, la higiene ni la cadena de fred. Confirmar els resultats mitjançant assajos comparatius i anàlisis de laboratori."
+      }
+    },
+    {
+      "id": "bovins",
+      "cat": "elevage",
+      "title": "Water Vital® en les explotacions de boví d'engreix",
+      "subtitle": "De la gestió de l'aigua d'abeurament al creixement i a l'eficiència de l'engreix",
+      "lede": "Una proposta d'avaluació sobre el terreny del consum d'aigua, la digestió, l'aprofitament del pinso, el guany de pes, l'amoníac, les olors i la xarxa d'aigua.",
+      "photos": [{ "img": "bovins", "alt": "Bestiar boví d'engreix bevent en un abeurador d'acer inoxidable." }],
+      "caption": "Imatge il·lustrativa.",
+      "sections": [
+        {
+          "h": "Beneficis potencials que cal validar a la vostra explotació",
+          "items": [
+            { "h": "1. Consum d'aigua", "p": "Avaluar el volum diari consumit i la regularitat d'abeurament del bestiar boví." },
+            { "h": "2. Digestió i aprofitament del pinso", "p": "Una aigua neta i disponible en quantitat suficient afavoreix la hidratació, el funcionament normal del rumen i la ingestió de matèria seca." },
+            { "h": "3. Creixement i guany de pes", "p": "Fer el seguiment del pes viu, el guany mitjà diari, la condició corporal i la durada del cicle d'engreix." },
+            { "h": "4. Eficiència alimentària i seguiment sanitari", "p": "Comparar el pinso consumit per quilogram de guany, els problemes sanitaris, els tractaments veterinaris i l'ús d'antibiòtics." },
+            { "h": "5. Amoníac i olors", "p": "Mesurar la concentració d'amoníac i la intensitat de les olors a l'estable i a les zones de dejeccions per avaluar-ne qualsevol possible reducció." },
+            { "h": "6. Canonades i abeuradors", "p": "Fer el seguiment dels dipòsits, el cabal, la netedat dels abeuradors, les obstruccions i la freqüència de neteja." }
+          ]
+        },
+        {
+          "h": "Com verificar els resultats?",
+          "text": "Compareu dos grups similars quant a raça, edat, pes, alimentació i allotjament. Un grup rep aigua condicionada per Water Vital® i l'altre, aigua estàndard. Registreu el consum d'aigua i de pinso, el pes viu, el guany diari, l'eficiència alimentària, els problemes sanitaris, l'amoníac, les olors i la netedat de la xarxa."
+        }
+      ],
+      "note": {
+        "label": "Important:",
+        "text": "Water Vital® és una tecnologia física de condicionament de l'aigua, i no un desinfectant ni un medicament veterinari. No garanteix el guany de pes, la millora de l'eficiència alimentària, l'eliminació de l'amoníac, de les olors o dels agents patògens, ni la reducció automàtica dels antibiòtics. Mantingueu les anàlisis d'aigua, la gestió de les dejeccions, la ventilació, la higiene, l'alimentació, la vacunació i el seguiment veterinari. Valideu els resultats amb un assaig comparatiu."
+      }
+    },
+    {
+      "id": "chevres",
+      "cat": "elevage",
+      "title": "Water Vital® per a les explotacions de cabres de llet",
+      "subtitle": "Una aigua més viva, cabres més sanes, més llet, més benefici",
+      "lede": "Water Vital® reorganitza l'estructura física de l'aigua i la fa més viva, lleugera i biològicament activa. Cada gota de la vostra granja esdevé una font de salut i de productivitat per a les vostres cabres.",
+      "tags": ["Sense electricitat", "Sense productes químics", "Sense manteniment", "Vida útil de 30 anys", "Garantia de 5 anys"],
+      "photos": [
+        { "img": "chevres", "alt": "Cabres de llet bevent en un abeurador." },
+        { "img": "chevres-lait", "alt": "Llet i formatge de cabra davant d'un ramat." }
+      ],
+      "sections": [
+        {
+          "list": [
+            "Millora la qualitat de l'aigua.",
+            "Dona suport a la salut animal.",
+            "Augmenta la productivitat i la rendibilitat.",
+            "Tecnologia respectuosa amb la natura."
+          ]
+        },
+        {
+          "h": "Els avantatges de Water Vital® per a les explotacions de cabres de llet",
+          "items": [
+            { "h": "Millora la digestió i l'absorció dels aliments", "p": "Millor aprofitament dels aliments i dels minerals." },
+            { "h": "Reforça el sistema immunitari", "p": "Redueix la incidència de les infeccions i el recurs als antibiòtics." },
+            { "h": "Redueix els problemes de mastitis i de coixeses", "p": "Un entorn més sa i costos veterinaris reduïts." },
+            { "h": "Augmenta el consum d'aigua", "p": "Afavoreix una millor producció de llet i una millor qualitat." },
+            { "h": "Augmenta el rendiment i la qualitat de la llet", "p": "Més llet, amb millors continguts de greix i de proteïna." },
+            { "h": "Redueix l'estrès i afavoreix el benestar", "p": "Cabres més tranquil·les, més sanes i més productives." },
+            { "h": "Redueix les olors de fems i d'orina", "p": "Limita molt la formació d'amoníac. Un entorn més net, més fresc i més confortable per als animals i les persones." },
+            { "h": "Millora l'absorció i l'aprofitament dels nutrients", "p": "Millor absorció del calci, del magnesi i dels altres minerals." }
+          ]
+        },
+        {
+          "h": "Dos models",
+          "items": [
+            { "h": "Model per a dipòsit: A l'interior del dipòsit d'aigua", "p": "S'instal·la verticalment a l'interior del dipòsit d'aigua. Reorganitza tota l'aigua del dipòsit i transmet el seu efecte a cada punt de sortida." },
+            { "h": "Model en línia: A la canonada principal", "p": "Es munta horitzontalment a la canonada principal d'entrada d'aigua. Reorganitza l'aigua que hi passa i el seu efecte es propaga per tot el sistema." }
+          ]
+        },
+        {
+          "h": "Com funciona?",
+          "text": "Water Vital® reorganitza les molècules d'aigua en agregats més petits i més uniformes. Abans de Water Vital®: Agregats d'aigua grans, irregulars i poc nombrosos. Després de Water Vital®: Agregats d'aigua petits, uniformes i nombrosos.",
+          "list": [
+            "Redueix la tensió superficial (≈18 %).",
+            "Redueix la mida dels agregats.",
+            "Accelera la penetració cel·lular.",
+            "Augmenta la solubilitat i la dispersió dels minerals."
+          ]
+        },
+        {
+          "h": "Àmbits d'aplicació",
+          "list": [
+            "Sistemes d'abeurament automàtic.",
+            "Dipòsits d'aigua.",
+            "Sistemes de munyida.",
+            "Creixement dels cabrits.",
+            "Estables més nets, menys olors."
+          ]
+        },
+        {
+          "list": [
+            "Menys productes químics i detergents.",
+            "No calen productes químics ni bacteris.",
+            "Senzill, natural i ecològic.",
+            "Vida útil de 30 anys.",
+            "Garantia de 5 anys."
+          ]
+        }
+      ],
+      "closing": "Una aigua viva per a cabres sanes, més llet, més beneficis!"
+    },
+    {
+      "id": "lapins",
+      "cat": "elevage",
+      "title": "Conills més sans, aigua de més qualitat, millors resultats!",
+      "subtitle": "Water Vital®: Tecnologia natural, mineral i aniònica per a la cria de conills",
+      "lede": "Water Vital® millora de manera natural la qualitat de l'aigua de beguda, millora la digestió, reforça la immunitat i crea un entorn més net i més sa, per a una millor productivitat i el benestar animal.",
+      "tags": ["Natural", "Sense productes químics", "Sostenible", "Ecològic", "Tipus en canonada", "Tipus dipòsit", "Garantia de 5 anys"],
+      "photos": [{ "img": "lapins", "alt": "Conills blancs en una granja, sobre palla." }],
+      "sections": [
+        {
+          "h": "Avantatges per a les granges de conills",
+          "items": [
+            { "h": "Aigua de beguda de més qualitat", "p": "Redueix la tensió superficial i millora el gust. Els conills beuen més i es mantenen més ben hidratats." },
+            { "h": "Millor digestió i eficiència alimentària", "p": "Millora l'absorció dels nutrients i la conversió alimentària. Redueix els trastorns digestius." },
+            { "h": "Immunitat reforçada", "p": "Reforça el sistema immunitari i redueix el risc de malalties. Redueix l'ús d'antibiòtics." },
+            { "h": "Redueix les olors i l'amoníac", "p": "Redueix la formació d'amoníac a les dejeccions. Aire més net, millor entorn." },
+            { "h": "Jaç més net i més sec", "p": "Jaços més secs, menys problemes de potes. Millor higiene." }
+          ]
+        },
+        {
+          "h": "Àmbits d'aplicació",
+          "items": [
+            { "h": "Canonades d'aigua de beguda", "p": "Una aigua més neta i més fluida al llarg de les canonades." },
+            { "h": "Sistemes d'abeurament automàtic", "p": "Menys obstruccions, abeuradors que funcionen millor." },
+            { "h": "Instal·lació al dipòsit", "p": "Ideal per a dipòsits i tancs d'emmagatzematge." },
+            { "h": "Subministrament d'aigua de tota la granja", "p": "Una aigua estructurada distribuïda per tota la granja." }
+          ]
+        },
+        {
+          "h": "Com funciona",
+          "text": "Water Vital® reestructura l'estructura física de l'aigua reduint la mida dels grups de molècules. Abans: Grups d'aigua més grans. Després: Grups d'aigua més petits, que cada cèl·lula assimila més fàcilment."
+        },
+        {
+          "h": "Avantatges tècnics",
+          "list": ["Sense electricitat.", "Sense productes químics.", "Sense manteniment.", "Sense pèrdua de pressió.", "Instal·lació fàcil."]
+        },
+        {
+          "h": "Resultats",
+          "items": [
+            { "h": "Conills més sans", "p": "Menys malalties, millor creixement." },
+            { "h": "Millor conversió alimentària", "p": "Més guany de pes, menys malbaratament." },
+            { "h": "Mortalitat reduïda", "p": "Menys pèrdues, més rendibilitat." },
+            { "h": "Menys olors i amoníac", "p": "Un entorn més net i més sa." },
+            { "h": "Cria sostenible", "p": "Resultats duradors per a un futur millor." }
+          ]
+        },
+        {
+          "h": "Instal·lació fàcil",
+          "steps": ["Dipòsit", "Water Vital® tipus en canonada", "Xarxa d'abeurament"],
+          "list": [
+            "Instal·lació en canonada o en dipòsit.",
+            "S'integra fàcilment als sistemes existents.",
+            "No requereix manteniment.",
+            "Funcionament continu i fiable."
+          ]
+        }
+      ],
+      "closing": "Una inversió intel·ligent per a la salut dels vostres conills i la rendibilitat de la vostra granja. Tecnologia natural, resultats demostrats, futur sostenible."
+    },
+    {
+      "id": "odeurs",
+      "cat": "elevage",
+      "title": "Les olors d'origen animal poden afectar el turisme",
+      "subtitle": "Regió de Lisboa, Portugal: Menys pressió d'olors, millor convivència amb el turisme",
+      "lede": "A les zones on les explotacions ramaderes, les zones residencials i els destins turístics són a prop, les olors procedents dels fems, de l'orina i de les matèries orgàniques poden esdevenir una molèstia important. La formació i l'emissió d'amoníac (NH₃) també són factors clau per a la qualitat ambiental de les explotacions i de les zones circumdants.",
+      "tags": ["Ramaderia", "Reducció d'olors", "Protecció del turisme", "Boví", "Porcí", "Aviram"],
+      "photos": [
+        { "img": "odeurs-lisbonne", "alt": "Lisboa, les seves teulades vermelles i el pont sobre el Tajo." },
+        { "img": "odeurs-animaux", "alt": "Una vaca, un porc i una gallina." }
+      ],
+      "sections": [
+        {
+          "h": "Ramaderia i turisme poden conviure",
+          "text": "Reduir les olors a les zones rurals i periurbanes contribueix a:",
+          "list": [
+            "Millorar la qualitat ambiental.",
+            "Reduir les molèsties per als habitants i els visitants.",
+            "Integrar millor les explotacions en el seu territori.",
+            "Protegir la imatge de les zones turístiques.",
+            "Afavorir una relació sostenible entre agricultors, ramaderia i turisme."
+          ]
+        },
+        {
+          "h": "L'enfocament Water Vital®",
+          "text": "Water Vital® és una tecnologia física aplicada a l'aigua que s'utilitza a les explotacions ramaderes: Sense electricitat, sense afegir productes químics a l'aigua, sense manteniment periòdic. En millorar les propietats físiques de l'aigua i afavorir-ne l'aprofitament per part de l'animal, Water Vital® pot contribuir a crear condicions més favorables pel que fa a la digestió, la qualitat de les dejeccions i l'entorn de l'explotació."
+        },
+        {
+          "h": "Beneficis per a les explotacions",
+          "list": [
+            "Millor conservació i disponibilitat de l'aigua.",
+            "Suport a l'eficiència digestiva.",
+            "Reducció de l'amoníac a l'aire i a les dejeccions.",
+            "Menys càrrega orgànica disponible per als processos de descomposició.",
+            "Reducció de les condicions favorables a la formació d'invertebrats.",
+            "Reducció de la intensitat de les olors procedents dels edificis ramaders.",
+            "Entorn més confortable per als animals, els treballadors i les comunitats veïnes."
+          ]
+        },
+        {
+          "h": "Impactes positius",
+          "list": ["Menys molèsties i incomoditat.", "Millor imatge de la destinació.", "Beneficis per al turisme local."]
+        },
+        {
+          "h": "Instal·lació senzilla",
+          "items": [
+            { "h": "Model en canonada", "p": "Instal·lat a la canonada principal de subministrament d'aigua de l'explotació." },
+            { "h": "Model per a dipòsit", "p": "Integrat directament al dipòsit d'aigua." }
+          ]
+        },
+        {
+          "h": "Water Vital®, tecnologia de vitalització de l'aigua",
+          "list": ["Vida útil estimada: 30 anys.", "Garantia: 5 anys."],
+          "text": "Contribueix a un entorn més sa i a la protecció del futur del turisme i de les comunitats locals."
+        }
+      ],
+      "note": {
+        "label": "Cal tenir en compte:",
+        "text": "Els resultats poden variar segons l'espècie animal, l'alimentació, la qualitat de l'aigua, la densitat d'animals, la ventilació, la gestió de les dejeccions i les condicions específiques de cada explotació. Water Vital® es basa en mesuraments objectius (NH₃, anàlisis i observacions sobre el terreny) per quantificar els beneficis."
+      }
+    },
+    {
+      "id": "navires",
+      "cat": "elevage",
+      "title": "Els avantatges de Water Vital® en els vaixells de transport de bestiar viu",
+      "subtitle": "Tecnologia de revitalització de l'aigua, recomanada a tot el món per als vaixells de transport de bestiar viu",
+      "lede": "Water Vital® reestructura l'aigua des de la seva entrada, protegeix el sistema d'aigua de mar, millora l'eficiència del tractament i contribueix a unes condicions de vida més sanes, més confortables i sense estrès per als animals.",
+      "tags": ["Model M300 3\"", "Capacitat: 100 m³/hora", "Cabal: 100 m³/hora", "Garantia de 5 anys", "Vida útil de 30 anys", "Cap manteniment"],
+      "photos": [{ "img": "navire", "alt": "Vaixell de transport de bestiar al mar, amb bestiar boví en primer pla." }],
+      "sections": [
+        {
+          "h": "Esquema d'instal·lació",
+          "text": "Instal·lat horitzontalment a l'entrada de la línia d'alimentació d'aigua de mar.",
+          "steps": ["Aigua de mar", "Water Vital®", "Prefiltració", "Sistema d'osmosi inversa", "Dipòsit d'aigua dolça", "Abeurament dels animals"]
+        },
+        {
+          "list": [
+            "Millora la qualitat de l'aigua.",
+            "Protegeix el sistema.",
+            "Redueix els costos d'explotació.",
+            "Millora la salut animal.",
+            "Redueix les olors i l'amoníac.",
+            "Transport més segur i més confortable."
+          ]
+        },
+        {
+          "h": "Avantatges per al sistema d'osmosi inversa",
+          "list": [
+            "Redueix les incrustacions i els dipòsits minerals.",
+            "Allarga la vida útil de les membranes d'osmosi inversa.",
+            "Assegura un funcionament més eficient de les membranes.",
+            "Redueix la freqüència de neteja in situ (CIP).",
+            "Redueix el consum de productes químics i els costos de consumibles.",
+            "Millora l'eficiència del sistema i la qualitat de l'aigua."
+          ]
+        },
+        {
+          "h": "Avantatges per als animals",
+          "list": [
+            "Els animals beuen més aigua.",
+            "Millora la digestió i l'absorció dels nutrients.",
+            "Redueix les olors i l'amoníac al vaixell.",
+            "Minimitza l'estrès i millora la salut dels animals.",
+            "Els viatges llargs esdevenen més segurs i més confortables.",
+            "Millora la qualitat de l'aire a bord."
+          ]
+        },
+        {
+          "h": "Per què triar Water Vital®?",
+          "list": [
+            "Cap toxicitat ni producte químic.",
+            "Funciona amb l'energia de l'entorn.",
+            "Tecnologia única de fluid intel·ligent (Smart Fluid).",
+            "Llarga vida útil i alt rendiment.",
+            "Instal·lació fàcil.",
+            "No requereix manteniment."
+          ]
+        },
+        {
+          "h": "Estructura de l'aigua: Abans i després",
+          "items": [
+            { "h": "Abans", "p": "Agregats moleculars grans. Aigua menys activa." },
+            { "h": "Després", "p": "Agregats moleculars més petits. Aigua més activa i estructurada." }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "piscine",
+      "cat": "piscines",
+      "title": "Una piscina abans i després de Water Vital®",
+      "sections": [
+        {
+          "items": [
+            { "img": "piscine-avant", "h": "Abans" },
+            { "img": "piscine-apres", "h": "Després", "p": "21 dies després de la posada en funcionament de la tecnologia Water Vital®, sense cap altre tractament." }
+          ]
+        }
+      ]
+    }
+  ]
+}

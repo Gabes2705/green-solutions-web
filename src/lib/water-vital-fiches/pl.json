@@ -1,0 +1,453 @@
+{
+  "title": "Karty informacyjne Water Vital®",
+  "categories": {
+    "science": "Nauka o wodzie",
+    "agriculture": "Rolnictwo",
+    "elevage": "Hodowla zwierząt",
+    "piscines": "Baseny"
+  },
+  "cta": "Poproś o informacje",
+  "fiches": [
+    {
+      "id": "structure",
+      "cat": "science",
+      "title": "Struktura wody",
+      "sections": [
+        {
+          "items": [
+            { "img": "structure-robinet", "h": "Woda z kranu", "p": "Woda pitna, lecz biologicznie martwa." },
+            { "img": "structure-source", "h": "Woda źródlana", "p": "Woda naturalnie żywa." },
+            { "img": "structure-revitalisee", "h": "Woda rewitalizowana", "p": "Żywa woda poddana rewitalizacji." }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "resonance",
+      "cat": "science",
+      "title": "Rezonans molekularny i technologia wody",
+      "subtitle": "Podejście oparte na fizycznym kondycjonowaniu, które wspiera naturalną strukturę wody",
+      "photos": [{ "img": "resonance", "alt": "Dwa urządzenia Water Vital®: Model zbiornikowy i model przepływowy." }],
+      "caption": "Zdjęcia urządzeń mają charakter poglądowy.",
+      "sections": [
+        {
+          "h": "Czym jest rezonans molekularny i jak działa Water Vital®?",
+          "text": "Rezonans molekularny to zjawisko fizyczne, w którym cząsteczka oddziałuje z energią o częstotliwości odpowiadającej jej naturalnym drganiom, co prowadzi do stanu bardziej uporządkowanego i stabilnego. Water Vital® wykorzystuje specjalnie zaprojektowane środowisko oddziaływań fizycznych, aby wspierać naturalne zachowanie drgające cząsteczek wody (H₂O)."
+        },
+        {
+          "h": "1. Ruchy drgające cząsteczki wody (H₂O)",
+          "text": "Cząsteczka wody ma kilka naturalnych rodzajów drgań.",
+          "items": [
+            { "h": "Drganie rozciągające symetryczne", "p": "Jednoczesne skracanie się wiązań O–H." },
+            { "h": "Drganie rozciągające asymetryczne", "p": "Skracanie się jednego wiązania O–H przy jednoczesnym wydłużaniu się drugiego." },
+            { "h": "Drganie zginające", "p": "Zmiana kąta wiązania H–O–H." }
+          ]
+        },
+        {
+          "h": "2. Dynamiczne wiązania wodorowe",
+          "text": "Cząsteczki wody są połączone wiązaniami wodorowymi, które nieustannie powstają i zanikają, tworząc dynamiczną i elastyczną sieć."
+        },
+        {
+          "h": "3. Rezonans i transfer energii",
+          "text": "Gdy cząsteczka oddziałuje z energią odpowiadającą jej naturalnej częstotliwości drgań, energia ta może zostać przekazana sąsiednim cząsteczkom. Zjawisko to nazywa się rezonansowym transferem energii."
+        },
+        {
+          "h": "Proponowana zasada działania Water Vital®",
+          "steps": [
+            "Woda naturalna: Cząsteczki H₂O i rozpuszczone minerały.",
+            "Water Vital®: Oddziaływanie fizyczne i hipoteza rezonansu.",
+            "Oddziaływanie międzycząsteczkowe: Możliwy wpływ na wiązania wodorowe i oddziaływania woda-minerały.",
+            "Cel, woda kondycjonowana fizycznie: Poprawa wykorzystania i parametrów użytkowych wody bez dodawania środków chemicznych."
+          ]
+        },
+        {
+          "h": "Rezultaty: Potencjalne korzyści",
+          "list": [
+            "Ograniczenie powstawania kamienia.",
+            "Wspieranie pobierania składników pokarmowych (rolnictwo).",
+            "Lepsze pobieranie wody i lepsze trawienie (hodowla zwierząt).",
+            "Ograniczenie osadów i nagromadzeń (przemysł).",
+            "Poprawa parametrów ścieków.",
+            "Wspieranie jakości wody w basenach i domowych instalacjach wodnych."
+          ]
+        },
+        {
+          "h": "Obszary zastosowań",
+          "list": ["Hodowla zwierząt", "Rolnictwo", "Przemysł", "Hotele", "Ścieki", "Baseny", "Dom i willa", "Woda źródlana i woda pitna"]
+        },
+        {
+          "h": "Główne publikacje naukowe dotyczące rezonansu molekularnego i struktury wody",
+          "list": [
+            "S. Woutersen i H. J. Bakker, Nature 402, 507–509 (1999). DOI: 10.1038/990058. Rezonansowy transfer energii drgań w ciekłej wodzie.",
+            "M. L. Cowan et al., R. J. D. Miller, Nature 434, 199–202 (2005). DOI: 10.1038/nature03383. Ultraszybka dynamika sieci wiązań wodorowych i redystrybucja energii."
+          ]
+        }
+      ],
+      "note": {
+        "label": "Ważna uwaga:",
+        "text": "Badania te nie potwierdzają bezpośrednio technologii Water Vital®. Konkretny mechanizm działania urządzenia i jego wpływ na wodę należy ocenić za pomocą kontrolowanych pomiarów i badań doświadczalnych."
+      }
+    },
+    {
+      "id": "agrumes",
+      "cat": "agriculture",
+      "title": "Water Vital® dla cytrusów",
+      "subtitle": "Potencjalny wpływ na wodę, korzenie i odżywianie mineralne",
+      "lede": "Propozycja oceny w sadzie wpływu Water Vital® na gospodarkę wodną, dostępność składników mineralnych i produkcję cytrusów.",
+      "photos": [{ "img": "agrumes", "alt": "Korzenie drzewa pomarańczowego w glebie, z kroplami wody." }],
+      "caption": "Zdjęcie poglądowe.",
+      "sections": [
+        {
+          "h": "Potencjalne efekty Water Vital® do potwierdzenia w sadzie",
+          "items": [
+            { "h": "1. Rozwój systemu korzeniowego", "p": "Ocenić wzrost korzeni drobnych i stopień penetracji gleby przez korzenie." },
+            { "h": "2. Składniki mineralne i ich pobieranie", "p": "Ocenić rozpuszczalność i dostępność składników mineralnych w strefie korzeniowej, a następnie ich pobieranie na podstawie analiz liści." },
+            { "h": "3. Materia organiczna i gleba", "p": "Monitorować mineralizację materii organicznej do przyswajalnych składników pokarmowych oraz reakcję drzew." },
+            { "h": "4. Efektywność nawadniania", "p": "Porównać ilość zastosowanej wody, równomierność nawadniania oraz produkcję na metr sześcienny." },
+            { "h": "5. Plon i kaliber", "p": "Zmierzyć plon handlowy, kaliber i wyrównanie owoców." },
+            { "h": "6. Jakość cytrusów", "p": "Przeanalizować °Brix, kwasowość, zawartość soku, barwę i stan skórki." }
+          ]
+        },
+        {
+          "h": "Jak sprawdzić efekty",
+          "text": "Porównaj kwatery z Water Vital® i bez niego w podobnych warunkach. Zapisuj dane o wodzie, nawozach, plonie i jakości. Kontroluj glebę, wodę i liście, aby śledzić składniki mineralne. Oceniaj każdą zmianę oddzielnie."
+        }
+      ],
+      "note": {
+        "label": "Ważne:",
+        "text": "Konkretne efekty Water Vital® należy wykazać w badaniach porównawczych. Nie ograniczaj nawadniania ani nawożenia bez analiz, monitoringu i doradztwa agronomicznego. Ochrona sadu pozostaje niezbędna."
+      }
+    },
+    {
+      "id": "lavage",
+      "cat": "agriculture",
+      "title": "Water Vital®: Mycie i pakowanie",
+      "subtitle": "Higiena, świeżość i trwałość owoców, warzyw i warzyw liściowych",
+      "lede": "Test na miejscu w celu oceny lepszego kontaktu wody z natką pietruszki, sałatą, dymką i innymi produktami podczas mycia i pakowania.",
+      "photos": [{ "img": "lavage", "alt": "Sałata, natka pietruszki, dymka i pomidory pod strumieniami linii myjącej." }],
+      "caption": "Zdjęcie poglądowe.",
+      "sections": [
+        {
+          "h": "Potencjalne korzyści do potwierdzenia na miejscu",
+          "items": [
+            { "h": "1. Czyszczenie powierzchni", "p": "Sprzyjać równomiernemu rozprowadzaniu wody na liściach i nierównościach, aby pomóc usunąć ziemię, kurz i pozostałości z powierzchni." },
+            { "h": "2. Powtarzalność mycia", "p": "Dążyć do bardziej równomiernego zwilżania i płukania natki pietruszki, sałaty, dymki i innych delikatnych produktów." },
+            { "h": "3. Ochrona linii", "p": "Monitorować osady w przewodach, zbiornikach i dyszach, spadki ciśnienia oraz częstotliwość czyszczenia." },
+            { "h": "4. Witalność i świeżość", "p": "Może pomóc zachować witalność, jędrność i świeżość, ograniczając więdnięcie i utratę masy. Do sprawdzenia w porównaniu." },
+            { "h": "5. Trwałość", "p": "Zmierzyć wpływ równomiernego mycia i płukania na jakość i trwałość przy tym samym łańcuchu chłodniczym." },
+            { "h": "6. Mierzalna efektywność", "p": "Rejestrować zużycie wody na tonę, czas trwania procesu, ponowne mycia, straty i ilość nadającą się do pakowania." }
+          ]
+        },
+        {
+          "h": "Jak sprawdzić wyniki?",
+          "text": "Podzielić tę samą partię zbioru na dwie grupy. Jedną myć wodą kondycjonowaną przez Water Vital®, a drugą zwykle stosowaną wodą. Zachować identyczny czas, temperaturę, dopuszczony środek dezynfekujący, suszenie, pakowanie i łańcuch chłodniczy. Porównać czystość, mętność, barwę, więdnięcie, utratę masy, psucie się i trwałość."
+        }
+      ],
+      "note": {
+        "label": "Ważne:",
+        "text": "Water Vital® fizycznie kondycjonuje wodę; nie jest to ani środek dezynfekujący, ani system sterylizacji. Nie zastępuje wody pitnej, dopuszczonych środków dezynfekujących, filtracji, systemu HACCP, higieny ani łańcucha chłodniczego. Wyniki należy potwierdzić badaniami porównawczymi i analizami laboratoryjnymi."
+      }
+    },
+    {
+      "id": "bovins",
+      "cat": "elevage",
+      "title": "Water Vital® w tuczu bydła",
+      "subtitle": "Od gospodarki wodą do pojenia po wzrost i efektywność tuczu",
+      "lede": "Propozycja oceny w warunkach terenowych pobierania wody, trawienia, wykorzystania paszy, przyrostu masy ciała, amoniaku, odorów i instalacji wodnej.",
+      "photos": [{ "img": "bovins", "alt": "Bydło opasowe pijące z poidła ze stali nierdzewnej." }],
+      "caption": "Zdjęcie poglądowe.",
+      "sections": [
+        {
+          "h": "Potencjalne korzyści do potwierdzenia w Twoim gospodarstwie",
+          "items": [
+            { "h": "1. Pobieranie wody", "p": "Ocenić dzienną ilość pobieranej wody i regularność pojenia bydła." },
+            { "h": "2. Trawienie i wykorzystanie paszy", "p": "Czysta woda, dostępna w wystarczającej ilości, sprzyja nawodnieniu, prawidłowemu funkcjonowaniu żwacza i pobraniu suchej masy." },
+            { "h": "3. Wzrost i przyrost masy ciała", "p": "Monitorować masę ciała, średni przyrost dobowy, kondycję oraz czas trwania cyklu tuczu." },
+            { "h": "4. Efektywność paszowa i monitoring zdrowia", "p": "Porównać zużycie paszy na kilogram przyrostu, problemy zdrowotne, leczenie weterynaryjne i stosowanie antybiotyków." },
+            { "h": "5. Amoniak i odory", "p": "Zmierzyć stężenie amoniaku i intensywność odorów w budynku i w strefach odchodów, aby ocenić ewentualne ograniczenie." },
+            { "h": "6. Rurociągi i poidła", "p": "Monitorować osady, przepływ, czystość poideł, niedrożności i częstotliwość czyszczenia." }
+          ]
+        },
+        {
+          "h": "Jak sprawdzić wyniki?",
+          "text": "Porównaj dwie grupy podobne pod względem rasy, wieku, masy ciała, żywienia i warunków utrzymania. Jedna grupa otrzymuje wodę kondycjonowaną przez Water Vital®, a druga wodę standardową. Rejestruj pobranie wody i paszy, masę ciała, przyrost dobowy, efektywność paszową, problemy zdrowotne, amoniak, odory i czystość instalacji."
+        }
+      ],
+      "note": {
+        "label": "Ważne:",
+        "text": "Water Vital® to fizyczna technologia kondycjonowania wody, a nie środek dezynfekujący ani produkt leczniczy weterynaryjny. Nie gwarantuje przyrostu masy ciała, poprawy efektywności paszowej, eliminacji amoniaku, odorów ani patogenów, ani automatycznego ograniczenia stosowania antybiotyków. Kontynuuj analizy wody, gospodarkę odchodami, wentylację, higienę, żywienie, szczepienia i nadzór weterynaryjny. Potwierdź wyniki w badaniu porównawczym."
+      }
+    },
+    {
+      "id": "chevres",
+      "cat": "elevage",
+      "title": "Water Vital® dla gospodarstw kóz mlecznych",
+      "subtitle": "Bardziej żywa woda, zdrowsze kozy, więcej mleka, większy zysk",
+      "lede": "Water Vital® porządkuje fizyczną strukturę wody, czyniąc ją bardziej żywą, lekką i biologicznie aktywną. Każda kropla w Twoim gospodarstwie staje się źródłem zdrowia i produktywności Twoich kóz.",
+      "tags": ["Bez prądu", "Bez środków chemicznych", "Bezobsługowe", "Żywotność 30 lat", "Gwarancja 5 lat"],
+      "photos": [
+        { "img": "chevres", "alt": "Kozy mleczne pijące z poidła." },
+        { "img": "chevres-lait", "alt": "Kozie mleko i ser na tle stada." }
+      ],
+      "sections": [
+        {
+          "list": [
+            "Poprawia jakość wody.",
+            "Wspiera zdrowie zwierząt.",
+            "Zwiększa produktywność i rentowność.",
+            "Technologia przyjazna naturze."
+          ]
+        },
+        {
+          "h": "Korzyści z Water Vital® dla gospodarstw kóz mlecznych",
+          "items": [
+            { "h": "Poprawia trawienie i wchłanianie paszy", "p": "Lepsze wykorzystanie pasz i składników mineralnych." },
+            { "h": "Wzmacnia układ odpornościowy", "p": "Zmniejsza częstość zakażeń i stosowanie antybiotyków." },
+            { "h": "Ogranicza problemy z zapaleniem wymienia i kulawizną", "p": "Zdrowsze środowisko i niższe koszty weterynaryjne." },
+            { "h": "Zwiększa pobieranie wody", "p": "Sprzyja lepszej produkcji mleka i lepszej jego jakości." },
+            { "h": "Zwiększa wydajność i jakość mleka", "p": "Więcej mleka o wyższej zawartości tłuszczu i białka." },
+            { "h": "Zmniejsza stres i sprzyja dobrostanowi", "p": "Spokojniejsze, zdrowsze i bardziej produktywne kozy." },
+            { "h": "Ogranicza odory obornika i moczu", "p": "Znacznie ogranicza powstawanie amoniaku. Czystsze, świeższe i bardziej komfortowe środowisko dla zwierząt i ludzi." },
+            { "h": "Poprawia wchłanianie i wykorzystanie składników pokarmowych", "p": "Lepsze wchłanianie wapnia, magnezu i innych składników mineralnych." }
+          ]
+        },
+        {
+          "h": "Dwa modele",
+          "items": [
+            { "h": "Model zbiornikowy: Wewnątrz zbiornika na wodę", "p": "Montowany pionowo wewnątrz zbiornika na wodę. Porządkuje całą wodę w zbiorniku i przenosi swoje działanie na każdy punkt poboru." },
+            { "h": "Model przepływowy: Na głównym przewodzie", "p": "Montowany poziomo na głównym przewodzie doprowadzającym wodę. Porządkuje przepływającą przez niego wodę, a jego działanie rozprzestrzenia się w całym systemie." }
+          ]
+        },
+        {
+          "h": "Jak to działa?",
+          "text": "Water Vital® porządkuje cząsteczki wody w mniejsze i bardziej jednorodne skupiska. Przed Water Vital®: Duże, nieregularne i nieliczne skupiska wody. Po Water Vital®: Małe, jednorodne i liczne skupiska wody.",
+          "list": [
+            "Zmniejsza napięcie powierzchniowe (≈18%).",
+            "Zmniejsza rozmiar skupisk.",
+            "Przyspiesza przenikanie do komórek.",
+            "Zwiększa rozpuszczalność i rozproszenie składników mineralnych."
+          ]
+        },
+        {
+          "h": "Obszary zastosowań",
+          "list": [
+            "Automatyczne systemy pojenia.",
+            "Zbiorniki na wodę.",
+            "Systemy udojowe.",
+            "Wzrost koźląt.",
+            "Czystsze budynki, mniej odorów."
+          ]
+        },
+        {
+          "list": [
+            "Mniej środków chemicznych i detergentów.",
+            "Nie są potrzebne żadne środki chemiczne ani bakterie.",
+            "Proste, naturalne i ekologiczne.",
+            "Żywotność 30 lat.",
+            "Gwarancja 5 lat."
+          ]
+        }
+      ],
+      "closing": "Żywa woda dla zdrowych kóz, więcej mleka, większe zyski!"
+    },
+    {
+      "id": "lapins",
+      "cat": "elevage",
+      "title": "Zdrowsze króliki, lepsza jakość wody, lepsze wyniki!",
+      "subtitle": "Water Vital®: Naturalna, mineralna i anionowa technologia dla chowu królików",
+      "lede": "Water Vital® w naturalny sposób poprawia jakość wody do picia, usprawnia trawienie, wzmacnia odporność i tworzy czystsze, zdrowsze środowisko, zapewniając lepszą produktywność i dobrostan zwierząt.",
+      "tags": ["Naturalne", "Bez środków chemicznych", "Trwałe", "Ekologiczne", "Typ przepływowy", "Typ zbiornikowy", "Gwarancja 5 lat"],
+      "photos": [{ "img": "lapins", "alt": "Białe króliki w fermie, na słomie." }],
+      "sections": [
+        {
+          "h": "Korzyści dla ferm królików",
+          "items": [
+            { "h": "Woda do picia lepszej jakości", "p": "Zmniejsza napięcie powierzchniowe i poprawia smak. Króliki piją więcej i są lepiej nawodnione." },
+            { "h": "Lepsze trawienie i efektywność paszowa", "p": "Poprawia wchłanianie składników pokarmowych i wykorzystanie paszy. Ogranicza zaburzenia trawienne." },
+            { "h": "Wzmocniona odporność", "p": "Wzmacnia układ odpornościowy i zmniejsza ryzyko chorób. Ogranicza stosowanie antybiotyków." },
+            { "h": "Ogranicza odory i amoniak", "p": "Ogranicza powstawanie amoniaku w odchodach. Czystsze powietrze, lepsze środowisko." },
+            { "h": "Czystsza i suchsza ściółka", "p": "Suchsza ściółka, mniej problemów z łapami. Lepsza higiena." }
+          ]
+        },
+        {
+          "h": "Obszary zastosowań",
+          "items": [
+            { "h": "Przewody wody do picia", "p": "Czystsza i płynniej przepływająca woda na całej długości przewodów." },
+            { "h": "Automatyczne systemy pojenia", "p": "Mniej zatorów, lepiej działające poidła." },
+            { "h": "Montaż przy zbiorniku", "p": "Idealny do zbiorników na wodę i zbiorników magazynowych." },
+            { "h": "Zaopatrzenie w wodę całej fermy", "p": "Woda strukturyzowana rozprowadzana po całej fermie." }
+          ]
+        },
+        {
+          "h": "Jak to działa",
+          "text": "Water Vital® zmienia fizyczną strukturę wody, zmniejszając rozmiar grup cząsteczek. Przed: Większe grupy cząsteczek wody. Po: Mniejsze grupy cząsteczek wody, łatwiej przyswajane przez każdą komórkę."
+        },
+        {
+          "h": "Zalety techniczne",
+          "list": ["Brak zasilania elektrycznego.", "Brak środków chemicznych.", "Brak konserwacji.", "Brak spadku ciśnienia.", "Łatwy montaż."]
+        },
+        {
+          "h": "Wyniki",
+          "items": [
+            { "h": "Zdrowsze króliki", "p": "Mniej chorób, lepszy wzrost." },
+            { "h": "Lepsze wykorzystanie paszy", "p": "Większy przyrost masy, mniej strat paszy." },
+            { "h": "Niższa śmiertelność", "p": "Mniej strat, większa rentowność." },
+            { "h": "Mniej odorów i amoniaku", "p": "Czystsze i zdrowsze środowisko." },
+            { "h": "Zrównoważony chów", "p": "Trwałe wyniki dla lepszej przyszłości." }
+          ]
+        },
+        {
+          "h": "Łatwy montaż",
+          "steps": ["Zbiornik", "Water Vital® typ przepływowy", "Instalacja pojenia"],
+          "list": [
+            "Montaż na przewodzie lub na zbiorniku.",
+            "Łatwo integruje się z istniejącymi systemami.",
+            "Nie wymaga konserwacji.",
+            "Ciągła i niezawodna praca."
+          ]
+        }
+      ],
+      "closing": "Mądra inwestycja w zdrowie Twoich królików i rentowność Twojej fermy. Naturalna technologia, sprawdzone wyniki, zrównoważona przyszłość."
+    },
+    {
+      "id": "odeurs",
+      "cat": "elevage",
+      "title": "Odory pochodzenia zwierzęcego mogą wpływać na turystykę",
+      "subtitle": "Region Lizbony, Portugalia: Mniejsza uciążliwość zapachowa, lepsze współistnienie z turystyką",
+      "lede": "Na obszarach, gdzie gospodarstwa hodowlane, tereny mieszkalne i miejsca turystyczne znajdują się blisko siebie, odory pochodzące z obornika, moczu i materii organicznej mogą stać się poważną uciążliwością. Powstawanie i emisja amoniaku (NH₃) są również kluczowymi czynnikami dla jakości środowiska w gospodarstwach i na otaczających je terenach.",
+      "tags": ["Hodowla zwierząt", "Ograniczenie odorów", "Ochrona turystyki", "Bydło", "Trzoda chlewna", "Drób"],
+      "photos": [
+        { "img": "odeurs-lisbonne", "alt": "Lizbona, jej czerwone dachy i most na Tagu." },
+        { "img": "odeurs-animaux", "alt": "Krowa, świnia i kura." }
+      ],
+      "sections": [
+        {
+          "h": "Hodowla zwierząt i turystyka mogą współistnieć",
+          "text": "Ograniczanie odorów na obszarach wiejskich i podmiejskich przyczynia się do:",
+          "list": [
+            "Poprawy jakości środowiska.",
+            "Zmniejszenia uciążliwości dla mieszkańców i odwiedzających.",
+            "Lepszej integracji gospodarstw z otoczeniem.",
+            "Ochrony wizerunku obszarów turystycznych.",
+            "Budowania trwałych relacji między rolnikami, hodowlą zwierząt a turystyką."
+          ]
+        },
+        {
+          "h": "Podejście Water Vital®",
+          "text": "Water Vital® to fizyczna technologia stosowana do wody wykorzystywanej w gospodarstwach hodowlanych: Bez zasilania elektrycznego, bez dodawania środków chemicznych do wody, bez okresowej konserwacji. Poprawiając fizyczne właściwości wody i sprzyjając jej wykorzystaniu przez zwierzę, Water Vital® może przyczynić się do stworzenia korzystniejszych warunków w zakresie trawienia, jakości odchodów i środowiska w budynkach inwentarskich."
+        },
+        {
+          "h": "Korzyści dla gospodarstw",
+          "list": [
+            "Lepsze zachowanie i dostępność wody.",
+            "Wspieranie efektywności trawienia.",
+            "Ograniczenie amoniaku w powietrzu i w odchodach.",
+            "Mniejszy ładunek organiczny dostępny dla procesów rozkładu.",
+            "Ograniczenie warunków sprzyjających rozwojowi bezkręgowców.",
+            "Zmniejszenie intensywności odorów z budynków inwentarskich.",
+            "Bardziej komfortowe środowisko dla zwierząt, pracowników i okolicznych społeczności."
+          ]
+        },
+        {
+          "h": "Pozytywne skutki",
+          "list": ["Mniej uciążliwości i dyskomfortu.", "Lepszy wizerunek miejsca docelowego.", "Korzyści dla lokalnej turystyki."]
+        },
+        {
+          "h": "Prosty montaż",
+          "items": [
+            { "h": "Model na rurociąg", "p": "Montowany na głównym przewodzie zasilającym gospodarstwo w wodę." },
+            { "h": "Model do zbiornika", "p": "Montowany bezpośrednio w zbiorniku na wodę." }
+          ]
+        },
+        {
+          "h": "Water Vital®, technologia witalizacji wody",
+          "list": ["Szacowana żywotność: 30 lat.", "Gwarancja: 5 lat."],
+          "text": "Przyczynia się do zdrowszego środowiska oraz do ochrony przyszłości turystyki i lokalnych społeczności."
+        }
+      ],
+      "note": {
+        "label": "Uwaga:",
+        "text": "Wyniki mogą się różnić w zależności od gatunku zwierząt, żywienia, jakości wody, obsady, wentylacji, gospodarki odchodami i specyficznych warunków każdego gospodarstwa. Water Vital® opiera się na obiektywnych pomiarach (NH₃, analizy i obserwacje terenowe), aby określić korzyści ilościowo."
+      }
+    },
+    {
+      "id": "navires",
+      "cat": "elevage",
+      "title": "Korzyści z Water Vital® na statkach do przewozu żywych zwierząt",
+      "subtitle": "Technologia rewitalizacji wody, zalecana na całym świecie dla statków do przewozu żywych zwierząt",
+      "lede": "Water Vital® zmienia strukturę wody już na wejściu, chroni instalację wody morskiej, poprawia skuteczność uzdatniania i przyczynia się do zdrowszych, bardziej komfortowych i wolnych od stresu warunków życia zwierząt.",
+      "tags": ["Model M300 3\"", "Wydajność: 100 m³/godz.", "Przepływ: 100 m³/godz.", "Gwarancja 5 lat", "Żywotność 30 lat", "Bezobsługowe"],
+      "photos": [{ "img": "navire", "alt": "Statek do przewozu zwierząt na morzu, na pierwszym planie bydło." }],
+      "sections": [
+        {
+          "h": "Schemat instalacji",
+          "text": "Montowany poziomo na wejściu linii zasilającej wodą morską.",
+          "steps": ["Woda morska", "Water Vital®", "Filtracja wstępna", "System odwróconej osmozy", "Zbiornik wody słodkiej", "Pojenie zwierząt"]
+        },
+        {
+          "list": [
+            "Poprawia jakość wody.",
+            "Chroni system.",
+            "Obniża koszty eksploatacji.",
+            "Poprawia zdrowie zwierząt.",
+            "Ogranicza odory i amoniak.",
+            "Bezpieczniejszy i bardziej komfortowy transport."
+          ]
+        },
+        {
+          "h": "Korzyści dla systemu odwróconej osmozy",
+          "list": [
+            "Ogranicza powstawanie kamienia i osadów mineralnych.",
+            "Wydłuża żywotność membran odwróconej osmozy.",
+            "Zapewnia wydajniejszą pracę membran.",
+            "Zmniejsza częstotliwość mycia w miejscu (CIP).",
+            "Ogranicza zużycie środków chemicznych i koszty materiałów eksploatacyjnych.",
+            "Poprawia wydajność systemu i jakość wody."
+          ]
+        },
+        {
+          "h": "Korzyści dla zwierząt",
+          "list": [
+            "Zwierzęta piją więcej wody.",
+            "Poprawia trawienie i wchłanianie składników pokarmowych.",
+            "Ogranicza odory i amoniak na statku.",
+            "Minimalizuje stres i poprawia zdrowie zwierząt.",
+            "Długie rejsy stają się bezpieczniejsze i bardziej komfortowe.",
+            "Poprawia jakość powietrza na pokładzie."
+          ]
+        },
+        {
+          "h": "Dlaczego Water Vital®?",
+          "list": [
+            "Brak toksyczności i środków chemicznych.",
+            "Działa dzięki energii otoczenia.",
+            "Unikalna technologia inteligentnego płynu (Smart Fluid).",
+            "Długa żywotność i wysoka wydajność.",
+            "Łatwy montaż.",
+            "Nie wymaga konserwacji."
+          ]
+        },
+        {
+          "h": "Struktura wody: Przed i po",
+          "items": [
+            { "h": "Przed", "p": "Duże skupiska cząsteczek. Mniej aktywna woda." },
+            { "h": "Po", "p": "Mniejsze skupiska cząsteczek. Bardziej aktywna i ustrukturyzowana woda." }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "piscine",
+      "cat": "piscines",
+      "title": "Basen przed zastosowaniem Water Vital® i po nim",
+      "sections": [
+        {
+          "items": [
+            { "img": "piscine-avant", "h": "Przed" },
+            { "img": "piscine-apres", "h": "Po", "p": "21 dni po uruchomieniu technologii Water Vital®, bez stosowania żadnego innego uzdatniania." }
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,453 @@
+{
+  "title": "Water Vital® fact sheets",
+  "categories": {
+    "science": "The science of water",
+    "agriculture": "Agriculture",
+    "elevage": "Livestock",
+    "piscines": "Swimming pools"
+  },
+  "cta": "Request information",
+  "fiches": [
+    {
+      "id": "structure",
+      "cat": "science",
+      "title": "The structure of water",
+      "sections": [
+        {
+          "items": [
+            { "img": "structure-robinet", "h": "Tap water", "p": "Drinkable water, but biologically dead." },
+            { "img": "structure-source", "h": "Spring water", "p": "Naturally living water." },
+            { "img": "structure-revitalisee", "h": "Revitalised water", "p": "Living water, revitalised." }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "resonance",
+      "cat": "science",
+      "title": "Molecular Resonance and Water Technology",
+      "subtitle": "A Physical Conditioning Approach that Supports the Natural Structure of Water",
+      "photos": [{ "img": "resonance", "alt": "The two Water Vital® devices: The tank model and the in-line model." }],
+      "caption": "Device images are representative.",
+      "sections": [
+        {
+          "h": "What is molecular resonance and how does Water Vital® work?",
+          "text": "Molecular resonance is a physical phenomenon in which a molecule interacts with energy at its natural vibrational frequency, leading to a more organised and stable state. Water Vital® uses a specially designed physical interaction environment to support the natural vibrational behaviour of water molecules (H₂O)."
+        },
+        {
+          "h": "1. Vibrational Motions of the Water Molecule (H₂O)",
+          "text": "The water molecule has several natural vibration modes.",
+          "items": [
+            { "h": "Symmetric stretching", "p": "Both O–H bonds shorten at the same time." },
+            { "h": "Asymmetric stretching", "p": "One O–H bond shortens while the other lengthens." },
+            { "h": "Bending vibration", "p": "The H–O–H bond angle changes." }
+          ]
+        },
+        {
+          "h": "2. Dynamic Hydrogen Bonds",
+          "text": "Water molecules are linked by hydrogen bonds that constantly form and break, creating a dynamic and flexible network."
+        },
+        {
+          "h": "3. Resonance and Energy Transfer",
+          "text": "When a molecule interacts with energy matching its natural vibrational frequency, the energy can be transferred to neighbouring molecules. This phenomenon is called resonance energy transfer."
+        },
+        {
+          "h": "Proposed operating principle of Water Vital®",
+          "steps": [
+            "Natural water: H₂O molecules and dissolved minerals.",
+            "Water Vital®: Physical interaction and resonance hypothesis.",
+            "Intermolecular interaction: Possible effects on hydrogen bonds and water–mineral interactions.",
+            "Goal, physically conditioned water: To improve water use and performance without adding chemicals."
+          ]
+        },
+        {
+          "h": "Results – Potential Benefits",
+          "list": [
+            "Reduction of limescale formation.",
+            "Support for nutrient uptake (Agriculture).",
+            "Improved water intake and digestion performance (Livestock).",
+            "Reduction of deposits and accumulation (Industry).",
+            "Improvement in wastewater parameters.",
+            "Quality support for pools and domestic water systems."
+          ]
+        },
+        {
+          "h": "Fields of application",
+          "list": ["Livestock", "Agriculture", "Industry", "Hotels", "Wastewater", "Swimming pools", "Homes and villas", "Spring water and drinking water"]
+        },
+        {
+          "h": "Key scientific publications on molecular resonance and water structure",
+          "list": [
+            "S. Woutersen and H. J. Bakker, Nature 402, 507–509 (1999). DOI: 10.1038/990058. Resonant intermolecular transfer of vibrational energy in liquid water.",
+            "M. L. Cowan et al., R. J. D. Miller, Nature 434, 199–202 (2005). DOI: 10.1038/nature03383. Ultrafast dynamics of the hydrogen-bond network and energy redistribution."
+          ]
+        }
+      ],
+      "note": {
+        "label": "Important Note:",
+        "text": "These studies do not directly validate Water Vital® technology. The device's specific mechanism and its effects on water must be assessed through controlled measurements and experimental trials."
+      }
+    },
+    {
+      "id": "agrumes",
+      "cat": "agriculture",
+      "title": "Water Vital® for citrus",
+      "subtitle": "Potential effects on water, roots and mineral nutrition",
+      "lede": "A proposed orchard evaluation of the effects of Water Vital® on water management, mineral availability and citrus production.",
+      "photos": [{ "img": "agrumes", "alt": "Orange tree roots in the soil, with water droplets." }],
+      "caption": "Illustrative image.",
+      "sections": [
+        {
+          "h": "Potential effects of Water Vital® to validate in the orchard",
+          "items": [
+            { "h": "1. Root development", "p": "Assess fine-root growth and exploration of the soil volume." },
+            { "h": "2. Minerals and uptake", "p": "Assess the solubility and availability of mineral elements in the root zone, then their uptake through leaf analysis." },
+            { "h": "3. Organic matter and soil", "p": "Monitor the mineralisation of organic matter into plant-available nutrients and the trees' response." },
+            { "h": "4. Irrigation efficiency", "p": "Compare the volume of water applied, uniformity and yield per cubic metre." },
+            { "h": "5. Yield and fruit size", "p": "Measure marketable yield, fruit size and fruit uniformity." },
+            { "h": "6. Citrus quality", "p": "Analyse °Brix, acidity, juice content, colour and peel condition." }
+          ]
+        },
+        {
+          "h": "How to verify the effects",
+          "text": "Compare blocks with and without Water Vital® under similar conditions. Record water, fertiliser, yield and quality. Test soil, water and leaves to track minerals. Assess each change separately."
+        }
+      ],
+      "note": {
+        "label": "Important:",
+        "text": "The specific effects of Water Vital® must be demonstrated through comparative trials. Do not reduce irrigation or fertilisation without analyses, monitoring and agronomic advice. Orchard protection remains essential."
+      }
+    },
+    {
+      "id": "lavage",
+      "cat": "agriculture",
+      "title": "Water Vital®: Washing and packing",
+      "subtitle": "Hygiene, freshness and shelf life of fruit, vegetables and leafy greens",
+      "lede": "On-site trial to assess improved water contact with parsley, lettuce, spring onions and other produce during washing and packing.",
+      "photos": [{ "img": "lavage", "alt": "Lettuce, parsley, spring onions and tomatoes under the sprays of a washing line." }],
+      "caption": "Illustrative image.",
+      "sections": [
+        {
+          "h": "Potential benefits to validate on site",
+          "items": [
+            { "h": "1. Surface cleaning", "p": "Promote even water distribution over leaves and uneven surfaces to help remove soil, dust and surface residues." },
+            { "h": "2. Washing consistency", "p": "Aim for more even wetting and rinsing of parsley, lettuce, spring onions and other delicate produce." },
+            { "h": "3. Line protection", "p": "Monitor deposits in pipes, tanks and nozzles, pressure losses and cleaning frequency." },
+            { "h": "4. Vitality and freshness", "p": "May help preserve vitality, firmness and freshness, limiting wilting and weight loss. To be verified by comparison." },
+            { "h": "5. Shelf life", "p": "Measure how even washing and rinsing contribute to quality and shelf life, with the same cold chain." },
+            { "h": "6. Measurable efficiency", "p": "Record water used per tonne, process time, rewashes, losses and the quantity fit for packing." }
+          ]
+        },
+        {
+          "h": "How to verify the results?",
+          "text": "Split a single harvest batch into two groups. Wash one with water conditioned by Water Vital® and the other with the usual water. Keep time, temperature, approved disinfectant, drying, packing and cold chain identical. Compare cleanliness, turbidity, colour, wilting, weight loss, spoilage and shelf life."
+        }
+      ],
+      "note": {
+        "label": "Important:",
+        "text": "Water Vital® conditions water physically; it is neither a disinfectant nor a sterilisation system. It does not replace potable water, approved disinfectants, filtration, the HACCP system, hygiene or the cold chain. Confirm results through comparative trials and laboratory analyses."
+      }
+    },
+    {
+      "id": "bovins",
+      "cat": "elevage",
+      "title": "Water Vital® in beef cattle finishing units",
+      "subtitle": "From drinking water management to growth and finishing efficiency",
+      "lede": "A proposed field evaluation of water intake, digestion, feed utilisation, weight gain, ammonia, odours and the water network.",
+      "photos": [{ "img": "bovins", "alt": "Finishing cattle drinking at a stainless steel trough." }],
+      "caption": "Illustrative image.",
+      "sections": [
+        {
+          "h": "Potential benefits to validate on your farm",
+          "items": [
+            { "h": "1. Water intake", "p": "Assess daily volume consumed and the regularity of the cattle's drinking." },
+            { "h": "2. Digestion and feed utilisation", "p": "Clean water, available in sufficient quantity, supports hydration, normal rumen function and dry matter intake." },
+            { "h": "3. Growth and weight gain", "p": "Monitor live weight, average daily gain, body condition and the length of the finishing cycle." },
+            { "h": "4. Feed efficiency and health monitoring", "p": "Compare feed consumed per kilogram of gain, health problems, veterinary treatments and antibiotic use." },
+            { "h": "5. Ammonia and odours", "p": "Measure ammonia concentration and odour intensity in the building and manure areas to assess any possible reduction." },
+            { "h": "6. Pipes and troughs", "p": "Monitor deposits, flow rate, trough cleanliness, blockages and cleaning frequency." }
+          ]
+        },
+        {
+          "h": "How to verify the results?",
+          "text": "Compare two groups similar in breed, age, weight, feeding and housing. One group receives water conditioned by Water Vital® and the other standard water. Record water and feed intake, live weight, daily gain, feed efficiency, health problems, ammonia, odours and network cleanliness."
+        }
+      ],
+      "note": {
+        "label": "Important:",
+        "text": "Water Vital® is a physical water conditioning technology, not a disinfectant or a veterinary medicine. It does not guarantee weight gain, improved feed efficiency, the elimination of ammonia, odours or pathogens, or an automatic reduction in antibiotics. Maintain water analyses, manure management, ventilation, hygiene, feeding, vaccination and veterinary monitoring. Validate results through a comparative trial."
+      }
+    },
+    {
+      "id": "chevres",
+      "cat": "elevage",
+      "title": "Water Vital® for dairy goat farms",
+      "subtitle": "More living water, healthier goats, more milk, more profit",
+      "lede": "Water Vital® reorganises the physical structure of water and makes it more living, lighter and biologically active. Every drop on your farm becomes a source of health and productivity for your goats.",
+      "tags": ["No electricity", "No chemicals", "No maintenance", "30-year service life", "5-year warranty"],
+      "photos": [
+        { "img": "chevres", "alt": "Dairy goats drinking at a trough." },
+        { "img": "chevres-lait", "alt": "Goat milk and cheese in front of a herd." }
+      ],
+      "sections": [
+        {
+          "list": [
+            "Improves water quality.",
+            "Supports animal health.",
+            "Increases productivity and profitability.",
+            "Nature-friendly technology."
+          ]
+        },
+        {
+          "h": "The benefits of Water Vital® for dairy goat farms",
+          "items": [
+            { "h": "Improves digestion and feed absorption", "p": "Better use of feed and minerals." },
+            { "h": "Strengthens the immune system", "p": "Reduces the incidence of infections and the use of antibiotics." },
+            { "h": "Reduces mastitis and lameness problems", "p": "A healthier environment and lower veterinary costs." },
+            { "h": "Increases water intake", "p": "Supports higher milk production and better quality." },
+            { "h": "Increases milk yield and quality", "p": "More milk, with better fat and protein content." },
+            { "h": "Reduces stress and promotes welfare", "p": "Calmer, healthier and more productive goats." },
+            { "h": "Reduces manure and urine odours", "p": "Greatly limits ammonia formation. A cleaner, fresher and more comfortable environment for animals and people." },
+            { "h": "Improves nutrient absorption and use", "p": "Better absorption of calcium, magnesium and other minerals." }
+          ]
+        },
+        {
+          "h": "Two models",
+          "items": [
+            { "h": "Tank model: Inside the water tank", "p": "Installed vertically inside the water tank. It reorganises all the water in the tank and passes its effect on to every outlet." },
+            { "h": "In-line model: On the main pipe", "p": "Fitted horizontally on the main water inlet pipe. It reorganises the water flowing through it and its effect spreads throughout the system." }
+          ]
+        },
+        {
+          "h": "How does it work?",
+          "text": "Water Vital® reorganises water molecules into smaller, more uniform clusters. Before Water Vital®: Large, irregular and few water clusters. After Water Vital®: Small, uniform and numerous water clusters.",
+          "list": [
+            "Reduces surface tension (≈18 %).",
+            "Reduces cluster size.",
+            "Speeds up cell penetration.",
+            "Increases the solubility and dispersion of minerals."
+          ]
+        },
+        {
+          "h": "Fields of application",
+          "list": [
+            "Automatic drinking systems.",
+            "Water tanks.",
+            "Milking systems.",
+            "Kid rearing.",
+            "Cleaner barns, fewer odours."
+          ]
+        },
+        {
+          "list": [
+            "Fewer chemicals and detergents.",
+            "No chemicals or bacteria needed.",
+            "Simple, natural and eco-friendly.",
+            "30-year service life.",
+            "5-year warranty."
+          ]
+        }
+      ],
+      "closing": "Living water for healthy goats, more milk, more profit!"
+    },
+    {
+      "id": "lapins",
+      "cat": "elevage",
+      "title": "Healthier rabbits, better water, better results!",
+      "subtitle": "Water Vital®: Natural, mineral and anionic technology for rabbit farming",
+      "lede": "Water Vital® naturally improves drinking water quality, improves digestion, strengthens immunity and creates a cleaner, healthier environment, for better productivity and animal welfare.",
+      "tags": ["Natural", "No chemicals", "Durable", "Eco-friendly", "In-line type", "Tank type", "5-year warranty"],
+      "photos": [{ "img": "lapins", "alt": "White rabbits on straw in a rabbit farm." }],
+      "sections": [
+        {
+          "h": "Benefits for rabbit farms",
+          "items": [
+            { "h": "Better-quality drinking water", "p": "Reduces surface tension and improves taste. Rabbits drink more and stay better hydrated." },
+            { "h": "Better digestion and feed efficiency", "p": "Improves nutrient absorption and feed conversion. Reduces digestive disorders." },
+            { "h": "Stronger immunity", "p": "Strengthens the immune system and reduces the risk of disease. Reduces antibiotic use." },
+            { "h": "Reduces odours and ammonia", "p": "Reduces ammonia formation in droppings. Cleaner air, a better environment." },
+            { "h": "Cleaner, drier bedding", "p": "Drier bedding, fewer foot problems. Better hygiene." }
+          ]
+        },
+        {
+          "h": "Fields of application",
+          "items": [
+            { "h": "Drinking water lines", "p": "Cleaner, freer-flowing water along the lines." },
+            { "h": "Automatic drinking systems", "p": "Fewer blockages, drinkers that work better." },
+            { "h": "Tank installation", "p": "Ideal for reservoirs and storage tanks." },
+            { "h": "Water supply for the whole farm", "p": "Structured water distributed throughout the farm." }
+          ]
+        },
+        {
+          "h": "How it works",
+          "text": "Water Vital® restructures the physical structure of water by reducing the size of molecule groups. Before: Larger water groups. After: Smaller water groups, more easily absorbed by every cell."
+        },
+        {
+          "h": "Technical advantages",
+          "list": ["No electricity.", "No chemicals.", "No maintenance.", "No pressure loss.", "Easy installation."]
+        },
+        {
+          "h": "Results",
+          "items": [
+            { "h": "Healthier rabbits", "p": "Less disease, better growth." },
+            { "h": "Better feed conversion", "p": "More weight gain, less waste." },
+            { "h": "Lower mortality", "p": "Fewer losses, more profitability." },
+            { "h": "Fewer odours and less ammonia", "p": "A cleaner, healthier environment." },
+            { "h": "Sustainable farming", "p": "Lasting results for a better future." }
+          ]
+        },
+        {
+          "h": "Easy installation",
+          "steps": ["Tank", "Water Vital® in-line type", "Drinking network"],
+          "list": [
+            "In-line or tank installation.",
+            "Fits easily into existing systems.",
+            "No maintenance required.",
+            "Continuous, reliable operation."
+          ]
+        }
+      ],
+      "closing": "A smart investment in the health of your rabbits and the profitability of your farm. Natural technology, proven results, a sustainable future."
+    },
+    {
+      "id": "odeurs",
+      "cat": "elevage",
+      "title": "Livestock odours can affect tourism",
+      "subtitle": "Lisbon region, Portugal: Less odour pressure, better coexistence with tourism",
+      "lede": "In areas where livestock farms, residential areas and tourist destinations are close together, odours from manure, urine and organic matter can become a significant nuisance. The formation and emission of ammonia (NH₃) are also key factors for the environmental quality of farms and the surrounding areas.",
+      "tags": ["Livestock", "Odour reduction", "Protecting tourism", "Cattle", "Pigs", "Poultry"],
+      "photos": [
+        { "img": "odeurs-lisbonne", "alt": "Lisbon, its red roofs and the bridge over the Tagus." },
+        { "img": "odeurs-animaux", "alt": "A cow, a pig and a hen." }
+      ],
+      "sections": [
+        {
+          "h": "Livestock farming and tourism can coexist",
+          "text": "Reducing odours in rural and peri-urban areas helps to:",
+          "list": [
+            "Improve environmental quality.",
+            "Reduce nuisance for residents and visitors.",
+            "Better integrate farms into their surroundings.",
+            "Protect the image of tourist areas.",
+            "Foster a lasting relationship between farmers, livestock and tourism."
+          ]
+        },
+        {
+          "h": "The Water Vital® approach",
+          "text": "Water Vital® is a physical technology applied to the water used on livestock farms: No electricity, no chemicals added to the water, no periodic maintenance. By improving the physical properties of water and supporting its use by the animal, Water Vital® can help create more favourable conditions for digestion, manure quality and the farm environment."
+        },
+        {
+          "h": "Benefits for livestock farms",
+          "list": [
+            "Better water conservation and availability.",
+            "Support for digestive efficiency.",
+            "Reduction of ammonia in the air and in manure.",
+            "Less organic load available for decomposition processes.",
+            "Fewer conditions favourable to invertebrate development.",
+            "Lower intensity of odours from livestock buildings.",
+            "A more comfortable environment for animals, workers and neighbouring communities."
+          ]
+        },
+        {
+          "h": "Positive impacts",
+          "list": ["Less nuisance and discomfort.", "A better image for the destination.", "Benefits for local tourism."]
+        },
+        {
+          "h": "Simple installation",
+          "items": [
+            { "h": "Pipe model", "p": "Installed on the farm's main water supply pipe." },
+            { "h": "Tank model", "p": "Fitted directly into the water tank." }
+          ]
+        },
+        {
+          "h": "Water Vital®, water vitalisation technology",
+          "list": ["Estimated service life: 30 years.", "Warranty: 5 years."],
+          "text": "Contributes to a healthier environment and to protecting the future of tourism and local communities."
+        }
+      ],
+      "note": {
+        "label": "Please note:",
+        "text": "Results may vary depending on the animal species, feed, water quality, stocking density, ventilation, manure management and the specific conditions of each farm. Water Vital® relies on objective measurements (NH₃, analyses and field observations) to quantify the benefits."
+      }
+    },
+    {
+      "id": "navires",
+      "cat": "elevage",
+      "title": "The benefits of Water Vital® on livestock carriers",
+      "subtitle": "Water revitalisation technology, recommended worldwide for livestock carriers",
+      "lede": "Water Vital® restructures water as soon as it enters, protects the seawater system, improves treatment efficiency and helps provide healthier, more comfortable, stress-free living conditions for the animals.",
+      "tags": ["Model M300 3\"", "Capacity: 100 m³/hour", "Flow rate: 100 m³/hour", "5-year warranty", "30-year service life", "No maintenance"],
+      "photos": [{ "img": "navire", "alt": "Livestock carrier at sea, with cattle in the foreground." }],
+      "sections": [
+        {
+          "h": "Installation diagram",
+          "text": "Installed horizontally at the inlet of the seawater supply line.",
+          "steps": ["Seawater", "Water Vital®", "Pre-filtration", "Reverse osmosis system", "Fresh water tank", "Animal drinking water"]
+        },
+        {
+          "list": [
+            "Improves water quality.",
+            "Protects the system.",
+            "Reduces operating costs.",
+            "Improves animal health.",
+            "Reduces odours and ammonia.",
+            "Safer, more comfortable transport."
+          ]
+        },
+        {
+          "h": "Benefits for the reverse osmosis system",
+          "list": [
+            "Reduces scaling and mineral deposits.",
+            "Extends the service life of reverse osmosis membranes.",
+            "Ensures more efficient membrane operation.",
+            "Reduces clean-in-place (CIP) frequency.",
+            "Reduces chemical consumption and consumable costs.",
+            "Improves system efficiency and water quality."
+          ]
+        },
+        {
+          "h": "Benefits for the animals",
+          "list": [
+            "Animals drink more water.",
+            "Improves digestion and nutrient absorption.",
+            "Reduces odours and ammonia on the ship.",
+            "Minimises stress and improves animal health.",
+            "Long voyages become safer and more comfortable.",
+            "Improves air quality on board."
+          ]
+        },
+        {
+          "h": "Why choose Water Vital®?",
+          "list": [
+            "No toxicity and no chemicals.",
+            "Works with energy from the environment.",
+            "Unique Smart Fluid technology.",
+            "Long service life and high performance.",
+            "Easy installation.",
+            "No maintenance required."
+          ]
+        },
+        {
+          "h": "Water structure: Before and after",
+          "items": [
+            { "h": "Before", "p": "Large molecular clusters. Less active water." },
+            { "h": "After", "p": "Smaller molecular clusters. More active, structured water." }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "piscine",
+      "cat": "piscines",
+      "title": "A swimming pool before and after Water Vital®",
+      "sections": [
+        {
+          "items": [
+            { "img": "piscine-avant", "h": "Before" },
+            { "img": "piscine-apres", "h": "After", "p": "21 days after Water Vital® technology was put into operation, with no other treatment added." }
+          ]
+        }
+      ]
+    }
+  ]
+}

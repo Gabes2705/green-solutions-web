@@ -1,0 +1,249 @@
+/* Les fiches Water Vital®, rangées par catégorie. Même famille que le bloc
+   maïs (WaterVitalMais.css) : filets fins, vert-bleu du bouton .tech-teal. */
+
+.wvf {
+  --wvf-teal: #157983;
+  --wvf-texte: #4a5a52;
+  margin-top: 4.5em;
+  padding-top: 3em;
+  border-top: 1px solid var(--hairline);
+}
+.wvf h2,
+.wvf h3,
+.wvf h4 {
+  overflow-wrap: break-word;
+  hyphens: auto;
+  text-wrap: balance;
+}
+.wvf > h2 {
+  margin: 0 0 0.4em;
+  font-size: clamp(1.7rem, 3.4vw, 2.4rem);
+  line-height: 1.15;
+}
+.wvf .wvf-cat {
+  margin: 2.2em 0 0;
+  padding-bottom: 0.35em;
+  font-family: var(--font-display);
+  font-size: clamp(1.35rem, 2.6vw, 1.75rem);
+  font-weight: 600;
+  color: var(--wvf-teal);
+  border-bottom: 2px solid rgba(21, 121, 131, 0.35);
+}
+
+.wvf-fiche {
+  padding: 2rem 0 2.2rem;
+  border-bottom: 1px solid var(--hairline);
+  text-align: start;
+}
+.wvf .wvf-fiche h3 {
+  margin: 0 0 0.3em;
+  font-family: var(--font-display);
+  font-weight: 600;
+  font-size: clamp(1.3rem, 2.4vw, 1.6rem);
+  line-height: 1.25;
+  color: var(--ink);
+}
+.wvf .wvf-sous-titre {
+  margin: 0 0 0.8em;
+  font-family: var(--font-display);
+  font-size: 1.1rem;
+  line-height: 1.4;
+  color: var(--wvf-teal);
+  text-align: start;
+}
+.wvf p {
+  margin: 0 0 0.9em;
+  max-width: 70ch;
+  font-size: 1.02rem;
+  line-height: 1.65;
+  color: var(--wvf-texte);
+  text-align: start;
+}
+.wvf .wvf-lede {
+  font-size: 1.1rem;
+}
+
+.wvf-tags {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.5rem;
+  margin: 0 0 1.2rem;
+  padding: 0;
+  list-style: none;
+}
+.wvf-tags li {
+  padding: 0.3em 0.85em;
+  border: 1px solid rgba(21, 121, 131, 0.35);
+  border-radius: 999px;
+  font-size: 0.9rem;
+  color: var(--wvf-teal);
+  background: rgba(21, 121, 131, 0.06);
+}
+
+.wvf-photos {
+  display: grid;
+  gap: 0.8rem;
+  margin: 0 0 1.4rem;
+}
+.wvf-photos-2 {
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+}
+.wvf-photos img {
+  display: block;
+  width: 100%;
+  height: auto;
+  border-radius: 10px;
+}
+.wvf-photos-2 img {
+  height: 100%;
+  max-height: 300px;
+  object-fit: cover;
+}
+.wvf-photos figcaption {
+  grid-column: 1 / -1;
+  font-size: 0.85rem;
+  color: var(--wvf-texte);
+}
+
+.wvf-partie {
+  margin: 1.3rem 0 0;
+}
+.wvf .wvf-partie h4 {
+  margin: 0 0 0.5em;
+  font-family: var(--font-display);
+  font-weight: 600;
+  font-size: 1.15rem;
+  line-height: 1.3;
+  color: var(--ink);
+}
+
+/* Les cartes : un filet fin au-dessus de chacune, comme les pistes du maïs. */
+.wvf-cartes {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+  gap: 0 2.4rem;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+.wvf-cartes li {
+  padding: 0.9rem 0;
+  border-top: 1px solid var(--hairline);
+}
+.wvf-cartes strong {
+  display: block;
+  margin-bottom: 0.25em;
+  color: var(--ink);
+}
+.wvf-cartes span {
+  display: block;
+  line-height: 1.6;
+  color: var(--wvf-texte);
+}
+.wvf-cartes-img li {
+  border-top: 0;
+  text-align: center;
+}
+.wvf-cartes-img img {
+  display: block;
+  width: 100%;
+  height: auto;
+  margin-bottom: 0.7rem;
+  border-radius: 10px;
+}
+
+.wvf-liste {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+  gap: 0.45rem 2rem;
+  margin: 0.4rem 0 0;
+  padding: 0;
+  list-style: none;
+}
+.wvf-liste li {
+  position: relative;
+  padding-inline-start: 1.6em;
+  line-height: 1.55;
+  color: var(--wvf-texte);
+}
+.wvf-liste li::before {
+  content: "";
+  position: absolute;
+  inset-inline-start: 0.2em;
+  top: 0.32em;
+  width: 0.7em;
+  height: 0.4em;
+  border-inline-start: 2px solid var(--wvf-teal);
+  border-bottom: 2px solid var(--wvf-teal);
+  transform: rotate(-45deg);
+}
+
+/* Les étapes : une chaîne de pastilles. */
+.wvf-etapes {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.6rem;
+  margin: 0.4rem 0 0.8rem;
+  padding: 0;
+  list-style: none;
+  counter-reset: etape;
+}
+.wvf-etapes li {
+  counter-increment: etape;
+  flex: 1 1 200px;
+  padding: 0.7em 0.9em;
+  border: 1px solid rgba(21, 121, 131, 0.28);
+  border-radius: 10px;
+  background: rgba(21, 121, 131, 0.06);
+  line-height: 1.45;
+  color: var(--wvf-texte);
+}
+.wvf-etapes li::before {
+  content: counter(etape) ". ";
+  font-weight: 600;
+  color: var(--wvf-teal);
+}
+
+.wvf .wvf-note {
+  max-width: none;
+  margin: 1.4rem 0 0;
+  padding: 1rem 1.3rem;
+  border: 1px solid var(--hairline);
+  border-radius: 12px;
+  background: rgba(255, 255, 255, 0.72);
+}
+.wvf .wvf-note strong {
+  color: var(--ink);
+}
+.wvf .wvf-fin {
+  margin: 1.3rem 0 0;
+  font-family: var(--font-display);
+  font-size: 1.15rem;
+  font-style: italic;
+  color: var(--wvf-teal);
+}
+
+.wvf-appel {
+  display: flex;
+  justify-content: center;
+  margin-top: 2.4rem;
+}
+
+/* Colonnes étroites : texte aligné au début, pas justifié (sinon des trous). */
+.wvf-cartes li,
+.wvf-cartes span,
+.wvf-liste li,
+.wvf-etapes li {
+  text-align: start;
+}
+.wvf-cartes-img li,
+.wvf-cartes-img span {
+  text-align: center;
+}
+
+/* Une seule photo : jamais agrandie au-delà de sa taille, les fiches sont petites. */
+.wvf-photos-1 img {
+  width: auto;
+  max-width: 100%;
+  max-height: 380px;
+}

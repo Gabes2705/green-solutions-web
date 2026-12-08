@@ -8,8 +8,10 @@ import EvergreenTomate from "@/components/EvergreenTomate";
 import EcofertUree from "@/components/EcofertUree";
 import WaterVitalAlgues from "@/components/WaterVitalAlgues";
 import WaterVitalMais from "@/components/WaterVitalMais";
+import WaterVitalFiches from "@/components/WaterVitalFiches";
 import { algues } from "@/lib/water-vital-algues-i18n";
 import { mais } from "@/lib/water-vital-mais-i18n";
+import { fiches } from "@/lib/water-vital-fiches";
 
 const TECH_IMAGES: Record<string, { hero: string; gallery: string[] }> = {
   "retention-eau": {
@@ -181,6 +183,9 @@ export default function TechnologyPageClient() {
             <a href="#algues-golf" className="field-tests-cta">
               {algues(language).title} ↓
             </a>
+            <a href="#fiches-water-vital" className="field-tests-cta">
+              {fiches(language).title} ↓
+            </a>
           </div>
         )}
 
@@ -255,6 +260,8 @@ export default function TechnologyPageClient() {
         {id === "eau-restructuree" && <WaterVitalMais langue={language} />}
 
         {id === "eau-restructuree" && <WaterVitalAlgues langue={language} />}
+
+        {id === "eau-restructuree" && <WaterVitalFiches langue={language} />}
 
         <Reveal>
           <div className="tech-cta">

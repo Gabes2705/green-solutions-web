@@ -1,0 +1,453 @@
+{
+  "title": "Informativni listovi Water Vital®",
+  "categories": {
+    "science": "Znanost o vodi",
+    "agriculture": "Poljoprivreda",
+    "elevage": "Stočarstvo",
+    "piscines": "Bazeni"
+  },
+  "cta": "Zatražite informacije",
+  "fiches": [
+    {
+      "id": "structure",
+      "cat": "science",
+      "title": "Struktura vode",
+      "sections": [
+        {
+          "items": [
+            { "img": "structure-robinet", "h": "Voda iz slavine", "p": "Pitka voda, ali biološki mrtva." },
+            { "img": "structure-source", "h": "Izvorska voda", "p": "Prirodno živa voda." },
+            { "img": "structure-revitalisee", "h": "Revitalizirana voda", "p": "Živa, revitalizirana voda." }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "resonance",
+      "cat": "science",
+      "title": "Molekularna rezonancija i tehnologija vode",
+      "subtitle": "Pristup fizičkom kondicioniranju koji podupire prirodnu strukturu vode",
+      "photos": [{ "img": "resonance", "alt": "Dva uređaja Water Vital®: Model za spremnik i linijski model." }],
+      "caption": "Prikazane slike uređaja su reprezentativne.",
+      "sections": [
+        {
+          "h": "Što je molekularna rezonancija i kako djeluje Water Vital®?",
+          "text": "Molekularna rezonancija fizikalna je pojava u kojoj molekula stupa u interakciju s energijom na svojoj prirodnoj frekvenciji vibracije, što dovodi do uređenijeg i stabilnijeg stanja. Water Vital® koristi posebno osmišljeno okruženje fizičke interakcije kako bi podržao prirodno vibracijsko ponašanje molekula vode (H₂O)."
+        },
+        {
+          "h": "1. Vibracijska gibanja molekule vode (H₂O)",
+          "text": "Molekula vode ima nekoliko prirodnih načina vibriranja.",
+          "items": [
+            { "h": "Simetrično istezanje", "p": "Istodobno skraćivanje veza O–H." },
+            { "h": "Asimetrično istezanje", "p": "Skraćivanje jedne veze O–H dok se druga produljuje." },
+            { "h": "Vibracija savijanja", "p": "Promjena kuta veze H–O–H." }
+          ]
+        },
+        {
+          "h": "2. Dinamične vodikove veze",
+          "text": "Molekule vode povezane su vodikovim vezama koje se neprestano stvaraju i kidaju te tvore dinamičnu i fleksibilnu mrežu."
+        },
+        {
+          "h": "3. Rezonancija i prijenos energije",
+          "text": "Kada molekula stupi u interakciju s energijom koja odgovara njezinoj prirodnoj frekvenciji vibracije, energija se može prenijeti na susjedne molekule. Ta se pojava naziva rezonantni prijenos energije."
+        },
+        {
+          "h": "Predloženo načelo rada uređaja Water Vital®",
+          "steps": [
+            "Prirodna voda: Molekule H₂O i otopljeni minerali.",
+            "Water Vital®: Fizička interakcija i hipoteza rezonancije.",
+            "Međumolekulska interakcija: Mogući učinci na vodikove veze i interakcije vode i minerala.",
+            "Cilj, fizički kondicionirana voda: Poboljšati iskorištavanje i učinkovitost vode bez dodavanja kemikalija."
+          ]
+        },
+        {
+          "h": "Rezultati: Moguće koristi",
+          "list": [
+            "Smanjenje stvaranja kamenca.",
+            "Potpora apsorpciji hranjiva (poljoprivreda).",
+            "Bolja konzumacija vode i bolja probava (stočarstvo).",
+            "Smanjenje naslaga i nakupina (industrija).",
+            "Poboljšanje parametara otpadnih voda.",
+            "Potpora kvaliteti bazena i kućnih vodovodnih mreža."
+          ]
+        },
+        {
+          "h": "Područja primjene",
+          "list": ["Stočarstvo", "Poljoprivreda", "Industrija", "Hoteli", "Otpadne vode", "Bazeni", "Kuće i vile", "Izvorska i pitka voda"]
+        },
+        {
+          "h": "Glavne znanstvene publikacije o molekularnoj rezonanciji i strukturi vode",
+          "list": [
+            "S. Woutersen i H. J. Bakker, Nature 402, 507–509 (1999). DOI: 10.1038/990058. Rezonantni prijenos vibracijske energije u tekućoj vodi.",
+            "M. L. Cowan et al., R. J. D. Miller, Nature 434, 199–202 (2005). DOI: 10.1038/nature03383. Ultrabrza dinamika mreže vodikovih veza i preraspodjela energije."
+          ]
+        }
+      ],
+      "note": {
+        "label": "Važna napomena:",
+        "text": "Ova istraživanja ne potvrđuju izravno tehnologiju Water Vital®. Specifični mehanizam uređaja i njegove učinke na vodu potrebno je procijeniti kontroliranim mjerenjima i eksperimentalnim ispitivanjima."
+      }
+    },
+    {
+      "id": "agrumes",
+      "cat": "agriculture",
+      "title": "Water Vital® za agrume",
+      "subtitle": "Mogući učinci na vodu, korijenje i mineralnu ishranu",
+      "lede": "Prijedlog ispitivanja u nasadu kojim se procjenjuju učinci uređaja Water Vital® na gospodarenje vodom, dostupnost minerala i proizvodnju agruma.",
+      "photos": [{ "img": "agrumes", "alt": "Korijenje stabla naranče u tlu, s kapljicama vode." }],
+      "caption": "Ilustrativna slika.",
+      "sections": [
+        {
+          "h": "Mogući učinci uređaja Water Vital® koje treba potvrditi u nasadu",
+          "items": [
+            { "h": "1. Razvoj korijena", "p": "Procijeniti rast sitnog korijenja i prožimanje volumena tla." },
+            { "h": "2. Minerali i usvajanje", "p": "Procijeniti topljivost i dostupnost mineralnih elemenata u zoni korijena, a zatim njihovo usvajanje folijarnim analizama." },
+            { "h": "3. Organska tvar i tlo", "p": "Pratiti mineralizaciju organske tvari u biljkama pristupačna hranjiva i reakciju stabala." },
+            { "h": "4. Učinkovitost navodnjavanja", "p": "Usporediti primijenjeni volumen vode, ujednačenost i proizvodnju po kubnom metru." },
+            { "h": "5. Prinos i kalibar", "p": "Izmjeriti tržni prinos, kalibar i ujednačenost plodova." },
+            { "h": "6. Kvaliteta agruma", "p": "Analizirati °Brix, kiselost, udio soka, boju i stanje kore." }
+          ]
+        },
+        {
+          "h": "Kako provjeriti učinke",
+          "text": "Usporedite blokove s uređajem Water Vital® i bez njega u sličnim uvjetima. Bilježite vodu, gnojiva, prinos i kvalitetu. Kontrolirajte tlo, vodu i listove kako biste pratili minerale. Svaku promjenu procjenjujte zasebno."
+        }
+      ],
+      "note": {
+        "label": "Važno:",
+        "text": "Specifični učinci uređaja Water Vital® moraju se dokazati usporednim ispitivanjima. Ne smanjujte navodnjavanje ili gnojidbu bez analiza, praćenja i agronomskog savjeta. Zaštita nasada i dalje je ključna."
+      }
+    },
+    {
+      "id": "lavage",
+      "cat": "agriculture",
+      "title": "Water Vital®: Pranje i pakiranje",
+      "subtitle": "Higijena, svježina i rok trajanja voća, povrća i lisnatog povrća",
+      "lede": "Ispitivanje na lokaciji radi procjene boljeg kontakta vode s peršinom, salatom, mladim lukom i drugim proizvodima tijekom pranja i pakiranja.",
+      "photos": [{ "img": "lavage", "alt": "Salata, peršin, mladi luk i rajčice pod mlazovima linije za pranje." }],
+      "caption": "Ilustrativna slika.",
+      "sections": [
+        {
+          "h": "Moguće koristi koje treba potvrditi na lokaciji",
+          "items": [
+            { "h": "1. Čišćenje površina", "p": "Potaknuti ravnomjernu raspodjelu vode po listovima i neravninama kako bi se lakše uklonili zemlja, prašina i površinski ostaci." },
+            { "h": "2. Ujednačenost pranja", "p": "Težiti ujednačenijem vlaženju i ispiranju peršina, salate, mladog luka i drugih osjetljivih proizvoda." },
+            { "h": "3. Zaštita linija", "p": "Pratiti naslage u cijevima, spremnicima i mlaznicama, padove tlaka i učestalost čišćenja." },
+            { "h": "4. Vitalnost i svježina", "p": "Može pomoći u očuvanju vitalnosti, čvrstoće i svježine te ograničiti venuće i gubitak mase. Treba provjeriti usporedbom." },
+            { "h": "5. Rok trajanja", "p": "Izmjeriti doprinos ujednačenog pranja i ispiranja kvaliteti i održivosti proizvoda, uz isti hladni lanac." },
+            { "h": "6. Mjerljiva učinkovitost", "p": "Bilježiti potrošnju vode po toni, trajanje postupka, ponovna pranja, gubitke i količinu prikladnu za pakiranje." }
+          ]
+        },
+        {
+          "h": "Kako provjeriti rezultate?",
+          "text": "Podijeliti istu seriju berbe u dvije skupine. Jednu oprati vodom kondicioniranom uređajem Water Vital®, a drugu uobičajenom vodom. Zadržati jednako trajanje, temperaturu, odobreno dezinfekcijsko sredstvo, sušenje, pakiranje i hladni lanac. Usporediti čistoću, mutnoću, boju, venuće, gubitak mase, kvarenje i rok trajanja."
+        }
+      ],
+      "note": {
+        "label": "Važno:",
+        "text": "Water Vital® fizički kondicionira vodu; nije ni dezinfekcijsko sredstvo ni sustav za sterilizaciju. Ne zamjenjuje pitku vodu, odobrena dezinfekcijska sredstva, filtraciju, sustav HACCP, higijenu ni hladni lanac. Rezultate potvrditi usporednim ispitivanjima i laboratorijskim analizama."
+      }
+    },
+    {
+      "id": "bovins",
+      "cat": "elevage",
+      "title": "Water Vital® u tovu goveda",
+      "subtitle": "Od upravljanja vodom za napajanje do rasta i učinkovitosti tova",
+      "lede": "Prijedlog terenske procjene potrošnje vode, probave, iskorištavanja hrane, prirasta, amonijaka, mirisa i vodovodne mreže.",
+      "photos": [{ "img": "bovins", "alt": "Tovna goveda piju iz pojilice od nehrđajućeg čelika." }],
+      "caption": "Ilustrativna slika.",
+      "sections": [
+        {
+          "h": "Moguće koristi koje treba potvrditi na vašoj farmi",
+          "items": [
+            { "h": "1. Potrošnja vode", "p": "Procijeniti dnevno popijeni volumen i redovitost napajanja goveda." },
+            { "h": "2. Probava i iskorištavanje hrane", "p": "Čista voda dostupna u dovoljnoj količini potiče hidrataciju, normalan rad buraga i unos suhe tvari." },
+            { "h": "3. Rast i prirast", "p": "Pratiti živu masu, prosječni dnevni prirast, tjelesnu kondiciju i trajanje tovnog ciklusa." },
+            { "h": "4. Učinkovitost hranidbe i zdravstveni nadzor", "p": "Usporediti utrošak hrane po kilogramu prirasta, zdravstvene probleme, veterinarske tretmane i uporabu antibiotika." },
+            { "h": "5. Amonijak i mirisi", "p": "Izmjeriti koncentraciju amonijaka i intenzitet mirisa u objektu i u zonama izmeta kako bi se procijenilo eventualno smanjenje." },
+            { "h": "6. Cijevi i pojilice", "p": "Pratiti naslage, protok, čistoću pojilica, začepljenja i učestalost čišćenja." }
+          ]
+        },
+        {
+          "h": "Kako provjeriti rezultate?",
+          "text": "Usporedite dvije skupine slične po pasmini, dobi, masi, hranidbi i smještaju. Jedna skupina dobiva vodu kondicioniranu uređajem Water Vital®, a druga standardnu vodu. Bilježite potrošnju vode i hrane, živu masu, dnevni prirast, učinkovitost hranidbe, zdravstvene probleme, amonijak, mirise i čistoću mreže."
+        }
+      ],
+      "note": {
+        "label": "Važno:",
+        "text": "Water Vital® je fizička tehnologija kondicioniranja vode, a ne dezinfekcijsko sredstvo ni veterinarski lijek. Ne jamči prirast, poboljšanje učinkovitosti hranidbe, uklanjanje amonijaka, mirisa ili patogena, kao ni automatsko smanjenje uporabe antibiotika. Nastavite s analizama vode, gospodarenjem izmetom, ventilacijom, higijenom, hranidbom, cijepljenjem i veterinarskim nadzorom. Rezultate potvrdite usporednim ispitivanjem."
+      }
+    },
+    {
+      "id": "chevres",
+      "cat": "elevage",
+      "title": "Water Vital® za farme mliječnih koza",
+      "subtitle": "Življa voda, zdravije koze, više mlijeka, veća dobit",
+      "lede": "Water Vital® reorganizira fizičku strukturu vode i čini je življom, laganijom i biološki aktivnom. Svaka kap na vašoj farmi postaje izvor zdravlja i produktivnosti za vaše koze.",
+      "tags": ["Bez struje", "Bez kemikalija", "Bez održavanja", "Vijek trajanja 30 godina", "Jamstvo 5 godina"],
+      "photos": [
+        { "img": "chevres", "alt": "Mliječne koze piju iz pojilice." },
+        { "img": "chevres-lait", "alt": "Kozje mlijeko i sir ispred stada." }
+      ],
+      "sections": [
+        {
+          "list": [
+            "Poboljšava kvalitetu vode.",
+            "Podupire zdravlje životinja.",
+            "Povećava produktivnost i profitabilnost.",
+            "Tehnologija koja poštuje prirodu."
+          ]
+        },
+        {
+          "h": "Prednosti uređaja Water Vital® za farme mliječnih koza",
+          "items": [
+            { "h": "Poboljšava probavu i apsorpciju hrane", "p": "Bolje iskorištavanje hrane i minerala." },
+            { "h": "Jača imunosni sustav", "p": "Smanjuje učestalost infekcija i potrebu za antibioticima." },
+            { "h": "Smanjuje probleme s mastitisom i šepavošću", "p": "Zdravije okruženje i niži veterinarski troškovi." },
+            { "h": "Povećava potrošnju vode", "p": "Potiče bolju proizvodnju i bolju kvalitetu mlijeka." },
+            { "h": "Povećava prinos i kvalitetu mlijeka", "p": "Više mlijeka, s boljim udjelom mliječne masti i bjelančevina." },
+            { "h": "Smanjuje stres i potiče dobrobit", "p": "Mirnije, zdravije i produktivnije koze." },
+            { "h": "Smanjuje mirise gnoja i urina", "p": "Znatno ograničava stvaranje amonijaka. Čišće, svježije i ugodnije okruženje za životinje i ljude." },
+            { "h": "Poboljšava apsorpciju i iskorištavanje hranjiva", "p": "Bolja apsorpcija kalcija, magnezija i drugih minerala." }
+          ]
+        },
+        {
+          "h": "Dva modela",
+          "items": [
+            { "h": "Model za spremnik: Unutar spremnika za vodu", "p": "Ugrađuje se okomito unutar spremnika za vodu. Reorganizira svu vodu u spremniku i prenosi svoj učinak na svako izljevno mjesto." },
+            { "h": "Linijski model: Na glavnom vodu", "p": "Montira se vodoravno na glavni ulazni vod vode. Reorganizira vodu koja kroz njega prolazi, a njegov se učinak širi cijelim sustavom." }
+          ]
+        },
+        {
+          "h": "Kako djeluje?",
+          "text": "Water Vital® reorganizira molekule vode u manje i ujednačenije nakupine. Prije Water Vital®: Velike, nepravilne i malobrojne nakupine vode. Nakon Water Vital®: Male, ujednačene i brojne nakupine vode.",
+          "list": [
+            "Smanjuje površinsku napetost (≈18 %).",
+            "Smanjuje veličinu nakupina.",
+            "Ubrzava prodiranje u stanice.",
+            "Povećava topljivost i disperziju minerala."
+          ]
+        },
+        {
+          "h": "Područja primjene",
+          "list": [
+            "Sustavi automatskog napajanja.",
+            "Spremnici za vodu.",
+            "Sustavi za mužnju.",
+            "Rast jaradi.",
+            "Čišće staje, manje mirisa."
+          ]
+        },
+        {
+          "list": [
+            "Manje kemikalija i deterdženata.",
+            "Nisu potrebne kemikalije ni bakterije.",
+            "Jednostavno, prirodno i ekološki.",
+            "Vijek trajanja 30 godina.",
+            "Jamstvo 5 godina."
+          ]
+        }
+      ],
+      "closing": "Živa voda za zdrave koze, više mlijeka, veću dobit!"
+    },
+    {
+      "id": "lapins",
+      "cat": "elevage",
+      "title": "Zdraviji kunići, kvalitetnija voda, bolji rezultati!",
+      "subtitle": "Water Vital®: Prirodna, mineralna i anionska tehnologija za uzgoj kunića",
+      "lede": "Water Vital® prirodno poboljšava kvalitetu pitke vode, poboljšava probavu, jača imunitet i stvara čišće i zdravije okruženje, za bolju produktivnost i dobrobit životinja.",
+      "tags": ["Prirodno", "Bez kemikalija", "Održivo", "Ekološki", "Linijski tip", "Tip za spremnik", "Jamstvo 5 godina"],
+      "photos": [{ "img": "lapins", "alt": "Bijeli kunići na farmi, na slami." }],
+      "sections": [
+        {
+          "h": "Prednosti za farme kunića",
+          "items": [
+            { "h": "Kvalitetnija pitka voda", "p": "Smanjuje površinsku napetost i poboljšava okus. Kunići piju više i bolje su hidrirani." },
+            { "h": "Bolja probava i učinkovitost hranidbe", "p": "Poboljšava apsorpciju hranjiva i konverziju hrane. Smanjuje probavne poremećaje." },
+            { "h": "Jači imunitet", "p": "Jača imunosni sustav i smanjuje rizik od bolesti. Smanjuje uporabu antibiotika." },
+            { "h": "Smanjuje mirise i amonijak", "p": "Smanjuje stvaranje amonijaka u izmetu. Čišći zrak, bolje okruženje." },
+            { "h": "Čišća i suša stelja", "p": "Suša stelja, manje problema sa šapama. Bolja higijena." }
+          ]
+        },
+        {
+          "h": "Područja primjene",
+          "items": [
+            { "h": "Vodovi pitke vode", "p": "Čišća voda koja lakše teče kroz vodove." },
+            { "h": "Sustavi automatskog napajanja", "p": "Manje začepljenja, pojilice rade bolje." },
+            { "h": "Ugradnja u spremnik", "p": "Idealno za spremnike i skladišne cisterne." },
+            { "h": "Opskrba vodom cijele farme", "p": "Strukturirana voda raspoređena po cijeloj farmi." }
+          ]
+        },
+        {
+          "h": "Kako djeluje",
+          "text": "Water Vital® restrukturira fizičku strukturu vode smanjujući veličinu skupina molekula. Prije: Veće skupine vode. Nakon: Manje skupine vode koje svaka stanica lakše usvaja."
+        },
+        {
+          "h": "Tehničke prednosti",
+          "list": ["Bez struje.", "Bez kemikalija.", "Bez održavanja.", "Bez gubitka tlaka.", "Jednostavna ugradnja."]
+        },
+        {
+          "h": "Rezultati",
+          "items": [
+            { "h": "Zdraviji kunići", "p": "Manje bolesti, bolji rast." },
+            { "h": "Bolja konverzija hrane", "p": "Veći prirast, manje rasipanja." },
+            { "h": "Manji mortalitet", "p": "Manje gubitaka, veća profitabilnost." },
+            { "h": "Manje mirisa i amonijaka", "p": "Čišće i zdravije okruženje." },
+            { "h": "Održivi uzgoj", "p": "Trajni rezultati za bolju budućnost." }
+          ]
+        },
+        {
+          "h": "Jednostavna ugradnja",
+          "steps": ["Spremnik", "Water Vital® linijski tip", "Mreža za napajanje"],
+          "list": [
+            "Ugradnja u vod ili na spremnik.",
+            "Lako se uklapa u postojeće sustave.",
+            "Nije potrebno održavanje.",
+            "Neprekidan i pouzdan rad."
+          ]
+        }
+      ],
+      "closing": "Pametno ulaganje u zdravlje vaših kunića i profitabilnost vaše farme. Prirodna tehnologija, dokazani rezultati, održiva budućnost."
+    },
+    {
+      "id": "odeurs",
+      "cat": "elevage",
+      "title": "Mirisi životinjskog podrijetla mogu utjecati na turizam",
+      "subtitle": "Regija Lisabona, Portugal: Manji pritisak mirisa, bolji suživot s turizmom",
+      "lede": "U područjima u kojima su stočarske farme, stambene zone i turistička odredišta blizu jedni drugima, mirisi gnoja, urina i organske tvari mogu postati znatna smetnja. Stvaranje i emisija amonijaka (NH₃) također su ključni čimbenici kvalitete okoliša na farmama i u okolnim područjima.",
+      "tags": ["Stočarstvo", "Smanjenje mirisa", "Zaštita turizma", "Goveda", "Svinje", "Perad"],
+      "photos": [
+        { "img": "odeurs-lisbonne", "alt": "Lisabon, njegovi crveni krovovi i most preko rijeke Tejo." },
+        { "img": "odeurs-animaux", "alt": "Krava, svinja i kokoš." }
+      ],
+      "sections": [
+        {
+          "h": "Stočarstvo i turizam mogu supostojati",
+          "text": "Smanjenje mirisa u ruralnim i prigradskim područjima pomaže:",
+          "list": [
+            "Poboljšati kvalitetu okoliša.",
+            "Smanjiti smetnje za stanovnike i posjetitelje.",
+            "Bolje uklopiti farme u njihov prostor.",
+            "Zaštititi imidž turističkih područja.",
+            "Poticati održiv odnos između poljoprivrednika, stočarstva i turizma."
+          ]
+        },
+        {
+          "h": "Pristup Water Vital®",
+          "text": "Water Vital® je fizička tehnologija koja se primjenjuje na vodu koja se koristi na stočarskim farmama: Bez struje, bez dodavanja kemikalija u vodu, bez periodičnog održavanja. Poboljšanjem fizičkih svojstava vode i poticanjem njezina iskorištavanja kod životinja, Water Vital® može pridonijeti stvaranju povoljnijih uvjeta u pogledu probave, kvalitete izmeta i okoliša farme."
+        },
+        {
+          "h": "Koristi za farme",
+          "list": [
+            "Bolje očuvanje i dostupnost vode.",
+            "Potpora probavnoj učinkovitosti.",
+            "Smanjenje amonijaka u zraku i u izmetu.",
+            "Manje organskog opterećenja dostupnog za procese razgradnje.",
+            "Smanjenje uvjeta pogodnih za razvoj beskralježnjaka.",
+            "Smanjenje intenziteta mirisa iz stočarskih objekata.",
+            "Ugodnije okruženje za životinje, radnike i susjedne zajednice."
+          ]
+        },
+        {
+          "h": "Pozitivni učinci",
+          "list": ["Manje smetnji i nelagode.", "Bolji imidž odredišta.", "Koristi za lokalni turizam."]
+        },
+        {
+          "h": "Jednostavna ugradnja",
+          "items": [
+            { "h": "Model za cjevovod", "p": "Ugrađuje se na glavni vod za opskrbu farme vodom." },
+            { "h": "Model za spremnik", "p": "Ugrađuje se izravno u spremnik za vodu." }
+          ]
+        },
+        {
+          "h": "Water Vital®, tehnologija vitalizacije vode",
+          "list": ["Procijenjeni vijek trajanja: 30 godina.", "Jamstvo: 5 godina."],
+          "text": "Pridonosi zdravijem okruženju i zaštiti budućnosti turizma i lokalnih zajednica."
+        }
+      ],
+      "note": {
+        "label": "Napomena:",
+        "text": "Rezultati se mogu razlikovati ovisno o životinjskoj vrsti, hranidbi, kvaliteti vode, gustoći naseljenosti životinja, ventilaciji, gospodarenju izmetom i specifičnim uvjetima svake farme. Water Vital® se oslanja na objektivna mjerenja (NH₃, analize i terenska opažanja) kako bi kvantificirao koristi."
+      }
+    },
+    {
+      "id": "navires",
+      "cat": "elevage",
+      "title": "Prednosti uređaja Water Vital® na brodovima za prijevoz žive stoke",
+      "subtitle": "Tehnologija revitalizacije vode, preporučena diljem svijeta za brodove za prijevoz žive stoke",
+      "lede": "Water Vital® restrukturira vodu odmah na ulazu, štiti sustav morske vode, poboljšava učinkovitost obrade i pridonosi zdravijim i ugodnijim uvjetima života bez stresa za životinje.",
+      "tags": ["Model M300 3\"", "Kapacitet: 100 m³/h", "Protok: 100 m³/h", "Jamstvo 5 godina", "Vijek trajanja 30 godina", "Bez održavanja"],
+      "photos": [{ "img": "navire", "alt": "Brod za prijevoz stoke na moru, s govedima u prvom planu." }],
+      "sections": [
+        {
+          "h": "Shema ugradnje",
+          "text": "Ugrađuje se vodoravno na ulazu voda za dovod morske vode.",
+          "steps": ["Morska voda", "Water Vital®", "Predfiltracija", "Sustav reverzne osmoze", "Spremnik slatke vode", "Napajanje životinja"]
+        },
+        {
+          "list": [
+            "Poboljšava kvalitetu vode.",
+            "Štiti sustav.",
+            "Smanjuje operativne troškove.",
+            "Poboljšava zdravlje životinja.",
+            "Smanjuje mirise i amonijak.",
+            "Sigurniji i ugodniji prijevoz."
+          ]
+        },
+        {
+          "h": "Prednosti za sustav reverzne osmoze",
+          "list": [
+            "Smanjuje stvaranje kamenca i mineralne naslage.",
+            "Produljuje vijek trajanja membrana za reverznu osmozu.",
+            "Osigurava učinkovitiji rad membrana.",
+            "Smanjuje učestalost čišćenja na mjestu (CIP).",
+            "Smanjuje potrošnju kemikalija i troškove potrošnog materijala.",
+            "Poboljšava učinkovitost sustava i kvalitetu vode."
+          ]
+        },
+        {
+          "h": "Prednosti za životinje",
+          "list": [
+            "Životinje piju više vode.",
+            "Poboljšava probavu i apsorpciju hranjiva.",
+            "Smanjuje mirise i amonijak na brodu.",
+            "Smanjuje stres i poboljšava zdravlje životinja.",
+            "Duga putovanja postaju sigurnija i ugodnija.",
+            "Poboljšava kvalitetu zraka na brodu."
+          ]
+        },
+        {
+          "h": "Zašto odabrati Water Vital®?",
+          "list": [
+            "Bez toksičnosti i kemikalija.",
+            "Radi s energijom iz okoline.",
+            "Jedinstvena tehnologija pametnog fluida (Smart Fluid).",
+            "Dug vijek trajanja i visoka učinkovitost.",
+            "Jednostavna ugradnja.",
+            "Nije potrebno održavanje."
+          ]
+        },
+        {
+          "h": "Struktura vode: Prije i poslije",
+          "items": [
+            { "h": "Prije", "p": "Velike molekularne nakupine. Manje aktivna voda." },
+            { "h": "Poslije", "p": "Manje molekularne nakupine. Aktivnija i strukturiranija voda." }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "piscine",
+      "cat": "piscines",
+      "title": "Bazen prije i nakon uređaja Water Vital®",
+      "sections": [
+        {
+          "items": [
+            { "img": "piscine-avant", "h": "Prije" },
+            { "img": "piscine-apres", "h": "Poslije", "p": "21 dan nakon puštanja u rad tehnologije Water Vital®, bez ikakve druge obrade." }
+          ]
+        }
+      ]
+    }
+  ]
+}
