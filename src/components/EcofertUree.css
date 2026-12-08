@@ -1,0 +1,61 @@
+/* Tableau « Urée et ECOFERT® » de la page ECOFERT®. */
+.eu-table {
+  width: 100%;
+  margin-top: 1.4rem;
+  border-collapse: collapse;
+  table-layout: fixed;
+  font-size: 0.98rem;
+  line-height: 1.6;
+  text-align: start;
+}
+.eu-table th,
+.eu-table td {
+  padding: 0.9rem 1rem;
+  border: 1px solid var(--hairline);
+  vertical-align: top;
+  text-align: start;
+  overflow-wrap: break-word;
+  hyphens: auto;
+}
+.eu-table th {
+  font-family: var(--font-display);
+  font-weight: 600;
+  color: var(--ink);
+}
+.eu-table thead th,
+.eu-table tbody th {
+  background: rgba(46, 125, 60, 0.09);
+}
+.eu-table th:first-child {
+  width: 20%;
+}
+.eu-table td {
+  background: rgba(255, 255, 255, 0.72);
+}
+
+/* Téléphone : trois colonnes ne tiennent pas, chaque critère devient un bloc. */
+@media (max-width: 700px) {
+  .eu-table,
+  .eu-table tbody,
+  .eu-table tr,
+  .eu-table th,
+  .eu-table td {
+    display: block;
+    width: auto;
+  }
+  .eu-table thead {
+    display: none;
+  }
+  .eu-table tr {
+    margin-bottom: 1rem;
+  }
+  .eu-table th:first-child {
+    width: auto;
+  }
+  .eu-table td[data-colonne]::before {
+    content: attr(data-colonne);
+    display: block;
+    font-weight: 700;
+    color: var(--ink);
+  }
+}
