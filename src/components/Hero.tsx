@@ -10,6 +10,7 @@ import Nav from "./Nav";
 import VideoDiagnostic from "./VideoDiagnostic";
 import { useLanguage } from "@/lib/LanguageContext";
 import { TEXTES } from "@/lib/gains-i18n";
+import { QR_BOUTON } from "@/lib/qr-bouton";
 
 export default function Hero() {
   const { c, language } = useLanguage();
@@ -117,6 +118,9 @@ export default function Hero() {
           </a>
           <a href="#mode-emploi" className="btn-3d btn-3d-light hero-cta-impact">
             {modeEmploiLabel}
+          </a>
+          <a href={`/${language}/questions-reponses`} className="btn-3d btn-3d-light hero-cta-impact">
+            {QR_BOUTON[language] ?? QR_BOUTON.fr}
           </a>
         </div>
       </HeroParallax>
