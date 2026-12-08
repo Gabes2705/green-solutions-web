@@ -39,6 +39,16 @@ export default function sitemap(): MetadataRoute.Sitemap {
     });
   });
 
+  // « Questions-réponses » : une page par langue du site.
+  LANGUAGES.forEach((lang) => {
+    urls.push({
+      url: `${SITE_URL}/${lang}/questions-reponses`,
+      lastModified: now,
+      changeFrequency: "monthly",
+      priority: 0.7,
+    });
+  });
+
   // Technology pages for each language
   TECH_IDS.forEach((id) => {
     LANGUAGES.forEach((lang) => {
