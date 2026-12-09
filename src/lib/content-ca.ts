@@ -147,7 +147,7 @@ export const ca = {
       "Totes les nostres solucions disruptives es poden fer servir en qualsevol planta i conreu, sota qualsevol clima i en qualsevol tipus de sòl!",
     stats: [
       { num: "30", label: "socis" },
-      { num: "53", label: "països" },
+      { num: "52", label: "països" },
       { num: "5", label: "tecnologies de marca" },
     ],
     distinguish: [
@@ -583,9 +583,9 @@ export const ca = {
   },
   reseau: {
     eyebrow: "Treballen amb nosaltres",
-    title: "Una xarxa en 53 països",
+    title: "Una xarxa en 52 països",
     lede: "Productors, cooperatives, especialistes en tractament d'aigua, universitats i instituts de recerca, presents a cinc continents.",
-    mapAriaLabel: "Mapa de la xarxa Green Solutions en 53 països",
+    mapAriaLabel: "Mapa de la xarxa Green Solutions en 52 països",
   },
   countryStudies: {
     eyebrow: "Enfocament per país",
@@ -787,7 +787,7 @@ export const ca = {
     ],
   },
   footer: {
-    address: "Green Solutions Groupe AIM SA · 46, route de la Condémine, 1475 Forel, Suïssa",
+    address: "Green Solutions Groupe AIM SA · www.green-solutions-group.com",
     photoCreditPrefix: "Fotos Paulownia:",
     photoCreditAnd: "i",
   },

@@ -6,7 +6,7 @@ import { QR } from "@/lib/qr-i18n";
 import { LANGUAGES, SITE_URL, languageAlternates } from "@/lib/site";
 
 /**
- * « 50 questions et réponses » : une page par langue, ouverte par le bouton
+ * « 49 questions et réponses » : une page par langue, ouverte par le bouton
  * « Questions-réponses » de l'accueil. Les textes sont dans src/lib/qr-i18n.
  * La fiche FAQPage aide les moteurs et les assistants à lire les réponses.
  */

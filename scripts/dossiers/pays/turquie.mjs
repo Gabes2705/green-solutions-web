@@ -208,6 +208,6 @@ export default {
     title: "Bize parselinizi anlatın",
     body:
       "Ürün, sulama yöntemi, toprak yapısı, bugün kullanılan su miktarı. Size uygun teknoloji kombinasyonu, dozajlar ve benzer koşullarda yapılmış denemelerle geri döneriz.\n\nİlk görüşme hiçbir taahhüt gerektirmez.",
-    contact: "contact@green-solutions-group.com · Green Solutions Groupe AIM SA, 46, route de la Condémine, 1475 Forel, İsviçre",
+    contact: "contact@green-solutions-group.com · Green Solutions Groupe AIM SA",
   },
 };

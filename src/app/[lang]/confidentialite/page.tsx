@@ -47,8 +47,6 @@ export default async function Confidentialite({ params }: Params) {
       <p>
         {t.publisherBody}
         <br />
-        {t.companyId} : <mark>{t.toComplete}</mark>.
-        <br />
         {t.email} : <a href="mailto:contact@green-solutions-group.com">contact@green-solutions-group.com</a>
       </p>
 
