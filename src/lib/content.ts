@@ -623,7 +623,7 @@ const baseContent = {
       ],
     },
     footer: {
-      address: "Green Solutions Groupe AIM SA · 46, route de la Condémine, 1475 Forel, Suisse",
+      address: "Green Solutions Groupe AIM SA · www.green-solutions-group.com",
 
       photoCreditPrefix: "Photos Paulownia :",
       photoCreditAnd: "et",
@@ -1258,7 +1258,7 @@ const baseContent = {
       ],
     },
     footer: {
-      address: "Green Solutions Groupe AIM SA · 46, route de la Condémine, 1475 Forel, Switzerland",
+      address: "Green Solutions Groupe AIM SA · www.green-solutions-group.com",
 
       photoCreditPrefix: "Paulownia photos:",
       photoCreditAnd: "and",
@@ -1893,7 +1893,7 @@ const baseContent = {
       ],
     },
     footer: {
-      address: "Green Solutions Groupe AIM SA · 46, route de la Condémine, 1475 Forel, Suiza",
+      address: "Green Solutions Groupe AIM SA · www.green-solutions-group.com",
 
       photoCreditPrefix: "Fotos Paulownia:",
       photoCreditAnd: "y",
@@ -2528,7 +2528,7 @@ const baseContent = {
       ],
     },
     footer: {
-      address: "Green Solutions Groupe AIM SA · 46, route de la Condémine, 1475 Forel, Suíça",
+      address: "Green Solutions Groupe AIM SA · www.green-solutions-group.com",
 
       photoCreditPrefix: "Fotos Paulownia:",
       photoCreditAnd: "e",
@@ -3163,7 +3163,7 @@ const baseContent = {
       ],
     },
     footer: {
-      address: "Green Solutions Groupe AIM SA · 46، route de la Condémine، 1475 Forel، سويسرا",
+      address: "Green Solutions Groupe AIM SA · www.green-solutions-group.com",
 
       photoCreditPrefix: "صور Paulownia:",
       photoCreditAnd: "و",
@@ -3798,7 +3798,7 @@ const baseContent = {
       ],
     },
     footer: {
-      address: "Green Solutions Groupe AIM SA · 46, route de la Condémine, 1475 Forel, 瑞士",
+      address: "Green Solutions Groupe AIM SA · www.green-solutions-group.com",
 
       photoCreditPrefix: "泡桐图片：",
       photoCreditAnd: "及",
@@ -4433,7 +4433,7 @@ const baseContent = {
       ],
     },
     footer: {
-      address: "Green Solutions Groupe AIM SA · 46, route de la Condémine, 1475 Forel, Swiss",
+      address: "Green Solutions Groupe AIM SA · www.green-solutions-group.com",
 
       photoCreditPrefix: "Foto Paulownia:",
       photoCreditAnd: "dan",
@@ -5068,7 +5068,7 @@ const baseContent = {
       ],
     },
     footer: {
-      address: "Green Solutions Groupe AIM SA · 46, route de la Condémine, 1475 Forel, Schweiz",
+      address: "Green Solutions Groupe AIM SA · www.green-solutions-group.com",
 
       photoCreditPrefix: "Paulownia-Fotos:",
       photoCreditAnd: "und",
@@ -5703,7 +5703,7 @@ const baseContent = {
       ],
     },
     footer: {
-      address: "Green Solutions Groupe AIM SA · 46, route de la Condémine, 1475 Forel, Svizzera",
+      address: "Green Solutions Groupe AIM SA · www.green-solutions-group.com",
 
       photoCreditPrefix: "Foto Paulownia:",
       photoCreditAnd: "e",
@@ -6338,7 +6338,7 @@ const baseContent = {
       ],
     },
     footer: {
-      address: "Green Solutions Groupe AIM SA · 46, route de la Condémine, 1475 Forel, Ελβετία",
+      address: "Green Solutions Groupe AIM SA · www.green-solutions-group.com",
 
       photoCreditPrefix: "Φωτογραφίες Paulownia:",
       photoCreditAnd: "και",
@@ -6973,7 +6973,7 @@ const baseContent = {
       ],
     },
     footer: {
-      address: "Green Solutions Groupe AIM SA · 46, route de la Condémine, 1475 Forel, İsviçre",
+      address: "Green Solutions Groupe AIM SA · www.green-solutions-group.com",
 
       photoCreditPrefix: "Paulownia fotoğrafları:",
       photoCreditAnd: "ve",
@@ -7608,7 +7608,7 @@ const baseContent = {
       ],
     },
     footer: {
-      address: "Green Solutions Groupe AIM SA · 46, route de la Condémine, 1475 Forel, Szwajcaria",
+      address: "Green Solutions Groupe AIM SA · www.green-solutions-group.com",
 
       photoCreditPrefix: "Zdjęcia Paulownii:",
       photoCreditAnd: "i",
@@ -8243,7 +8243,7 @@ const baseContent = {
       ],
     },
     footer: {
-      address: "Green Solutions Groupe AIM SA · 46, route de la Condémine, 1475 Forel, Švicarska",
+      address: "Green Solutions Groupe AIM SA · www.green-solutions-group.com",
       photoCreditPrefix: "Fotografije paulovnije:",
       photoCreditAnd: "i",
     },

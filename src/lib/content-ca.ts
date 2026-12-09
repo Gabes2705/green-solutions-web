@@ -787,7 +787,7 @@ export const ca = {
     ],
   },
   footer: {
-    address: "Green Solutions Groupe AIM SA · 46, route de la Condémine, 1475 Forel, Suïssa",
+    address: "Green Solutions Groupe AIM SA · www.green-solutions-group.com",
     photoCreditPrefix: "Fotos Paulownia:",
     photoCreditAnd: "i",
   },

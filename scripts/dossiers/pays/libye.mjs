@@ -39,6 +39,6 @@ export default {
     title: "مشروع يناسب مزرعتك",
     body:
       "حدّد المحصول ونوع التربة ونظام الري وهدف المشروع. تقترح Green Solutions بروتوكولًا مقارنًا والمؤشرات التي ستوجّه القرار.",
-    contact: "contact@green-solutions-group.com · Green Solutions Groupe AIM SA, 46, route de la Condémine, 1475 Forel, Switzerland",
+    contact: "contact@green-solutions-group.com · Green Solutions Groupe AIM SA",
   },
 };
