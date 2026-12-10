@@ -61,6 +61,7 @@ const ISO = {
   congo: "CG",
   tanzanie: "TZ",
   libye: "LY",
+  emirats: "AE",
 };
 
 const LANGUES = ["fr", "en", "es", "pt", "ar", "zh", "id", "de", "it", "el", "tr", "pl", "hr"];
