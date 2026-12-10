@@ -406,6 +406,7 @@ const RESUMES: Record<string, string[]> = {
   tanzanie: ["fr", "en"],
   libye: ["ar", "en", "fr"],
   emirats: ["ar", "en", "fr"],
+  ghana: ["en", "fr"],
 };
 
 /* Page en arabe, mais dossier complet en anglais : le dossier s'affiche dans sa langue, de gauche à droite. */

@@ -62,6 +62,7 @@ const ISO = {
   tanzanie: "TZ",
   libye: "LY",
   emirats: "AE",
+  ghana: "GH",
 };
 
 const LANGUES = ["fr", "en", "es", "pt", "ar", "zh", "id", "de", "it", "el", "tr", "pl", "hr"];
