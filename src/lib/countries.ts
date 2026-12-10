@@ -58,6 +58,7 @@ export const COUNTRY_SLUGS = [
   "congo",
   "tanzanie",
   "libye",
+  "emirats",
 ] as const;
 
 export type CountrySlug = (typeof COUNTRY_SLUGS)[number];
@@ -108,6 +109,7 @@ export const COUNTRY_NAMES: Record<string, NameTable> = {
     congo: "République du Congo",
     tanzanie: "Tanzanie",
     libye: "Libye",
+    emirats: "Émirats arabes unis",
   },
   en: {
     "cote-divoire": "Côte d’Ivoire",
@@ -146,6 +148,7 @@ export const COUNTRY_NAMES: Record<string, NameTable> = {
     congo: "Republic of the Congo",
     tanzanie: "Tanzania",
     libye: "Libya",
+    emirats: "United Arab Emirates",
   },
   es: {
     "cote-divoire": "Côte d’Ivoire",
@@ -184,6 +187,7 @@ export const COUNTRY_NAMES: Record<string, NameTable> = {
     congo: "República del Congo",
     tanzanie: "Tanzania",
     libye: "Libia",
+    emirats: "Emiratos Árabes Unidos",
   },
   pt: {
     "cote-divoire": "Costa do Marfim",
@@ -222,6 +226,7 @@ export const COUNTRY_NAMES: Record<string, NameTable> = {
     congo: "República do Congo",
     tanzanie: "Tanzânia",
     libye: "Líbia",
+    emirats: "Emirados Árabes Unidos",
   },
   ar: {
     "cote-divoire": "ساحل العاج",
@@ -260,6 +265,7 @@ export const COUNTRY_NAMES: Record<string, NameTable> = {
     congo: "جمهورية الكونغو",
     tanzanie: "تنزانيا",
     libye: "ليبيا",
+    emirats: "الإمارات العربية المتحدة",
   },
   zh: {
     "cote-divoire": "科特迪瓦",
@@ -298,6 +304,7 @@ export const COUNTRY_NAMES: Record<string, NameTable> = {
     congo: "刚果共和国",
     tanzanie: "坦桑尼亚",
     libye: "利比亚",
+    emirats: "阿拉伯联合酋长国",
   },
   id: {
     "cote-divoire": "Côte d’Ivoire",
@@ -336,6 +343,7 @@ export const COUNTRY_NAMES: Record<string, NameTable> = {
     congo: "Republik Kongo",
     tanzanie: "Tanzania",
     libye: "Libya",
+    emirats: "Uni Emirat Arab",
   },
   de: {
     "cote-divoire": "Côte d’Ivoire",
@@ -374,6 +382,7 @@ export const COUNTRY_NAMES: Record<string, NameTable> = {
     congo: "Republik Kongo",
     tanzanie: "Tansania",
     libye: "Libyen",
+    emirats: "Vereinigte Arabische Emirate",
   },
   it: {
     "cote-divoire": "Costa d’Avorio",
@@ -412,6 +421,7 @@ export const COUNTRY_NAMES: Record<string, NameTable> = {
     congo: "Repubblica del Congo",
     tanzanie: "Tanzania",
     libye: "Libia",
+    emirats: "Emirati Arabi Uniti",
   },
   el: {
     "cote-divoire": "Ακτή Ελεφαντοστού",
@@ -450,6 +460,7 @@ export const COUNTRY_NAMES: Record<string, NameTable> = {
     congo: "Δημοκρατία του Κονγκό",
     tanzanie: "Τανζανία",
     libye: "Λιβύη",
+    emirats: "Ηνωμένα Αραβικά Εμιράτα",
   },
   tr: {
     "cote-divoire": "Côte d’Ivoire",
@@ -488,6 +499,7 @@ export const COUNTRY_NAMES: Record<string, NameTable> = {
     congo: "Kongo Cumhuriyeti",
     tanzanie: "Tanzanya",
     libye: "Libya",
+    emirats: "Birleşik Arap Emirlikleri",
   },
   pl: {
     "cote-divoire": "Côte d’Ivoire",
@@ -526,6 +538,7 @@ export const COUNTRY_NAMES: Record<string, NameTable> = {
     congo: "Republika Konga",
     tanzanie: "Tanzania",
     libye: "Libia",
+    emirats: "Zjednoczone Emiraty Arabskie",
   },
   hr: {
     "cote-divoire": "Obala Bjelokosti",
@@ -564,6 +577,7 @@ export const COUNTRY_NAMES: Record<string, NameTable> = {
     congo: "Republika Kongo",
     tanzanie: "Tanzanija",
     libye: "Libija",
+    emirats: "Ujedinjeni Arapski Emirati",
   },
 };
 

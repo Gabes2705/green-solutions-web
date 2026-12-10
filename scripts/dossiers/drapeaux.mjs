@@ -42,6 +42,7 @@ const FICHIERS = {
   france: "Flag of France.svg",
   ethiopie: "Flag of Ethiopia.svg",
   djibouti: "Flag of Djibouti.svg",
+  emirats: "Flag of the United Arab Emirates.svg",
 };
 
 // Sans argument, tous les drapeaux ; sinon seulement les pays nommés.
