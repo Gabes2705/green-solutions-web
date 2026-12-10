@@ -47,7 +47,7 @@ PAYS = {
     "grece": ("Green-Solutions_Greece-Dossier", "en"),
     "guadeloupe": ("Green-Solutions_Dossier-Guadeloupe", "fr"),
     "martinique": ("Green-Solutions_Dossier-Martinique", "fr"),
-    "arabie-saoudite": ("Green-Solutions_Saudi-Arabia-Dossier", "en"),
+    "arabie-saoudite": ("Green-Solutions_Dossier-Arabie-saoudite-AR", "ar"),
     "argentine": ("Green-Solutions_Dossier-Argentine-ES", "es"),
     "chili": ("Green-Solutions_Dossier-Chili-ES", "es"),
     "perou": ("Green-Solutions_Dossier-Perou-ES", "es"),

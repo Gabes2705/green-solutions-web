@@ -394,7 +394,7 @@ const RESUMES: Record<string, string[]> = {
   grece: ["en", "fr"],
   guadeloupe: ["fr", "en"],
   martinique: ["fr", "en"],
-  "arabie-saoudite": ["en", "fr"],
+  "arabie-saoudite": ["ar", "en", "fr"],
   argentine: ["es", "fr", "en"],
   chili: ["es", "fr", "en"],
   perou: ["es", "fr", "en"],
@@ -413,7 +413,6 @@ const LANGUE_DU_COMPLET: Record<string, string> = {
   egypte: "en",
   jordanie: "en",
   grece: "en",
-  "arabie-saoudite": "en",
   croatie: "en",
 };
 
