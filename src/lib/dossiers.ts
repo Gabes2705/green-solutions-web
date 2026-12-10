@@ -843,6 +843,10 @@ export const DOSSIERS: Record<string, Dossier> = {
     "pdf": null,
     "telechargements": [
       {
+        "langue": "ar",
+        "href": "/documents/countries/dossiers/arabie-saoudite-ar.pdf"
+      },
+      {
         "langue": "en",
         "href": "/documents/countries/dossiers/arabie-saoudite-en.pdf"
       },

@@ -1,7 +1,8 @@
 // Les sept pages qui complètent le dossier Arabie saoudite (voir build.mjs).
 export default {
-  /* Un dossier complet par langue, qui remplace le PDF de présentation. */
+  /* Un dossier complet par langue (arabe, anglais, français), qui remplace le PDF de présentation. */
   telechargements: [
+    { langue: "ar", fichier: "arabie-saoudite-ar" },
     { langue: "en", fichier: "arabie-saoudite-en" },
     { langue: "fr", fichier: "arabie-saoudite-fr" },
   ],
