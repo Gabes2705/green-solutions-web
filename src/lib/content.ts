@@ -545,7 +545,7 @@ const baseContent = {
       tagline: "L'alliance de l'expérience & de la compétence !",
       expertsEyebrow: "Experts & référents",
       direction: [
-        { name: "Michel-Paul Correa", role: "Directeur général" },
+        { name: "Bernard Soset", role: "Directeur général" },
         { name: "Jean-Michel Foucher", role: "Directeur technique" },
         { name: "Gabriel Bonnat", role: "Directeur stratégie" },
         { name: "Franck Petain", role: "Directeur financier" },
@@ -1180,7 +1180,7 @@ const baseContent = {
       tagline: "Where experience meets expertise!",
       expertsEyebrow: "Experts & advisors",
       direction: [
-        { name: "Michel-Paul Correa", role: "Chief Executive Officer" },
+        { name: "Bernard Soset", role: "Chief Executive Officer" },
         { name: "Jean-Michel Foucher", role: "Chief Technical Officer" },
         { name: "Gabriel Bonnat", role: "Chief Strategy Officer" },
         { name: "Franck Petain", role: "Chief Financial Officer" },
@@ -1815,7 +1815,7 @@ const baseContent = {
       tagline: "¡La alianza entre la experiencia y la competencia!",
       expertsEyebrow: "Expertos y referentes",
       direction: [
-        { name: "Michel-Paul Correa", role: "Director general" },
+        { name: "Bernard Soset", role: "Director general" },
         { name: "Jean-Michel Foucher", role: "Director técnico" },
         { name: "Gabriel Bonnat", role: "Director de estrategia" },
         { name: "Franck Petain", role: "Director financiero" },
@@ -2450,7 +2450,7 @@ const baseContent = {
       tagline: "A aliança entre a experiência e a competência!",
       expertsEyebrow: "Especialistas e referências",
       direction: [
-        { name: "Michel-Paul Correa", role: "Diretor-geral" },
+        { name: "Bernard Soset", role: "Diretor-geral" },
         { name: "Jean-Michel Foucher", role: "Diretor técnico" },
         { name: "Gabriel Bonnat", role: "Diretor de estratégia" },
         { name: "Franck Petain", role: "Diretor financeiro" },
@@ -3085,7 +3085,7 @@ const baseContent = {
       tagline: "تحالف الخبرة والكفاءة!",
       expertsEyebrow: "الخبراء والمستشارون",
       direction: [
-        { name: "Michel-Paul Correa", role: "المدير العام" },
+        { name: "Bernard Soset", role: "المدير العام" },
         { name: "Jean-Michel Foucher", role: "المدير التقني" },
         { name: "Gabriel Bonnat", role: "مدير الاستراتيجية" },
         { name: "Franck Petain", role: "المدير المالي" },
@@ -3720,7 +3720,7 @@ const baseContent = {
       tagline: "经验与专业的完美结合！",
       expertsEyebrow: "专家与联系人",
       direction: [
-        { name: "Michel-Paul Correa", role: "总经理" },
+        { name: "Bernard Soset", role: "总经理" },
         { name: "Jean-Michel Foucher", role: "技术总监" },
         { name: "Gabriel Bonnat", role: "战略总监" },
         { name: "Franck Petain", role: "财务总监" },
@@ -4355,7 +4355,7 @@ const baseContent = {
       tagline: "Perpaduan pengalaman & keahlian!",
       expertsEyebrow: "Pakar & Kontak",
       direction: [
-        { name: "Michel-Paul Correa", role: "Direktur Utama" },
+        { name: "Bernard Soset", role: "Direktur Utama" },
         { name: "Jean-Michel Foucher", role: "Direktur Teknis" },
         { name: "Gabriel Bonnat", role: "Direktur Strategi" },
         { name: "Franck Petain", role: "Direktur Keuangan" },
@@ -4990,7 +4990,7 @@ const baseContent = {
       tagline: "Die Verbindung von Erfahrung & Kompetenz!",
       expertsEyebrow: "Experten & Ansprechpartner",
       direction: [
-        { name: "Michel-Paul Correa", role: "Generaldirektor" },
+        { name: "Bernard Soset", role: "Generaldirektor" },
         { name: "Jean-Michel Foucher", role: "Technischer Direktor" },
         { name: "Gabriel Bonnat", role: "Strategiedirektor" },
         { name: "Franck Petain", role: "Finanzdirektor" },
@@ -5625,7 +5625,7 @@ const baseContent = {
       tagline: "L'alleanza tra esperienza e competenza!",
       expertsEyebrow: "Esperti e referenti",
       direction: [
-        { name: "Michel-Paul Correa", role: "Direttore generale" },
+        { name: "Bernard Soset", role: "Direttore generale" },
         { name: "Jean-Michel Foucher", role: "Direttore tecnico" },
         { name: "Gabriel Bonnat", role: "Direttore strategia" },
         { name: "Franck Petain", role: "Direttore finanziario" },
@@ -6260,7 +6260,7 @@ const baseContent = {
       tagline: "Η συμμαχία εμπειρίας και τεχνογνωσίας!",
       expertsEyebrow: "Ειδικοί και συνεργάτες αναφοράς",
       direction: [
-        { name: "Michel-Paul Correa", role: "Γενικός Διευθυντής" },
+        { name: "Bernard Soset", role: "Γενικός Διευθυντής" },
         { name: "Jean-Michel Foucher", role: "Τεχνικός Διευθυντής" },
         { name: "Gabriel Bonnat", role: "Διευθυντής Στρατηγικής" },
         { name: "Franck Petain", role: "Οικονομικός Διευθυντής" },
@@ -6895,7 +6895,7 @@ const baseContent = {
       tagline: "Deneyim ve yetkinliğin birleşimi!",
       expertsEyebrow: "Uzmanlar ve referanslar",
       direction: [
-        { name: "Michel-Paul Correa", role: "Genel Müdür" },
+        { name: "Bernard Soset", role: "Genel Müdür" },
         { name: "Jean-Michel Foucher", role: "Teknik Direktör" },
         { name: "Gabriel Bonnat", role: "Strateji Direktörü" },
         { name: "Franck Petain", role: "Mali İşler Direktörü" },
@@ -7530,7 +7530,7 @@ const baseContent = {
       tagline: "Sojusz doświadczenia i kompetencji!",
       expertsEyebrow: "Eksperci i osoby kontaktowe",
       direction: [
-        { name: "Michel-Paul Correa", role: "Dyrektor generalny" },
+        { name: "Bernard Soset", role: "Dyrektor generalny" },
         { name: "Jean-Michel Foucher", role: "Dyrektor techniczny" },
         { name: "Gabriel Bonnat", role: "Dyrektor ds. strategii" },
         { name: "Franck Petain", role: "Dyrektor finansowy" },
@@ -8165,7 +8165,7 @@ const baseContent = {
       tagline: "Spoj iskustva i stručnosti!",
       expertsEyebrow: "Stručnjaci i referenti",
       direction: [
-        { name: "Michel-Paul Correa", role: "Glavni direktor" },
+        { name: "Bernard Soset", role: "Glavni direktor" },
         { name: "Jean-Michel Foucher", role: "Tehnički direktor" },
         { name: "Gabriel Bonnat", role: "Direktor strategije" },
         { name: "Franck Petain", role: "Financijski direktor" },

@@ -685,7 +685,7 @@ export const ca = {
     tagline: "L'aliança de l'experiència i de la competència!",
     expertsEyebrow: "Experts i referents",
     direction: [
-      { name: "Michel-Paul Correa", role: "Director general" },
+      { name: "Bernard Soset", role: "Director general" },
       { name: "Jean-Michel Foucher", role: "Director tècnic" },
       { name: "Gabriel Bonnat", role: "Director d'estratègia" },
       { name: "Franck Petain", role: "Director financer" },
