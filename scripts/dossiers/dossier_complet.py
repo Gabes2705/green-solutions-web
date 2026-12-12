@@ -59,6 +59,7 @@ PAYS = {
     "tanzanie": ("Green-Solutions_Dossier-Tanzanie", "fr"),
     "libye": ("Green-Solutions_Dossier-Libye-AR", "ar"),
     "emirats": ("Green-Solutions_Dossier-Emirats-AR", "ar"),
+    "ghana": ("Green-Solutions_Ghana-Dossier", "en"),
 }
 SOMMAIRE = {"sommaire", "contents", "içindekiler", "índice", "indice", "sumário", "المحتويات", "table des matières"}
 TITRE_SOMMAIRE = {"fr": "Sommaire", "en": "Contents", "es": "Índice", "pt": "Sumário", "tr": "İçindekiler", "ar": "المحتويات"}

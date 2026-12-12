@@ -28,6 +28,7 @@ export const DOSSIER_LANGS: Record<string, string> = {
   "ethiopie": "en",
   "france": "fr",
   "gabon": "fr",
+  "ghana": "en",
   "grece": "el",
   "guadeloupe": "fr",
   "jordanie": "ar",

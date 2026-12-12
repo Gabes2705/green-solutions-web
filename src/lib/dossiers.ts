@@ -6028,6 +6028,99 @@ export const DOSSIERS: Record<string, Dossier> = {
       "contact": "contact@green-solutions-group.com · Green Solutions Groupe AIM SA, 46, route de la Condémine, 1475 Forel, Suisse"
     }
   },
+  "ghana": {
+    "slug": "ghana",
+    "locale": "en-GH",
+    "langue": "en",
+    "pdf": null,
+    "telechargements": [
+      {
+        "langue": "en",
+        "href": "/documents/countries/dossiers/ghana-en.pdf"
+      },
+      {
+        "langue": "fr",
+        "href": "/documents/countries/dossiers/ghana-fr.pdf"
+      }
+    ],
+    "photos": 2,
+    "credits": null,
+    "cover": {
+      "eyebrow": "COUNTRY DOSSIER",
+      "title": "Ghana",
+      "officiel": "Republic of Ghana",
+      "lieu": "Accra",
+      "subtitle": "Water, climate, fertilisers and crops: National study and study of each region.\nPotential benefits of our products and external trade."
+    },
+    "chiffres": {
+      "kicker": "Ghana in figures",
+      "title": "Rainfed farming, led by maize",
+      "items": [
+        {
+          "value": "35.06 M",
+          "label": "Inhabitants in 2025, 41% of them rural (World Bank)"
+        },
+        {
+          "value": "1.27 M ha",
+          "label": "Of maize in 2024: 2.67 t/ha against a 5.5 t/ha potential (MoFA)"
+        },
+        {
+          "value": "229,972 ha",
+          "label": "Irrigated or equipped area in 2024 (GIDA)"
+        },
+        {
+          "value": "+2,283 t",
+          "label": "Of maize per 10,000 ha treated, central scenario"
+        }
+      ],
+      "note": "No trial of our products has yet been run in Ghana. The scenarios are calculated from trials run in other countries."
+    },
+    "contrainte": null,
+    "stress": {
+      "kicker": "DROUGHT AND WATER STRESS",
+      "title": "Pressure is rising, but risk remains local",
+      "type": "bar",
+      "series": [
+        {
+          "name": "Global index of drought number and duration",
+          "labels": [
+            "1980–1999",
+            "Since 2000"
+          ],
+          "values": [
+            100,
+            129
+          ]
+        }
+      ],
+      "reading": {
+        "head": "Two indicators, not a shortcut",
+        "body": "Worldwide, the number and duration of droughts have risen by 29% since 2000 compared with the two previous decades.\n\nWater stress measures something different: withdrawals as a share of renewable resources available after environmental needs. This global signal is therefore not a country forecast; it must be read alongside local rainfall, aquifers, seasons and uses."
+      }
+    },
+    "usages": null,
+    "economie": null,
+    "productions": null,
+    "filieres": [],
+    "solutions": null,
+    "economies": null,
+    "regions": null,
+    "deploiement": null,
+    "risques": null,
+    "sources": [
+      "World Bank (WDI) and Ministry of Food and Agriculture (Agriculture in Ghana: Facts & Figures 2024): Population, land, crops, fertilisers and trade.",
+      "NASA POWER: Climate, 2001-2025.",
+      "Plants and Fertilizer Act, 2010 (Act 803), and USDA FAIRS report on Ghana: Registration and import rules.",
+      "Product trials run outside Ghana, with their confidence level: Annex A of the dossier.",
+      "UNCCD, Drought in Numbers 2022: number and duration of droughts, +29% since 2000 versus 1980–1999.",
+      "UN-Water / FAO AQUASTAT, SDG indicator 6.4.2: definition and thresholds of water stress."
+    ],
+    "closing": {
+      "title": "A project suited to your farm",
+      "body": "Tell us the crop, the soil type, the irrigation system and the aim of the project. Green Solutions proposes a comparative protocol and the indicators that will guide the decision.",
+      "contact": "contact@green-solutions-group.com"
+    }
+  },
   "grece": {
     "slug": "grece",
     "locale": "el-GR",
