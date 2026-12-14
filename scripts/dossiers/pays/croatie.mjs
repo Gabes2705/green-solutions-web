@@ -225,6 +225,6 @@ export default {
     title: "Recite nam kakvo je vaše gospodarstvo",
     body:
       "Kultura, način navodnjavanja, tip tla, količina vode koju danas trošite. Vraćamo se s odgovarajućom kombinacijom tehnologija, s dozama i s pokusima već provedenima u usporedivim situacijama.\n\nPrvi razgovor ni na što ne obvezuje.",
-    contact: "contact@green-solutions-group.com · Green Solutions Groupe AIM SA, 46, route de la Condémine, 1475 Forel, Švicarska",
+    contact: "contact@green-solutions-group.com · Green Solutions Groupe AIM SA",
   },
 };

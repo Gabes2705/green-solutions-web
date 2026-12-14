@@ -3,7 +3,7 @@ import "./QuestionsReponses.css";
 import type { Lang } from "@/lib/content";
 import { QR } from "@/lib/qr-i18n";
 
-/* Les 50 questions-réponses de Gabriel (Word « Green-Solutions_Questions-Reponses GS »),
+/* Les 49 questions-réponses de Gabriel (Word « Green-Solutions_Questions-Reponses GS »),
    dans la présentation des dossiers pays : couverture photo, sommaire, puis chaque partie.
    Les textes sont dans src/lib/qr-i18n.ts, généré depuis les traductions JSON. */
 export default function QuestionsReponses({ lang }: { lang: Lang }) {

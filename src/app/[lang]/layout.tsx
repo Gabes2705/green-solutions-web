@@ -35,13 +35,6 @@ const organizationJsonLd = {
   logo: `${SITE_URL}/images/logo-icon.png`,
   description:
     "Technologies agricoles disruptives pour l'eau, les sols, les cultures et la forêt : EVERGREEN®, ECOFERT®, NAPEMA®, Water Vital®, Paulownia ALTIFOLIA®.",
-  address: {
-    "@type": "PostalAddress",
-    streetAddress: "46, route de la Condémine",
-    postalCode: "1475",
-    addressLocality: "Forel",
-    addressCountry: "CH",
-  },
 };
 
 /* La fiche du site lui-même, distincte de celle de l'entreprise. Elle dit aux

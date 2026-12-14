@@ -46,8 +46,6 @@ export default async function MentionsLegales({ params }: Params) {
       <p>
         {t.publisherBody}
         <br />
-        {t.companyId} : <mark>{t.toComplete}</mark>
-        <br />
         {t.phone} : +33 6 44 83 55 09
         <br />
         {t.email} : <a href="mailto:contact@green-solutions-group.com">contact@green-solutions-group.com</a>

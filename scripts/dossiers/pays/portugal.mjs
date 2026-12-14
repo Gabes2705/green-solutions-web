@@ -38,6 +38,6 @@ export default {
     title: "Um projeto adequado à sua exploração",
     body:
       "Indique a cultura, o tipo de solo, o sistema de rega e o objetivo do projeto. A Green Solutions propõe um protocolo comparativo e os indicadores que orientarão a decisão.",
-    contact: "contact@green-solutions-group.com · Green Solutions Groupe AIM SA, 46, route de la Condémine, 1475 Forel, Suisse",
+    contact: "contact@green-solutions-group.com · Green Solutions Groupe AIM SA",
   },
 };

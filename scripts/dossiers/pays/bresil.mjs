@@ -173,6 +173,6 @@ export default {
     "photo": 0,
     "title": "Um projeto adequado à sua propriedade",
     "body": "Informe a cultura, o tipo de solo, o sistema de irrigação e o objetivo do projeto. A Green Solutions propõe um protocolo comparativo e os indicadores que orientarão a decisão.\n\nUma oportunidade concreta: avaliar a retenção de água onde cada metro cúbico e cada muda têm valor.",
-    "contact": "contact@green-solutions-group.com · Green Solutions Groupe AIM SA, 46, route de la Condémine, 1475 Forel, Suisse"
+    "contact": "contact@green-solutions-group.com · Green Solutions Groupe AIM SA"
   }
 };

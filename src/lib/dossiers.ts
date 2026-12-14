@@ -463,7 +463,7 @@ export const DOSSIERS: Record<string, Dossier> = {
     "closing": {
       "title": "Tell us about your block",
       "body": "Crop, irrigation method, soil type, the volume of water you use today. We come back with the matching combination of technologies, the dosing, and the trials already run in comparable situations.\n\nA first conversation commits you to nothing.",
-      "contact": "contact@green-solutions-group.com · Green Solutions Groupe AIM SA, 46, route de la Condémine, 1475 Forel, Switzerland"
+      "contact": "contact@green-solutions-group.com · Green Solutions Groupe AIM SA"
     }
   },
   "algerie": {
@@ -833,7 +833,7 @@ export const DOSSIERS: Record<string, Dossier> = {
     "closing": {
       "title": "Dites-nous votre parcelle",
       "body": "Culture, mode d'irrigation, nature du sol, volume d'eau consommé aujourd'hui. Nous revenons avec la combinaison de technologies correspondante, les dosages, et les essais déjà conduits dans des situations comparables.\n\nUn premier échange n'engage à rien.",
-      "contact": "contact@green-solutions-group.com · Green Solutions Groupe AIM SA, 46, route de la Condémine, 1475 Forel, Suisse"
+      "contact": "contact@green-solutions-group.com · Green Solutions Groupe AIM SA"
     }
   },
   "arabie-saoudite": {
@@ -1211,7 +1211,7 @@ export const DOSSIERS: Record<string, Dossier> = {
     "closing": {
       "title": "أخبرنا عن أرضك",
       "body": "المحصول، وأسلوب الري، وطبيعة التربة، وحجم الماء المستهلك اليوم. نعود إليكم بالتركيبة المناسبة من التقنيات، والجرعات، والتجارب التي أُجريت في ظروف مشابهة.\n\nالتواصل الأول لا يُلزم بشيء.",
-      "contact": "contact@green-solutions-group.com · Green Solutions Groupe AIM SA, 46, route de la Condémine, 1475 Forel, Switzerland"
+      "contact": "contact@green-solutions-group.com · Green Solutions Groupe AIM SA"
     }
   },
   "argentine": {
@@ -1567,7 +1567,7 @@ export const DOSSIERS: Record<string, Dossier> = {
     "closing": {
       "title": "Cuéntenos cómo es su lote",
       "body": "Cultivo, método de riego, tipo de suelo y volumen de agua que aplica hoy. Volvemos con la combinación de tecnologías correspondiente, las dosis, y los ensayos ya conducidos en situaciones comparables.\n\nUna primera conversación no compromete a nada.",
-      "contact": "contact@green-solutions-group.com · Green Solutions Groupe AIM SA, 46, route de la Condémine, 1475 Forel, Suiza"
+      "contact": "contact@green-solutions-group.com · Green Solutions Groupe AIM SA"
     }
   },
   "benin": {
@@ -1795,7 +1795,7 @@ export const DOSSIERS: Record<string, Dossier> = {
     "closing": {
       "title": "Dites-nous votre parcelle",
       "body": "Culture, mode d'arrosage, nature du sol, volume d'eau consommé aujourd'hui. Nous revenons avec la combinaison de technologies correspondante, les dosages, et les essais déjà conduits dans des situations comparables.\n\nUn premier échange n'engage à rien.",
-      "contact": "contact@green-solutions-group.com · Green Solutions Groupe AIM SA, 46, route de la Condémine, 1475 Forel, Suisse"
+      "contact": "contact@green-solutions-group.com · Green Solutions Groupe AIM SA"
     }
   },
   "bresil": {
@@ -2025,7 +2025,7 @@ export const DOSSIERS: Record<string, Dossier> = {
     "closing": {
       "title": "Um projeto adequado à sua propriedade",
       "body": "Informe a cultura, o tipo de solo, o sistema de irrigação e o objetivo do projeto. A Green Solutions propõe um protocolo comparativo e os indicadores que orientarão a decisão.\n\nUma oportunidade concreta: avaliar a retenção de água onde cada metro cúbico e cada muda têm valor.",
-      "contact": "contact@green-solutions-group.com · Green Solutions Groupe AIM SA, 46, route de la Condémine, 1475 Forel, Suisse"
+      "contact": "contact@green-solutions-group.com · Green Solutions Groupe AIM SA"
     }
   },
   "cameroun": {
@@ -2408,7 +2408,7 @@ export const DOSSIERS: Record<string, Dossier> = {
     "closing": {
       "title": "Dites-nous votre parcelle",
       "body": "Culture, mode d'arrosage, nature du sol, volume d'eau consommé aujourd'hui. Nous revenons avec la combinaison de technologies correspondante, les dosages, et les essais déjà conduits dans des situations comparables.\n\nUn premier échange n'engage à rien.",
-      "contact": "contact@green-solutions-group.com · Green Solutions Groupe AIM SA, 46, route de la Condémine, 1475 Forel, Suisse"
+      "contact": "contact@green-solutions-group.com · Green Solutions Groupe AIM SA"
     }
   },
   "chili": {
@@ -2772,7 +2772,7 @@ export const DOSSIERS: Record<string, Dossier> = {
     "closing": {
       "title": "Cuéntenos cómo es su predio",
       "body": "Cultivo, método de riego, tipo de suelo, volumen de agua que consume hoy. Volvemos con la combinación de tecnologías correspondiente, las dosis y los ensayos ya realizados en situaciones comparables.\n\nUna primera conversación no compromete a nada.",
-      "contact": "contact@green-solutions-group.com · Green Solutions Groupe AIM SA, 46, route de la Condémine, 1475 Forel, Suiza"
+      "contact": "contact@green-solutions-group.com · Green Solutions Groupe AIM SA"
     }
   },
   "congo": {
@@ -2895,7 +2895,7 @@ export const DOSSIERS: Record<string, Dossier> = {
     "closing": {
       "title": "Un projet adapté à votre exploitation",
       "body": "Indiquez la culture, le type de sol, le système d'irrigation et l'objectif du projet. Green Solutions propose un protocole comparatif et les indicateurs qui guideront la décision.",
-      "contact": "contact@green-solutions-group.com · Green Solutions Groupe AIM SA, 46, route de la Condémine, 1475 Forel, Suisse"
+      "contact": "contact@green-solutions-group.com · Green Solutions Groupe AIM SA"
     }
   },
   "cote-divoire": {
@@ -3307,7 +3307,7 @@ export const DOSSIERS: Record<string, Dossier> = {
     "closing": {
       "title": "Dites-nous votre parcelle",
       "body": "Culture, mode d'arrosage, nature du sol, volume d'eau consommé aujourd'hui. Nous revenons avec la combinaison de technologies correspondante, les dosages, et les essais déjà conduits dans des situations comparables.\n\nUn premier échange n'engage à rien.",
-      "contact": "contact@green-solutions-group.com · Green Solutions Groupe AIM SA, 46, route de la Condémine, 1475 Forel, Suisse"
+      "contact": "contact@green-solutions-group.com · Green Solutions Groupe AIM SA"
     }
   },
   "croatie": {
@@ -3683,7 +3683,7 @@ export const DOSSIERS: Record<string, Dossier> = {
     "closing": {
       "title": "Recite nam kakvo je vaše gospodarstvo",
       "body": "Kultura, način navodnjavanja, tip tla, količina vode koju danas trošite. Vraćamo se s odgovarajućom kombinacijom tehnologija, s dozama i s pokusima već provedenima u usporedivim situacijama.\n\nPrvi razgovor ni na što ne obvezuje.",
-      "contact": "contact@green-solutions-group.com · Green Solutions Groupe AIM SA, 46, route de la Condémine, 1475 Forel, Švicarska"
+      "contact": "contact@green-solutions-group.com · Green Solutions Groupe AIM SA"
     }
   },
   "djibouti": {
@@ -4067,7 +4067,7 @@ export const DOSSIERS: Record<string, Dossier> = {
     "closing": {
       "title": "Dites-nous votre parcelle",
       "body": "Culture, mode d'arrosage, nature du sol, volume d'eau consommé aujourd'hui. Nous revenons avec la combinaison de technologies correspondante, les dosages, et les essais déjà conduits dans des situations comparables.\n\nUn premier échange n'engage à rien.",
-      "contact": "contact@green-solutions-group.com · Green Solutions Groupe AIM SA, 46, route de la Condémine, 1475 Forel, Suisse"
+      "contact": "contact@green-solutions-group.com · Green Solutions Groupe AIM SA"
     }
   },
   "egypte": {
@@ -4421,7 +4421,7 @@ export const DOSSIERS: Record<string, Dossier> = {
     "closing": {
       "title": "احكِ لنا عن أرضك",
       "body": "المحصول، أسلوب الري، طبيعة التربة، كمية الماء المستهلكة اليوم. نعود إليك بتركيبة التقنيات المناسبة، والجرعات، والتجارب التي أُجريت في أوضاع مشابهة.\n\nأول تبادل لا يلزمك بشيء.",
-      "contact": "contact@green-solutions-group.com · Green Solutions Groupe AIM SA, 46, route de la Condémine, 1475 Forel, Switzerland"
+      "contact": "contact@green-solutions-group.com · Green Solutions Groupe AIM SA"
     }
   },
   "emirats": {
@@ -4518,7 +4518,7 @@ export const DOSSIERS: Record<string, Dossier> = {
     "closing": {
       "title": "مشروع يناسب مزرعتك",
       "body": "حدّد المحصول ونوع التربة ونظام الري وهدف المشروع. تقترح Green Solutions بروتوكولًا مقارنًا والمؤشرات التي ستوجّه القرار.",
-      "contact": "contact@green-solutions-group.com · Green Solutions Groupe AIM SA, 46, route de la Condémine, 1475 Forel, Switzerland"
+      "contact": "contact@green-solutions-group.com · Green Solutions Groupe AIM SA"
     }
   },
   "espagne": {
@@ -4888,7 +4888,7 @@ export const DOSSIERS: Record<string, Dossier> = {
     "closing": {
       "title": "Cuéntenos cómo es su finca",
       "body": "Cultivo, método de riego, tipo de suelo, volumen de agua que consume hoy. Volvemos con la combinación de tecnologías correspondiente, las dosis y los ensayos ya realizados en situaciones comparables.\n\nUna primera conversación no compromete a nada.",
-      "contact": "contact@green-solutions-group.com · Green Solutions Groupe AIM SA, 46, route de la Condémine, 1475 Forel, Suiza"
+      "contact": "contact@green-solutions-group.com · Green Solutions Groupe AIM SA"
     }
   },
   "ethiopie": {
@@ -5274,7 +5274,7 @@ export const DOSSIERS: Record<string, Dossier> = {
     "closing": {
       "title": "Tell us about your farm",
       "body": "Crop, irrigation method, soil type, the volume of water you use today. We come back with the matching combination of technologies, the dosing, and the trials already run in comparable situations.\n\nA first conversation commits you to nothing.",
-      "contact": "contact@green-solutions-group.com · Green Solutions Groupe AIM SA, 46, route de la Condémine, 1475 Forel, Switzerland"
+      "contact": "contact@green-solutions-group.com · Green Solutions Groupe AIM SA"
     }
   },
   "france": {
@@ -5655,7 +5655,7 @@ export const DOSSIERS: Record<string, Dossier> = {
     "closing": {
       "title": "Dites-nous votre parcelle",
       "body": "Culture, mode d'arrosage, nature du sol, volume d'eau consommé aujourd'hui. Nous revenons avec la combinaison de technologies correspondante, les dosages, et les essais déjà conduits dans des situations comparables.\n\nUn premier échange n'engage à rien.",
-      "contact": "contact@green-solutions-group.com · Green Solutions Groupe AIM SA, 46, route de la Condémine, 1475 Forel, Suisse"
+      "contact": "contact@green-solutions-group.com · Green Solutions Groupe AIM SA"
     }
   },
   "gabon": {
@@ -6025,7 +6025,7 @@ export const DOSSIERS: Record<string, Dossier> = {
     "closing": {
       "title": "Dites-nous votre parcelle",
       "body": "Culture, mode d'arrosage, nature du sol, volume d'eau consommé aujourd'hui. Nous revenons avec la combinaison de technologies correspondante, les dosages, et les essais déjà conduits dans des situations comparables.\n\nUn premier échange n'engage à rien.",
-      "contact": "contact@green-solutions-group.com · Green Solutions Groupe AIM SA, 46, route de la Condémine, 1475 Forel, Suisse"
+      "contact": "contact@green-solutions-group.com · Green Solutions Groupe AIM SA"
     }
   },
   "grece": {
@@ -6402,7 +6402,7 @@ export const DOSSIERS: Record<string, Dossier> = {
     "closing": {
       "title": "Πείτε μας για το χωράφι σας",
       "body": "Καλλιέργεια, μέθοδος άρδευσης, τύπος εδάφους, όγκος νερού που χρησιμοποιείτε σήμερα. Επιστρέφουμε με τον κατάλληλο συνδυασμό τεχνολογιών, τις δόσεις και τις δοκιμές που έχουν ήδη γίνει σε παρόμοιες συνθήκες.\n\nΜια πρώτη συζήτηση δεν σας δεσμεύει σε τίποτα.",
-      "contact": "contact@green-solutions-group.com · Green Solutions Groupe AIM SA, 46, route de la Condémine, 1475 Forel, Ελβετία"
+      "contact": "contact@green-solutions-group.com · Green Solutions Groupe AIM SA"
     }
   },
   "guadeloupe": {
@@ -6630,7 +6630,7 @@ export const DOSSIERS: Record<string, Dossier> = {
     "closing": {
       "title": "Dites-nous votre parcelle",
       "body": "Culture, mode d'arrosage, nature du sol, volume d'eau consommé aujourd'hui. Nous revenons avec la combinaison de technologies correspondante, les dosages, et les essais déjà conduits dans des situations comparables.\n\nUn premier échange n'engage à rien.",
-      "contact": "contact@green-solutions-group.com · Green Solutions Groupe AIM SA, 46, route de la Condémine, 1475 Forel, Suisse"
+      "contact": "contact@green-solutions-group.com · Green Solutions Groupe AIM SA"
     }
   },
   "jordanie": {
@@ -6984,7 +6984,7 @@ export const DOSSIERS: Record<string, Dossier> = {
     "closing": {
       "title": "حدّثونا عن قطعتكم",
       "body": "المحصول، وأسلوب الري، وطبيعة التربة، وحجم المياه المستهلك اليوم. نعود إليكم بتركيبة التقنيات المناسبة، والجرعات، والتجارب التي أُجريت في أوضاع مشابهة.\n\nالتواصل الأول لا يرتّب أي التزام.",
-      "contact": "contact@green-solutions-group.com · Green Solutions Groupe AIM SA, 46, route de la Condémine, 1475 Forel, Switzerland"
+      "contact": "contact@green-solutions-group.com · Green Solutions Groupe AIM SA"
     }
   },
   "liban": {
@@ -7372,7 +7372,7 @@ export const DOSSIERS: Record<string, Dossier> = {
     "closing": {
       "title": "Dites-nous votre parcelle",
       "body": "Culture, mode d'arrosage, nature du sol, volume d'eau consommé aujourd'hui. Nous revenons avec la combinaison de technologies correspondante, les dosages, et les essais déjà conduits dans des situations comparables.\n\nUn premier échange n'engage à rien.",
-      "contact": "contact@green-solutions-group.com · Green Solutions Groupe AIM SA, 46, route de la Condémine, 1475 Forel, Suisse"
+      "contact": "contact@green-solutions-group.com · Green Solutions Groupe AIM SA"
     }
   },
   "libye": {
@@ -7499,7 +7499,7 @@ export const DOSSIERS: Record<string, Dossier> = {
     "closing": {
       "title": "مشروع يناسب مزرعتك",
       "body": "حدّد المحصول ونوع التربة ونظام الري وهدف المشروع. تقترح Green Solutions بروتوكولًا مقارنًا والمؤشرات التي ستوجّه القرار.",
-      "contact": "contact@green-solutions-group.com · Green Solutions Groupe AIM SA, 46, route de la Condémine, 1475 Forel, Switzerland"
+      "contact": "contact@green-solutions-group.com · Green Solutions Groupe AIM SA"
     }
   },
   "madagascar": {
@@ -7807,7 +7807,7 @@ export const DOSSIERS: Record<string, Dossier> = {
     "closing": {
       "title": "Choisissons une parcelle pilote",
       "body": "Culture, type de sol, calendrier des pluies, accès à l’eau, coût de l’irrigation et prix de vente. À partir de ces données, nous préparons un protocole simple avec témoin, critères de réussite et budget à compléter par l’équipe locale.\n\nUne première étude n’engage pas à un déploiement.",
-      "contact": "contact@green-solutions-group.com · Green Solutions Groupe AIM SA, 46, route de la Condémine, 1475 Forel, Suisse"
+      "contact": "contact@green-solutions-group.com · Green Solutions Groupe AIM SA"
     }
   },
   "maroc": {
@@ -8163,7 +8163,7 @@ export const DOSSIERS: Record<string, Dossier> = {
     "closing": {
       "title": "Dites-nous votre parcelle",
       "body": "Culture, mode d'irrigation, nature du sol, volume d'eau consommé aujourd'hui. Nous revenons avec la combinaison de technologies correspondante, les dosages, et les essais déjà conduits dans des situations comparables.\n\nUn premier échange n'engage à rien.",
-      "contact": "contact@green-solutions-group.com · Green Solutions Groupe AIM SA, 46, route de la Condémine, 1475 Forel, Suisse"
+      "contact": "contact@green-solutions-group.com · Green Solutions Groupe AIM SA"
     }
   },
   "martinique": {
@@ -8385,7 +8385,7 @@ export const DOSSIERS: Record<string, Dossier> = {
     "closing": {
       "title": "Dites-nous votre parcelle",
       "body": "Culture, mode d'arrosage, nature du sol, volume d'eau consommé aujourd'hui. Nous revenons avec la combinaison de technologies correspondante, les dosages, et les essais déjà conduits dans des situations comparables.\n\nUn premier échange n'engage à rien.",
-      "contact": "contact@green-solutions-group.com · Green Solutions Groupe AIM SA, 46, route de la Condémine, 1475 Forel, Suisse"
+      "contact": "contact@green-solutions-group.com · Green Solutions Groupe AIM SA"
     }
   },
   "mauritanie": {
@@ -8508,7 +8508,7 @@ export const DOSSIERS: Record<string, Dossier> = {
     "closing": {
       "title": "Un projet adapté à votre exploitation",
       "body": "Indiquez la culture, le type de sol, le système d'irrigation et l'objectif du projet. Green Solutions propose un protocole comparatif et les indicateurs qui guideront la décision.",
-      "contact": "contact@green-solutions-group.com · Green Solutions Groupe AIM SA, 46, route de la Condémine, 1475 Forel, Suisse"
+      "contact": "contact@green-solutions-group.com · Green Solutions Groupe AIM SA"
     }
   },
   "oman": {
@@ -8893,7 +8893,7 @@ export const DOSSIERS: Record<string, Dossier> = {
     "closing": {
       "title": "Tell us about your farm",
       "body": "Crop, irrigation method, soil type, the volume of water you use today. We come back with the matching combination of technologies, the dosing, and the trials already run in comparable situations.\n\nA first conversation commits you to nothing.",
-      "contact": "contact@green-solutions-group.com · Green Solutions Groupe AIM SA, 46, route de la Condémine, 1475 Forel, Switzerland"
+      "contact": "contact@green-solutions-group.com · Green Solutions Groupe AIM SA"
     }
   },
   "perou": {
@@ -9129,7 +9129,7 @@ export const DOSSIERS: Record<string, Dossier> = {
     "closing": {
       "title": "Hablemos de su predio",
       "body": "Cultivo, superficie, origen del agua, tipo de suelo y objetivo económico. Con esos datos podemos preparar una propuesta de ensayo y un presupuesto verificable.\n\nEl punto de partida es concreto: medir el agua utilizada por kilogramo comercializable y la rentabilidad del manejo.",
-      "contact": "contact@green-solutions-group.com · Green Solutions Groupe AIM SA, 46, route de la Condémine, 1475 Forel, Suisse"
+      "contact": "contact@green-solutions-group.com · Green Solutions Groupe AIM SA"
     }
   },
   "portugal": {
@@ -9256,7 +9256,7 @@ export const DOSSIERS: Record<string, Dossier> = {
     "closing": {
       "title": "Um projeto adequado à sua exploração",
       "body": "Indique a cultura, o tipo de solo, o sistema de rega e o objetivo do projeto. A Green Solutions propõe um protocolo comparativo e os indicadores que orientarão a decisão.",
-      "contact": "contact@green-solutions-group.com · Green Solutions Groupe AIM SA, 46, route de la Condémine, 1475 Forel, Suisse"
+      "contact": "contact@green-solutions-group.com · Green Solutions Groupe AIM SA"
     }
   },
   "rdc": {
@@ -9379,7 +9379,7 @@ export const DOSSIERS: Record<string, Dossier> = {
     "closing": {
       "title": "Un projet adapté à votre exploitation",
       "body": "Indiquez la culture, le type de sol, le système d'irrigation et l'objectif du projet. Green Solutions propose un protocole comparatif et les indicateurs qui guideront la décision.",
-      "contact": "contact@green-solutions-group.com · Green Solutions Groupe AIM SA, 46, route de la Condémine, 1475 Forel, Suisse"
+      "contact": "contact@green-solutions-group.com · Green Solutions Groupe AIM SA"
     }
   },
   "senegal": {
@@ -9744,7 +9744,7 @@ export const DOSSIERS: Record<string, Dossier> = {
     "closing": {
       "title": "Dites-nous votre parcelle",
       "body": "Culture, mode d'arrosage, nature du sol, volume d'eau consommé aujourd'hui. Nous revenons avec la combinaison de technologies correspondante, les dosages, et les essais déjà conduits dans des situations comparables.\n\nUn premier échange n'engage à rien.",
-      "contact": "contact@green-solutions-group.com · Green Solutions Groupe AIM SA, 46, route de la Condémine, 1475 Forel, Suisse"
+      "contact": "contact@green-solutions-group.com · Green Solutions Groupe AIM SA"
     }
   },
   "soudan-sud": {
@@ -10101,7 +10101,7 @@ export const DOSSIERS: Record<string, Dossier> = {
     "closing": {
       "title": "Tell us about your plot",
       "body": "Crop, drainage, soil type and how you water today. We come back with the matching combination of technologies, the dosing, and the trials already run in comparable situations.\n\nA first conversation commits you to nothing.",
-      "contact": "contact@green-solutions-group.com · Green Solutions Groupe AIM SA, 46, route de la Condémine, 1475 Forel, Switzerland"
+      "contact": "contact@green-solutions-group.com · Green Solutions Groupe AIM SA"
     }
   },
   "tanzanie": {
@@ -10224,7 +10224,7 @@ export const DOSSIERS: Record<string, Dossier> = {
     "closing": {
       "title": "Un projet adapté à votre exploitation",
       "body": "Indiquez la culture, le type de sol, le système d'irrigation et l'objectif du projet. Green Solutions propose un protocole comparatif et les indicateurs qui guideront la décision.",
-      "contact": "contact@green-solutions-group.com · Green Solutions Groupe AIM SA, 46, route de la Condémine, 1475 Forel, Suisse"
+      "contact": "contact@green-solutions-group.com · Green Solutions Groupe AIM SA"
     }
   },
   "togo": {
@@ -10623,7 +10623,7 @@ export const DOSSIERS: Record<string, Dossier> = {
     "closing": {
       "title": "Dites-nous votre parcelle",
       "body": "Culture, mode d'arrosage, nature du sol, volume d'eau consommé aujourd'hui. Nous revenons avec la combinaison de technologies correspondante, les dosages, et les essais déjà conduits dans des situations comparables.\n\nUn premier échange n'engage à rien.",
-      "contact": "contact@green-solutions-group.com · Green Solutions Groupe AIM SA, 46, route de la Condémine, 1475 Forel, Suisse"
+      "contact": "contact@green-solutions-group.com · Green Solutions Groupe AIM SA"
     }
   },
   "turquie": {
@@ -11015,7 +11015,7 @@ export const DOSSIERS: Record<string, Dossier> = {
     "closing": {
       "title": "Bize parselinizi anlatın",
       "body": "Ürün, sulama yöntemi, toprak yapısı, bugün kullanılan su miktarı. Size uygun teknoloji kombinasyonu, dozajlar ve benzer koşullarda yapılmış denemelerle geri döneriz.\n\nİlk görüşme hiçbir taahhüt gerektirmez.",
-      "contact": "contact@green-solutions-group.com · Green Solutions Groupe AIM SA, 46, route de la Condémine, 1475 Forel, İsviçre"
+      "contact": "contact@green-solutions-group.com · Green Solutions Groupe AIM SA"
     }
   },
   "usa": {
@@ -11369,7 +11369,7 @@ export const DOSSIERS: Record<string, Dossier> = {
     "closing": {
       "title": "Tell us about your field",
       "body": "Crop, irrigation method, soil type, and the water volume you apply today. We come back with the matching combination of technologies, the dosing, and the trials already run in comparable conditions.\n\nA first conversation commits you to nothing.",
-      "contact": "contact@green-solutions-group.com · Green Solutions Groupe AIM SA, 46, route de la Condémine, 1475 Forel, Switzerland"
+      "contact": "contact@green-solutions-group.com · Green Solutions Groupe AIM SA"
     }
   }
 };

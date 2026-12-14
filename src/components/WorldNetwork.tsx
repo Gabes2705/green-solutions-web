@@ -1,16 +1,7 @@
 "use client";
 
-import { useEffect, useRef, useState } from "react";
+import { useEffect, useState } from "react";
 import Image from "next/image";
-import gsap from "gsap";
-import { ScrollTrigger } from "gsap/ScrollTrigger";
-
-if (typeof window !== "undefined") {
-  gsap.registerPlugin(ScrollTrigger);
-}
-
-const HUB = { lat: 46.88, lng: 6.89, label: "Suisse" };
-
 const NODES = [
   { lat: -30.5, lng: 22.9, label: "Afrique du Sud" },
   { lat: 34.0, lng: 9.5, label: "Tunisie" },
@@ -49,8 +40,6 @@ const NODES = [
   { lat: 7.9, lng: -1.0, label: "Ghana" },
   { lat: 30.6, lng: 36.2, label: "Jordanie" },
   { lat: 33.9, lng: 35.9, label: "Liban" },
-  // Ouest de la France : au centre du pays, le point tombait à 9 px de la
-  // Suisse et sa flèche disparaissait sous le point pulsant du départ.
   { lat: 48.1, lng: -1.7, label: "France" },
   { lat: 9.1, lng: 40.5, label: "Éthiopie" },
   { lat: 11.8, lng: 42.6, label: "Djibouti" },
@@ -71,22 +60,6 @@ const NODES = [
 type Point = { x: number; y: number };
 type ProjectedNode = Point & { label: string };
 
-function controlPoint(start: Point, end: Point): Point {
-  return { x: (start.x + end.x) / 2, y: Math.min(start.y, end.y) - 40 };
-}
-
-function curvedPath(start: Point, end: Point) {
-  const c = controlPoint(start, end);
-  return `M ${start.x} ${start.y} Q ${c.x} ${c.y} ${end.x} ${end.y}`;
-}
-
-function arrowTransform(start: Point, end: Point) {
-  const c = controlPoint(start, end);
-  const rawAngle = (Math.atan2(end.y - c.y, end.x - c.x) * 180) / Math.PI;
-  const angle = Math.round(rawAngle * 1000) / 1000;
-  return `translate(${end.x} ${end.y}) rotate(${angle})`;
-}
-
 export default function WorldNetwork({
   ariaLabel,
   countryCountLabel,
@@ -94,9 +67,7 @@ export default function WorldNetwork({
   ariaLabel?: string;
   countryCountLabel?: string;
 }) {
-  const svgRef = useRef<SVGSVGElement | null>(null);
   const [dotsSvg, setDotsSvg] = useState<string | null>(null);
-  const [hubPoint, setHubPoint] = useState<Point | null>(null);
   const [projectedNodes, setProjectedNodes] = useState<ProjectedNode[]>([]);
 
   useEffect(() => {
@@ -120,13 +91,11 @@ export default function WorldNetwork({
         y: (p.y / height) * 400,
       });
 
-      const hubPin = map.getPin({ lat: HUB.lat, lng: HUB.lng });
       const nodes = NODES.map((node) => {
         const pin = map.getPin({ lat: node.lat, lng: node.lng });
         return pin ? { ...toOverlay(pin), label: node.label } : null;
       }).filter((node): node is ProjectedNode => Boolean(node));
 
-      if (hubPin) setHubPoint(toOverlay(hubPin));
       setProjectedNodes(nodes);
 
       const svg = map.getSVG({
@@ -142,52 +111,6 @@ export default function WorldNetwork({
       cancelled = true;
     };
   }, []);
-
-  useEffect(() => {
-    const svg = svgRef.current;
-    if (!svg || !hubPoint || !projectedNodes.length) return;
-
-    const reduceMotion = window.matchMedia(
-      "(prefers-reduced-motion: reduce)"
-    ).matches;
-    const paths = svg.querySelectorAll("path.route");
-    const arrows = svg.querySelectorAll("path.route-arrow");
-    if (reduceMotion || !paths.length) return;
-
-    const ctx = gsap.context(() => {
-      gsap.set(paths, { strokeDasharray: 100, strokeDashoffset: 100 });
-      gsap.set(arrows, { opacity: 0, scale: 0.4, transformOrigin: "0px 0px" });
-
-      const tl = gsap.timeline({
-        repeat: -1,
-        repeatDelay: 3.2,
-        scrollTrigger: {
-          trigger: svg,
-          start: "top 75%",
-          toggleActions: "play pause resume pause",
-        },
-      });
-
-      tl.to(paths, {
-        strokeDashoffset: 0,
-        duration: 1.1,
-        stagger: 0.12,
-        ease: "power2.out",
-      }).to(
-        arrows,
-        {
-          opacity: 1,
-          scale: 1,
-          duration: 0.35,
-          stagger: 0.12,
-          ease: "back.out(2)",
-        },
-        0.85
-      );
-    }, svg);
-
-    return () => ctx.revert();
-  }, [dotsSvg, hubPoint, projectedNodes]);
 
 
   return (
@@ -208,62 +131,11 @@ export default function WorldNetwork({
       )}
 
       <svg
-        ref={svgRef}
         viewBox="0 0 800 400"
         className="world-network-svg"
         role="img"
-        aria-label={ariaLabel || "Carte du réseau Green Solutions dans 53 pays"}
+        aria-label={ariaLabel || "Carte du réseau Green Solutions dans 52 pays"}
       >
-        <defs>
-          <linearGradient id="route-gradient" x1="0%" y1="0%" x2="100%" y2="0%">
-            <stop offset="0%" stopColor="#1D8A96" stopOpacity="0" />
-            <stop offset="12%" stopColor="#1D8A96" stopOpacity="1" />
-            <stop offset="88%" stopColor="#1F8A45" stopOpacity="1" />
-            <stop offset="100%" stopColor="#1F8A45" stopOpacity="0" />
-          </linearGradient>
-        </defs>
-
-        {hubPoint && projectedNodes.map((node) => (
-          <path
-            key={`route-${node.label}`}
-            className="route"
-            d={curvedPath(hubPoint, node)}
-            fill="none"
-            stroke="url(#route-gradient)"
-            strokeWidth="1.1"
-            pathLength={100}
-          />
-        ))}
-
-        {hubPoint && projectedNodes.map((node) => (
-          <g
-            key={`arrow-${node.label}`}
-            transform={arrowTransform(hubPoint, node)}
-          >
-            <path
-              className="route-arrow"
-              d="M -5.5 -3.2 L 0 0 L -5.5 3.2 Z"
-              fill="#1F8A45"
-            />
-          </g>
-        ))}
-
-        {hubPoint && (
-          <>
-            <circle cx={hubPoint.x} cy={hubPoint.y} r="3.2" fill="#1F8A45" />
-            <circle
-              cx={hubPoint.x}
-              cy={hubPoint.y}
-              r="3.2"
-              fill="#1F8A45"
-              opacity="0.5"
-            >
-              <animate attributeName="r" from="3.2" to="12" dur="1.8s" repeatCount="indefinite" />
-              <animate attributeName="opacity" from="0.5" to="0" dur="1.8s" repeatCount="indefinite" />
-            </circle>
-          </>
-        )}
-
         {projectedNodes.map((node, i) => {
           const delay = `${(i % 6) * 0.28}s`;
           return (
