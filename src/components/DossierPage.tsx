@@ -394,7 +394,7 @@ const RESUMES: Record<string, string[]> = {
   grece: ["en", "fr"],
   guadeloupe: ["fr", "en"],
   martinique: ["fr", "en"],
-  "arabie-saoudite": ["en", "fr"],
+  "arabie-saoudite": ["ar", "en", "fr"],
   argentine: ["es", "fr", "en"],
   chili: ["es", "fr", "en"],
   perou: ["es", "fr", "en"],
@@ -405,6 +405,7 @@ const RESUMES: Record<string, string[]> = {
   congo: ["fr", "en"],
   tanzanie: ["fr", "en"],
   libye: ["ar", "en", "fr"],
+  emirats: ["ar", "en", "fr"],
 };
 
 /* Page en arabe, mais dossier complet en anglais : le dossier s'affiche dans sa langue, de gauche à droite. */
@@ -412,7 +413,6 @@ const LANGUE_DU_COMPLET: Record<string, string> = {
   egypte: "en",
   jordanie: "en",
   grece: "en",
-  "arabie-saoudite": "en",
   croatie: "en",
 };
 

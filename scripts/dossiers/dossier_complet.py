@@ -47,7 +47,7 @@ PAYS = {
     "grece": ("Green-Solutions_Greece-Dossier", "en"),
     "guadeloupe": ("Green-Solutions_Dossier-Guadeloupe", "fr"),
     "martinique": ("Green-Solutions_Dossier-Martinique", "fr"),
-    "arabie-saoudite": ("Green-Solutions_Saudi-Arabia-Dossier", "en"),
+    "arabie-saoudite": ("Green-Solutions_Dossier-Arabie-saoudite-AR", "ar"),
     "argentine": ("Green-Solutions_Dossier-Argentine-ES", "es"),
     "chili": ("Green-Solutions_Dossier-Chili-ES", "es"),
     "perou": ("Green-Solutions_Dossier-Perou-ES", "es"),
@@ -58,6 +58,7 @@ PAYS = {
     "congo": ("Green-Solutions_Dossier-Congo", "fr"),
     "tanzanie": ("Green-Solutions_Dossier-Tanzanie", "fr"),
     "libye": ("Green-Solutions_Dossier-Libye-AR", "ar"),
+    "emirats": ("Green-Solutions_Dossier-Emirats-AR", "ar"),
 }
 SOMMAIRE = {"sommaire", "contents", "içindekiler", "índice", "indice", "sumário", "المحتويات", "table des matières"}
 TITRE_SOMMAIRE = {"fr": "Sommaire", "en": "Contents", "es": "Índice", "pt": "Sumário", "tr": "İçindekiler", "ar": "المحتويات"}

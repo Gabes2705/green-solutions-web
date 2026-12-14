@@ -41,7 +41,7 @@ export const QR: Record<Lang, QRTexte> = {
       "n": 2,
       "q": "Qui est derrière l'entreprise, et depuis quand existe-t-elle ?",
       "r": [
-       "L'entreprise est dirigée par Michel-Paul Correa (directeur général), Jean-Michel Foucher (directeur technique), Gabriel Bonnat (directeur stratégie) et Franck Petain (directeur financier). Autour de la direction travaille un réseau d'experts et de référents : Agronomes, chercheurs, spécialistes du Paulownia, ambassadeurs et distributeurs agréés."
+       "L'entreprise est dirigée par Bernard Soset (directeur général), Jean-Michel Foucher (directeur technique), Gabriel Bonnat (directeur stratégie) et Franck Petain (directeur financier). Autour de la direction travaille un réseau d'experts et de référents : Agronomes, chercheurs, spécialistes du Paulownia, ambassadeurs et distributeurs agréés."
       ]
      },
      {
@@ -429,7 +429,7 @@ export const QR: Record<Lang, QRTexte> = {
       "n": 2,
       "q": "Who is behind the company, and how long has it been operating?",
       "r": [
-       "The company is managed by Michel-Paul Correa (Chief Executive Officer), Jean-Michel Foucher (Technical Director), Gabriel Bonnat (Strategy Director) and Franck Petain (Finance Director). Working alongside the management team is a network of experts and contacts: Agronomists, researchers, Paulownia specialists, ambassadors and approved distributors."
+       "The company is managed by Bernard Soset (Chief Executive Officer), Jean-Michel Foucher (Technical Director), Gabriel Bonnat (Strategy Director) and Franck Petain (Finance Director). Working alongside the management team is a network of experts and contacts: Agronomists, researchers, Paulownia specialists, ambassadors and approved distributors."
       ]
      },
      {
@@ -817,7 +817,7 @@ export const QR: Record<Lang, QRTexte> = {
       "n": 2,
       "q": "¿Quién está detrás de la empresa y desde cuándo existe?",
       "r": [
-       "La empresa está dirigida por Michel-Paul Correa (director general), Jean-Michel Foucher (director técnico), Gabriel Bonnat (director de estrategia) y Franck Petain (director financiero). En torno a la dirección trabaja una red de expertos y referentes: Agrónomos, investigadores, especialistas en Paulownia, embajadores y distribuidores autorizados."
+       "La empresa está dirigida por Bernard Soset (director general), Jean-Michel Foucher (director técnico), Gabriel Bonnat (director de estrategia) y Franck Petain (director financiero). En torno a la dirección trabaja una red de expertos y referentes: Agrónomos, investigadores, especialistas en Paulownia, embajadores y distribuidores autorizados."
       ]
      },
      {
@@ -1205,7 +1205,7 @@ export const QR: Record<Lang, QRTexte> = {
       "n": 2,
       "q": "Quem está por detrás da empresa e há quanto tempo existe?",
       "r": [
-       "A empresa é dirigida por Michel-Paul Correa (diretor-geral), Jean-Michel Foucher (diretor técnico), Gabriel Bonnat (diretor de estratégia) e Franck Petain (diretor financeiro). À volta da direção trabalha uma rede de especialistas e referências: Agrónomos, investigadores, especialistas em Paulownia, embaixadores e distribuidores autorizados."
+       "A empresa é dirigida por Bernard Soset (diretor-geral), Jean-Michel Foucher (diretor técnico), Gabriel Bonnat (diretor de estratégia) e Franck Petain (diretor financeiro). À volta da direção trabalha uma rede de especialistas e referências: Agrónomos, investigadores, especialistas em Paulownia, embaixadores e distribuidores autorizados."
       ]
      },
      {
@@ -1593,7 +1593,7 @@ export const QR: Record<Lang, QRTexte> = {
       "n": 2,
       "q": "من يقف وراء الشركة، ومنذ متى وهي قائمة؟",
       "r": [
-       "يدير الشركة Michel-Paul Correa (المدير العام)، وJean-Michel Foucher (المدير التقني)، وGabriel Bonnat (مدير الاستراتيجية)، وFranck Petain (المدير المالي). ويعمل إلى جانب الإدارة شبكة من الخبراء والمرجعيات: مهندسون زراعيون وباحثون ومتخصصون في Paulownia وسفراء وموزعون معتمدون."
+       "يدير الشركة Bernard Soset (المدير العام)، وJean-Michel Foucher (المدير التقني)، وGabriel Bonnat (مدير الاستراتيجية)، وFranck Petain (المدير المالي). ويعمل إلى جانب الإدارة شبكة من الخبراء والمرجعيات: مهندسون زراعيون وباحثون ومتخصصون في Paulownia وسفراء وموزعون معتمدون."
       ]
      },
      {
@@ -1981,7 +1981,7 @@ export const QR: Record<Lang, QRTexte> = {
       "n": 2,
       "q": "谁在经营这家公司，公司成立多久了？",
       "r": [
-       "公司由Michel-Paul Correa（总经理）、Jean-Michel Foucher（技术总监）、Gabriel Bonnat（战略总监）和Franck Petain（财务总监）领导。管理团队周围有由专家和专业顾问组成的网络：农艺师、研究人员、Paulownia专家、大使和授权经销商。"
+       "公司由Bernard Soset（总经理）、Jean-Michel Foucher（技术总监）、Gabriel Bonnat（战略总监）和Franck Petain（财务总监）领导。管理团队周围有由专家和专业顾问组成的网络：农艺师、研究人员、Paulownia专家、大使和授权经销商。"
       ]
      },
      {
@@ -2369,7 +2369,7 @@ export const QR: Record<Lang, QRTexte> = {
       "n": 2,
       "q": "Siapa di balik perusahaan ini, dan sejak kapan perusahaan ini berdiri?",
       "r": [
-       "Perusahaan dipimpin oleh Michel-Paul Correa (direktur utama), Jean-Michel Foucher (direktur teknis), Gabriel Bonnat (direktur strategi) dan Franck Petain (direktur keuangan). Di sekitar manajemen bekerja jaringan ahli dan narahubung: Agronom, peneliti, spesialis Paulownia, duta dan distributor resmi."
+       "Perusahaan dipimpin oleh Bernard Soset (direktur utama), Jean-Michel Foucher (direktur teknis), Gabriel Bonnat (direktur strategi) dan Franck Petain (direktur keuangan). Di sekitar manajemen bekerja jaringan ahli dan narahubung: Agronom, peneliti, spesialis Paulownia, duta dan distributor resmi."
       ]
      },
      {
@@ -2757,7 +2757,7 @@ export const QR: Record<Lang, QRTexte> = {
       "n": 2,
       "q": "Wer steht hinter dem Unternehmen, und seit wann besteht es?",
       "r": [
-       "Das Unternehmen wird von Michel-Paul Correa (Generaldirektor), Jean-Michel Foucher (Technischer Direktor), Gabriel Bonnat (Strategiedirektor) und Franck Petain (Finanzdirektor) geleitet. Rund um die Geschäftsleitung arbeitet ein Netzwerk aus Experten und Ansprechpartnern: Agronomen, Forschern, Paulownia-Spezialisten, Botschaftern und zugelassenen Vertriebspartnern."
+       "Das Unternehmen wird von Bernard Soset (Generaldirektor), Jean-Michel Foucher (Technischer Direktor), Gabriel Bonnat (Strategiedirektor) und Franck Petain (Finanzdirektor) geleitet. Rund um die Geschäftsleitung arbeitet ein Netzwerk aus Experten und Ansprechpartnern: Agronomen, Forschern, Paulownia-Spezialisten, Botschaftern und zugelassenen Vertriebspartnern."
       ]
      },
      {
@@ -3145,7 +3145,7 @@ export const QR: Record<Lang, QRTexte> = {
       "n": 2,
       "q": "Chi c'è dietro l'azienda e da quando esiste?",
       "r": [
-       "L'azienda è guidata da Michel-Paul Correa (direttore generale), Jean-Michel Foucher (direttore tecnico), Gabriel Bonnat (direttore strategico) e Franck Petain (direttore finanziario). Attorno alla direzione opera una rete di esperti e referenti: Agronomi, ricercatori, specialisti del Paulownia, ambasciatori e distributori autorizzati."
+       "L'azienda è guidata da Bernard Soset (direttore generale), Jean-Michel Foucher (direttore tecnico), Gabriel Bonnat (direttore strategico) e Franck Petain (direttore finanziario). Attorno alla direzione opera una rete di esperti e referenti: Agronomi, ricercatori, specialisti del Paulownia, ambasciatori e distributori autorizzati."
       ]
      },
      {
@@ -3533,7 +3533,7 @@ export const QR: Record<Lang, QRTexte> = {
       "n": 2,
       "q": "Ποιος βρίσκεται πίσω από την εταιρεία και από πότε υπάρχει;",
       "r": [
-       "Η εταιρεία διευθύνεται από τους Michel-Paul Correa (γενικό διευθυντή), Jean-Michel Foucher (τεχνικό διευθυντή), Gabriel Bonnat (διευθυντή στρατηγικής) και Franck Petain (οικονομικό διευθυντή). Γύρω από τη διεύθυνση εργάζεται ένα δίκτυο ειδικών και συνεργατών: Γεωπόνοι, ερευνητές, ειδικοί του Paulownia, πρεσβευτές και εγκεκριμένοι διανομείς."
+       "Η εταιρεία διευθύνεται από τους Bernard Soset (γενικό διευθυντή), Jean-Michel Foucher (τεχνικό διευθυντή), Gabriel Bonnat (διευθυντή στρατηγικής) και Franck Petain (οικονομικό διευθυντή). Γύρω από τη διεύθυνση εργάζεται ένα δίκτυο ειδικών και συνεργατών: Γεωπόνοι, ερευνητές, ειδικοί του Paulownia, πρεσβευτές και εγκεκριμένοι διανομείς."
       ]
      },
      {
@@ -3921,7 +3921,7 @@ export const QR: Record<Lang, QRTexte> = {
       "n": 2,
       "q": "Şirketin arkasında kimler var ve ne zamandan beri faaliyet gösteriyor?",
       "r": [
-       "Şirketin yönetiminde Michel-Paul Correa (genel müdür), Jean-Michel Foucher (teknik direktör), Gabriel Bonnat (strateji direktörü) ve Franck Petain (mali işler direktörü) bulunur. Yönetimin çevresinde uzmanlar ve referans kişilerden oluşan bir ağ çalışır: Ziraat mühendisleri, araştırmacılar, Paulownia uzmanları, elçiler ve yetkili dağıtıcılar."
+       "Şirketin yönetiminde Bernard Soset (genel müdür), Jean-Michel Foucher (teknik direktör), Gabriel Bonnat (strateji direktörü) ve Franck Petain (mali işler direktörü) bulunur. Yönetimin çevresinde uzmanlar ve referans kişilerden oluşan bir ağ çalışır: Ziraat mühendisleri, araştırmacılar, Paulownia uzmanları, elçiler ve yetkili dağıtıcılar."
       ]
      },
      {
@@ -4309,7 +4309,7 @@ export const QR: Record<Lang, QRTexte> = {
       "n": 2,
       "q": "Kto stoi za firmą i od kiedy ona istnieje?",
       "r": [
-       "Firmą kierują Michel-Paul Correa (dyrektor generalny), Jean-Michel Foucher (dyrektor techniczny), Gabriel Bonnat (dyrektor ds. strategii) i Franck Petain (dyrektor finansowy). Wokół kierownictwa działa sieć ekspertów i specjalistów: Agronomów, naukowców, specjalistów od Paulownia, ambasadorów i autoryzowanych dystrybutorów."
+       "Firmą kierują Bernard Soset (dyrektor generalny), Jean-Michel Foucher (dyrektor techniczny), Gabriel Bonnat (dyrektor ds. strategii) i Franck Petain (dyrektor finansowy). Wokół kierownictwa działa sieć ekspertów i specjalistów: Agronomów, naukowców, specjalistów od Paulownia, ambasadorów i autoryzowanych dystrybutorów."
       ]
      },
      {
@@ -4697,7 +4697,7 @@ export const QR: Record<Lang, QRTexte> = {
       "n": 2,
       "q": "Tko stoji iza tvrtke i od kada postoji?",
       "r": [
-       "Tvrtku vode Michel-Paul Correa (glavni direktor), Jean-Michel Foucher (tehnički direktor), Gabriel Bonnat (direktor strategije) i Franck Petain (financijski direktor). Uz upravu djeluje mreža stručnjaka i savjetnika: Agronomi, istraživači, stručnjaci za Paulowniju, ambasadori i ovlašteni distributeri."
+       "Tvrtku vode Bernard Soset (glavni direktor), Jean-Michel Foucher (tehnički direktor), Gabriel Bonnat (direktor strategije) i Franck Petain (financijski direktor). Uz upravu djeluje mreža stručnjaka i savjetnika: Agronomi, istraživači, stručnjaci za Paulowniju, ambasadori i ovlašteni distributeri."
       ]
      },
      {
@@ -5085,7 +5085,7 @@ export const QR: Record<Lang, QRTexte> = {
       "n": 2,
       "q": "Qui hi ha darrere de l'empresa i des de quan existeix?",
       "r": [
-       "L'empresa està dirigida per Michel-Paul Correa (director general), Jean-Michel Foucher (director tècnic), Gabriel Bonnat (director d'estratègia) i Franck Petain (director financer). Al voltant de la direcció treballa una xarxa d'experts i referents: Agrònoms, investigadors, especialistes en Paulownia, ambaixadors i distribuïdors autoritzats."
+       "L'empresa està dirigida per Bernard Soset (director general), Jean-Michel Foucher (director tècnic), Gabriel Bonnat (director d'estratègia) i Franck Petain (director financer). Al voltant de la direcció treballa una xarxa d'experts i referents: Agrònoms, investigadors, especialistes en Paulownia, ambaixadors i distribuïdors autoritzats."
       ]
      },
      {

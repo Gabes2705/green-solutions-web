@@ -23,6 +23,7 @@ export const DOSSIER_LANGS: Record<string, string> = {
   "croatie": "hr",
   "djibouti": "fr",
   "egypte": "ar",
+  "emirats": "ar",
   "espagne": "es",
   "ethiopie": "en",
   "france": "fr",
