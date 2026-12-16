@@ -1,5 +1,5 @@
 import type { MetadataRoute } from "next";
-import { DOSSIER_LANGS } from "@/lib/dossiers-index";
+import { DOSSIER_AUTRES_LANGS, DOSSIER_LANGS } from "@/lib/dossiers-index";
 import { ESSAIS } from "@/lib/essais";
 import { LANGUES_ESSAIS } from "@/lib/essais-i18n";
 import { LANGUES_TOMATE } from "@/lib/tomate-i18n";
@@ -80,12 +80,16 @@ export default function sitemap(): MetadataRoute.Sitemap {
   // is listed once, under that language, rather than thirteen times: the South
   // African dossier is English wherever you reach it, and claiming a German
   // version would be claiming a translation that does not exist.
+  // A few countries also have their page in a second language (Uganda in
+  // English and French): each real version is listed.
   Object.entries(DOSSIER_LANGS).forEach(([pays, lang]) => {
-    urls.push({
-      url: `${SITE_URL}/${lang}/dossiers/${pays}`,
-      lastModified: now,
-      changeFrequency: "monthly",
-      priority: 0.7,
+    [lang, ...(DOSSIER_AUTRES_LANGS[pays] ?? [])].forEach((l) => {
+      urls.push({
+        url: `${SITE_URL}/${l}/dossiers/${pays}`,
+        lastModified: now,
+        changeFrequency: "monthly",
+        priority: 0.7,
+      });
     });
   });
 

@@ -38,6 +38,7 @@ export const DOSSIER_LANGS: Record<string, string> = {
   "martinique": "fr",
   "mauritanie": "fr",
   "oman": "en",
+  "ouganda": "en",
   "perou": "es",
   "portugal": "pt",
   "rdc": "fr",
@@ -49,8 +50,18 @@ export const DOSSIER_LANGS: Record<string, string> = {
   "usa": "en"
 };
 
-/** L'adresse de la page d'un pays, ou null s'il n'a qu'un PDF. */
-export function dossierHref(slug: string): string | null {
+/** Les langues supplémentaires de la page d'un pays, quand elle en a. */
+export const DOSSIER_AUTRES_LANGS: Record<string, string[]> = {
+  "ouganda": [
+    "fr"
+  ]
+};
+
+/** L'adresse de la page d'un pays, ou null s'il n'a qu'un PDF. Avec la langue
+ * du site, la page s'ouvre dans cette langue quand elle y existe. */
+export function dossierHref(slug: string, langueSite?: string): string | null {
   const langue = DOSSIER_LANGS[slug];
-  return langue ? `/${langue}/dossiers/${slug}` : null;
+  if (!langue) return null;
+  const choisie = langueSite && DOSSIER_AUTRES_LANGS[slug]?.includes(langueSite) ? langueSite : langue;
+  return `/${choisie}/dossiers/${slug}`;
 }

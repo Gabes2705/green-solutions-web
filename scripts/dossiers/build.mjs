@@ -187,6 +187,7 @@ if (arg) {
       ? readdirSync(join(here, "pays"))
           .filter((f) => f.endsWith(".mjs"))
           .map((f) => f.replace(/\.mjs$/, ""))
+          .filter((f) => !f.includes("."))   // <pays>.<langue>.mjs : page en deuxième langue, pas un dossier à part
       : arg.split(",");
 
   let ok = 0;
