@@ -404,6 +404,7 @@ const RESUMES: Record<string, string[]> = {
   rdc: ["fr", "en"],
   congo: ["fr", "en"],
   tanzanie: ["fr", "en"],
+  ouganda: ["en", "fr"],
   libye: ["ar", "en", "fr"],
   emirats: ["ar", "en", "fr"],
 };
@@ -451,11 +452,26 @@ const NOM_LANGUE: Record<string, string> = {
   tr: "Türkçe",
 };
 
+/* Lien vers la même page dans une autre langue, écrit dans la langue de cette page. */
+const LIBELLE_VERSION: Record<string, string> = {
+  fr: "Lire cette page en français",
+  en: "Read this page in English",
+};
+
 /**
  * `complet` : le dossier Word publié, converti en HTML (scripts/dossiers/dossier_complet.py).
  * Quand il existe, il remplace les blocs résumés : la page montre tout le travail.
+ * `versions` : la même page dans ses autres langues, quand le pays en a (l'Ouganda en anglais et en français).
  */
-export default function DossierPage({ dossier, complet }: { dossier: Dossier; complet?: string | null }) {
+export default function DossierPage({
+  dossier,
+  complet,
+  versions = [],
+}: {
+  dossier: Dossier;
+  complet?: string | null;
+  versions?: { langue: string; href: string }[];
+}) {
   const { cover } = dossier;
   const rtl = dossier.langue === "ar";
   const photographe = distributeur(dossier);
@@ -524,6 +540,21 @@ export default function DossierPage({ dossier, complet }: { dossier: Dossier; co
                   lang={langue}
                 >
                   {(langue === "pt" && dossier.locale === "pt-PT" ? PT_PT.resume : LIBELLE_RESUME[langue]) ?? LIBELLE_RESUME.en} · {NOM_LANGUE[langue] ?? langue}
+                </a>
+              ))}
+            </div>
+          )}
+          {versions.length > 0 && (
+            <div className="dossier-resumes">
+              {versions.map(({ langue, href }) => (
+                <a
+                  key={langue}
+                  className="dossier-pdf dossier-resume btn-3d btn-3d-light"
+                  href={href}
+                  hrefLang={langue}
+                  lang={langue}
+                >
+                  {LIBELLE_VERSION[langue] ?? NOM_LANGUE[langue] ?? langue}
                 </a>
               ))}
             </div>

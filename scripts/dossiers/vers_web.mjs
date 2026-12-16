@@ -131,19 +131,27 @@ function cartes(bloc) {
   };
 }
 
-const slugs = readdirSync(join(ici, "pays"))
+/* pays/<slug>.mjs : la page du pays, dans la langue de son marché.
+ * pays/<slug>.<langue>.mjs : la même page dans une deuxième langue, quand
+ * Gabriel la demande (l'Ouganda en anglais et en français, 16/12/2026). Elle
+ * partage les photos du pays ; son dossier complet est <slug>.<langue>.html. */
+const fichiersPays = readdirSync(join(ici, "pays"))
   .filter((f) => f.endsWith(".mjs"))
   .map((f) => f.replace(/\.mjs$/, ""))
   .sort();
+const slugs = fichiersPays.filter((f) => !f.includes("."));
+const autresVersions = fichiersPays.filter((f) => f.includes("."));
 
-const dossiers = {};
-for (const slug of slugs) {
-  const spec = (await import(`./pays/${slug}.mjs`)).default;
-  const complementPath = join(ici, "complements", `${slug}.mjs`);
+async function charger(nom) {
+  const spec = (await import(`./pays/${nom}.mjs`)).default;
+  const complementPath = join(ici, "complements", `${nom}.mjs`);
   const plus = existsSync(complementPath)
-    ? (await import(`./complements/${slug}.mjs`)).default
+    ? (await import(`./complements/${nom}.mjs`)).default
     : {};
+  return { spec, plus };
+}
 
+function entree(slug, spec, plus) {
   const { nombre, credits } = photosInstallees(slug);
 
   /* Un dossier complet par langue, pour les pays qui en ont. Il remplace alors
@@ -153,7 +161,7 @@ for (const slug of slugs) {
     href: `/documents/countries/dossiers/${fichier}.pdf`,
   }));
 
-  dossiers[slug] = {
+  return {
     slug,
     locale: spec.locale,
     langue: spec.locale.slice(0, 2),
@@ -187,6 +195,23 @@ for (const slug of slugs) {
       contact: spec.closing.contact ?? null,
     },
   };
+}
+
+const dossiers = {};
+for (const slug of slugs) {
+  const { spec, plus } = await charger(slug);
+  dossiers[slug] = entree(slug, spec, plus);
+}
+
+/* Les deuxièmes langues : { slug: { langue: dossier } }. */
+const autres = {};
+for (const nom of autresVersions) {
+  const [slug] = nom.split(".");
+  if (!dossiers[slug]) throw new Error(`pays/${nom}.mjs sans pays/${slug}.mjs`);
+  const { spec, plus } = await charger(nom);
+  const version = entree(slug, spec, plus);
+  if (version.langue === dossiers[slug].langue) throw new Error(`pays/${nom}.mjs : même langue que pays/${slug}.mjs`);
+  (autres[slug] ??= {})[version.langue] = version;
 }
 
 const entete = `/**
@@ -292,6 +317,17 @@ const sortie = `${entete}${JSON.stringify(dossiers, null, 2)};
 
 /** Les pays qui ont un dossier rédigé, dans l'ordre alphabétique de leur clé. */
 export const DOSSIER_SLUGS = Object.keys(DOSSIERS);
+
+/** La même page dans une deuxième langue, pour les pays qui en ont une : { slug: { langue: dossier } }. */
+export const DOSSIERS_AUTRES: Record<string, Record<string, Dossier>> = ${JSON.stringify(autres, null, 2)};
+
+/** La page d'un pays dans une langue donnée, ou null si elle n'existe pas dans cette langue. */
+export function dossierEnLangue(slug: string, langue: string): Dossier | null {
+  const principal = DOSSIERS[slug];
+  if (!principal) return null;
+  if (principal.langue === langue) return principal;
+  return DOSSIERS_AUTRES[slug]?.[langue] ?? null;
+}
 `;
 
 mkdirSync(join(RACINE, "src/lib"), { recursive: true });
@@ -304,6 +340,7 @@ writeFileSync(join(RACINE, "src/lib/dossiers.ts"), sortie, "utf8");
  * dossiers entiers à chaque visiteur. Cet index-ci ne porte que le
  * slug et la langue. */
 const index = Object.fromEntries(slugs.map((s) => [s, dossiers[s].langue]));
+const indexAutres = Object.fromEntries(Object.entries(autres).map(([s, v]) => [s, Object.keys(v).sort()]));
 const sortieIndex = `/**
  * Les pays qui ont une page de dossier, et la langue de cette page.
  *
@@ -317,13 +354,19 @@ const sortieIndex = `/**
 
 export const DOSSIER_LANGS: Record<string, string> = ${JSON.stringify(index, null, 2)};
 
-/** L'adresse de la page d'un pays, ou null s'il n'a qu'un PDF. */
-export function dossierHref(slug: string): string | null {
+/** Les langues supplémentaires de la page d'un pays, quand elle en a. */
+export const DOSSIER_AUTRES_LANGS: Record<string, string[]> = ${JSON.stringify(indexAutres, null, 2)};
+
+/** L'adresse de la page d'un pays, ou null s'il n'a qu'un PDF. Avec la langue
+ * du site, la page s'ouvre dans cette langue quand elle y existe. */
+export function dossierHref(slug: string, langueSite?: string): string | null {
   const langue = DOSSIER_LANGS[slug];
-  return langue ? \`/\${langue}/dossiers/\${slug}\` : null;
+  if (!langue) return null;
+  const choisie = langueSite && DOSSIER_AUTRES_LANGS[slug]?.includes(langueSite) ? langueSite : langue;
+  return \`/\${choisie}/dossiers/\${slug}\`;
 }
 `;
 writeFileSync(join(RACINE, "src/lib/dossiers-index.ts"), sortieIndex, "utf8");
 
-console.log(`dossiers.ts généré : ${slugs.length} pays — ${slugs.join(", ")}`);
+console.log(`dossiers.ts généré : ${slugs.length} pays — ${slugs.join(", ")}${autresVersions.length ? ` ; deuxièmes langues : ${autresVersions.join(", ")}` : ""}`);
 console.log("dossiers-index.ts généré : slug → langue");

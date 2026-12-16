@@ -62,7 +62,7 @@ export default function CountryStudies() {
               // quelle que soit la langue du site : c'est là que sont les
               // boutons de téléchargement. Les autres gardent la visionneuse.
               href={
-                dossierHref(item.slug) ??
+                dossierHref(item.slug, language) ??
                 `/${language}/etudes?file=${encodeURIComponent(item.href)}&name=${encodeURIComponent(item.country)}`
               }
               className="country-item"

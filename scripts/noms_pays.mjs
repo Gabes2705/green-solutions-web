@@ -60,6 +60,7 @@ const ISO = {
   rdc: "CD",
   congo: "CG",
   tanzanie: "TZ",
+  ouganda: "UG",
   libye: "LY",
   emirats: "AE",
 };

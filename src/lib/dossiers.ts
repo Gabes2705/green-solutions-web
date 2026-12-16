@@ -8896,6 +8896,129 @@ export const DOSSIERS: Record<string, Dossier> = {
       "contact": "contact@green-solutions-group.com · Green Solutions Groupe AIM SA"
     }
   },
+  "ouganda": {
+    "slug": "ouganda",
+    "locale": "en-UG",
+    "langue": "en",
+    "pdf": null,
+    "telechargements": [
+      {
+        "langue": "en",
+        "href": "/documents/countries/dossiers/ouganda-en.pdf"
+      },
+      {
+        "langue": "fr",
+        "href": "/documents/countries/dossiers/ouganda-fr.pdf"
+      }
+    ],
+    "photos": 5,
+    "credits": [
+      {
+        "titre": "Rice Fields1.jpg",
+        "auteur": "Dixon099",
+        "licence": "CC BY-SA 4.0",
+        "source": "commons"
+      },
+      {
+        "titre": "A tree infront of a green tea estate in Kyamuhunga in Bushenyi District in western Uganda.jpg",
+        "auteur": "BalukuBrian",
+        "licence": "CC BY-SA 4.0",
+        "source": "commons"
+      },
+      {
+        "titre": "A lady currying a banana on the head from the farm. 03.jpg",
+        "auteur": "Denis kasozi",
+        "licence": "CC BY 4.0",
+        "source": "commons"
+      },
+      {
+        "titre": "Coffee farmers harvesting coffee.jpg",
+        "auteur": "Jameswasswa",
+        "licence": "CC BY-SA 4.0",
+        "source": "commons"
+      },
+      {
+        "titre": "Calm Reflections.jpg",
+        "auteur": "ArmUp media",
+        "licence": "CC BY-SA 4.0",
+        "source": "commons"
+      }
+    ],
+    "cover": {
+      "eyebrow": "COUNTRY DOSSIER",
+      "title": "Uganda",
+      "officiel": "REPUBLIC OF UGANDA",
+      "lieu": "Kampala",
+      "subtitle": "Water, climate, fertilisers and crops: A national study and a study of each of the 15 sub-regions.\nPotential benefits of our products and external trade."
+    },
+    "chiffres": {
+      "kicker": "UGANDA IN FIGURES",
+      "title": "Farming that depends on rain",
+      "items": [
+        {
+          "value": "11,140 ha",
+          "label": "Equipped for irrigation in 2024 (FAOSTAT)"
+        },
+        {
+          "value": "2.69 M ha",
+          "label": "Of cooking bananas (matooke) harvested in 2024, the main crop (FAOSTAT)"
+        },
+        {
+          "value": "51.38 M",
+          "label": "Inhabitants in 2025 (World Bank)"
+        },
+        {
+          "value": "15",
+          "label": "Sub-regions studied one by one"
+        }
+      ],
+      "note": "In most of the country there are two rainy seasons, from March to May and from September to November. In the north and north-east they merge into a single season from April to October. Almost every harvest depends on rain."
+    },
+    "contrainte": null,
+    "stress": {
+      "kicker": "DROUGHT AND WATER STRESS",
+      "title": "Pressure is rising, but risk remains local",
+      "type": "bar",
+      "series": [
+        {
+          "name": "Global index of drought number and duration",
+          "labels": [
+            "1980–1999",
+            "Since 2000"
+          ],
+          "values": [
+            100,
+            129
+          ]
+        }
+      ],
+      "reading": {
+        "head": "Two indicators, not a shortcut",
+        "body": "Worldwide, the number and duration of droughts have risen by 29% since 2000 compared with the two previous decades.\n\nWater stress measures something different: withdrawals as a share of renewable resources available after environmental needs. This global signal is therefore not a country forecast; it must be read alongside local rainfall, aquifers, seasons and uses."
+      }
+    },
+    "usages": null,
+    "economie": null,
+    "productions": null,
+    "filieres": [],
+    "solutions": null,
+    "economies": null,
+    "regions": null,
+    "deploiement": null,
+    "risques": null,
+    "sources": [
+      "World Bank (WDI) and FAO (FAOSTAT): Population, water, land, crops, fertilisers and trade.",
+      "NASA POWER and PVGIS: Climate of each of the 15 sub-regions.",
+      "Ministry of Water and Environment (National Irrigation Policy, 2017), WITS (UNCTAD TRAINS), PwC and the Agricultural Chemicals (Control) Act of 2006.",
+      "UNCCD, Drought in Numbers 2022: number and duration of droughts, +29% since 2000 versus 1980–1999.",
+      "UN-Water / FAO AQUASTAT, SDG indicator 6.4.2: definition and thresholds of water stress."
+    ],
+    "closing": {
+      "title": "A project suited to your farm",
+      "body": "Tell us the crop, the soil type, the irrigation system and the aim of the project. Green Solutions proposes a comparative protocol and the indicators that will guide the decision.",
+      "contact": "contact@green-solutions-group.com · Green Solutions Groupe AIM SA"
+    }
+  },
   "perou": {
     "slug": "perou",
     "locale": "es-PE",
@@ -11376,3 +11499,140 @@ export const DOSSIERS: Record<string, Dossier> = {
 
 /** Les pays qui ont un dossier rédigé, dans l'ordre alphabétique de leur clé. */
 export const DOSSIER_SLUGS = Object.keys(DOSSIERS);
+
+/** La même page dans une deuxième langue, pour les pays qui en ont une : { slug: { langue: dossier } }. */
+export const DOSSIERS_AUTRES: Record<string, Record<string, Dossier>> = {
+  "ouganda": {
+    "fr": {
+      "slug": "ouganda",
+      "locale": "fr-UG",
+      "langue": "fr",
+      "pdf": null,
+      "telechargements": [
+        {
+          "langue": "fr",
+          "href": "/documents/countries/dossiers/ouganda-fr.pdf"
+        },
+        {
+          "langue": "en",
+          "href": "/documents/countries/dossiers/ouganda-en.pdf"
+        }
+      ],
+      "photos": 5,
+      "credits": [
+        {
+          "titre": "Rice Fields1.jpg",
+          "auteur": "Dixon099",
+          "licence": "CC BY-SA 4.0",
+          "source": "commons"
+        },
+        {
+          "titre": "A tree infront of a green tea estate in Kyamuhunga in Bushenyi District in western Uganda.jpg",
+          "auteur": "BalukuBrian",
+          "licence": "CC BY-SA 4.0",
+          "source": "commons"
+        },
+        {
+          "titre": "A lady currying a banana on the head from the farm. 03.jpg",
+          "auteur": "Denis kasozi",
+          "licence": "CC BY 4.0",
+          "source": "commons"
+        },
+        {
+          "titre": "Coffee farmers harvesting coffee.jpg",
+          "auteur": "Jameswasswa",
+          "licence": "CC BY-SA 4.0",
+          "source": "commons"
+        },
+        {
+          "titre": "Calm Reflections.jpg",
+          "auteur": "ArmUp media",
+          "licence": "CC BY-SA 4.0",
+          "source": "commons"
+        }
+      ],
+      "cover": {
+        "eyebrow": "DOSSIER PAYS",
+        "title": "Ouganda",
+        "officiel": "RÉPUBLIQUE DE L'OUGANDA",
+        "lieu": "Kampala",
+        "subtitle": "Eau, climat, engrais et cultures : Étude nationale et étude de chacune des 15 sous-régions.\nBénéfices potentiels de nos produits et échanges extérieurs."
+      },
+      "chiffres": {
+        "kicker": "L'OUGANDA EN CHIFFRES",
+        "title": "Une agriculture de pluie",
+        "items": [
+          {
+            "value": "11 140 ha",
+            "label": "Équipés pour l'irrigation en 2024 (FAOSTAT)"
+          },
+          {
+            "value": "2,69 M ha",
+            "label": "De bananes à cuire (matooke) récoltés en 2024, la première culture (FAOSTAT)"
+          },
+          {
+            "value": "51,38 M",
+            "label": "D'habitants en 2025 (Banque mondiale)"
+          },
+          {
+            "value": "15",
+            "label": "Sous-régions étudiées une à une"
+          }
+        ],
+        "note": "Dans la plus grande partie du pays, il y a deux saisons des pluies : De mars à mai et de septembre à novembre. Au nord et au nord-est, elles se rejoignent en une seule saison d'avril à octobre. Presque toutes les récoltes dépendent de la pluie."
+      },
+      "contrainte": null,
+      "stress": {
+        "kicker": "SÉCHERESSE ET STRESS HYDRIQUE",
+        "title": "La pression augmente, mais le risque se lit localement",
+        "type": "bar",
+        "series": [
+          {
+            "name": "Indice mondial du nombre et de la durée des sécheresses",
+            "labels": [
+              "1980–1999",
+              "Depuis 2000"
+            ],
+            "values": [
+              100,
+              129
+            ]
+          }
+        ],
+        "reading": {
+          "head": "Deux indicateurs, pas un raccourci",
+          "body": "À l’échelle mondiale, le nombre et la durée des sécheresses ont augmenté de 29 % depuis 2000 par rapport aux deux décennies précédentes.\n\nLe stress hydrique mesure autre chose : les prélèvements rapportés aux ressources renouvelables disponibles après les besoins environnementaux. Ce signal mondial n’est donc pas une prévision nationale ; il doit être confronté aux pluies, aux nappes, aux saisons et aux usages locaux."
+        }
+      },
+      "usages": null,
+      "economie": null,
+      "productions": null,
+      "filieres": [],
+      "solutions": null,
+      "economies": null,
+      "regions": null,
+      "deploiement": null,
+      "risques": null,
+      "sources": [
+        "Banque mondiale (WDI) et FAO (FAOSTAT) : Population, eau, terres, cultures, engrais et commerce.",
+        "NASA POWER et PVGIS : Climat de chacune des 15 sous-régions.",
+        "Ministère de l'Eau et de l'Environnement (politique nationale d'irrigation, 2017), WITS (CNUCED TRAINS), PwC et loi de 2006 sur le contrôle des produits chimiques agricoles.",
+        "UNCCD, Drought in Numbers 2022 : nombre et durée des sécheresses, +29 % depuis 2000 par rapport à 1980–1999.",
+        "ONU-Eau / FAO AQUASTAT, indicateur ODD 6.4.2 : définition et seuils du stress hydrique."
+      ],
+      "closing": {
+        "title": "Un projet adapté à votre exploitation",
+        "body": "Indiquez la culture, le type de sol, le système d'irrigation et l'objectif du projet. Green Solutions propose un protocole comparatif et les indicateurs qui guideront la décision.",
+        "contact": "contact@green-solutions-group.com · Green Solutions Groupe AIM SA"
+      }
+    }
+  }
+};
+
+/** La page d'un pays dans une langue donnée, ou null si elle n'existe pas dans cette langue. */
+export function dossierEnLangue(slug: string, langue: string): Dossier | null {
+  const principal = DOSSIERS[slug];
+  if (!principal) return null;
+  if (principal.langue === langue) return principal;
+  return DOSSIERS_AUTRES[slug]?.[langue] ?? null;
+}

@@ -415,6 +415,7 @@ const OFFICIELS = new Set([
   "ethiopie",
   "djibouti",
   "tanzanie",
+  "ouganda",
   "libye",
 ]);
 

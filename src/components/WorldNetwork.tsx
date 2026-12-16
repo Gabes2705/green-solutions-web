@@ -55,6 +55,7 @@ const NODES = [
   { lat: -3.0, lng: 23.5, label: "République démocratique du Congo" },
   { lat: -6.4, lng: 34.9, label: "Tanzanie" },
   { lat: 27.0, lng: 17.5, label: "Libye" },
+  { lat: 1.4, lng: 32.4, label: "Ouganda" },
 ];
 
 type Point = { x: number; y: number };
@@ -134,7 +135,7 @@ export default function WorldNetwork({
         viewBox="0 0 800 400"
         className="world-network-svg"
         role="img"
-        aria-label={ariaLabel || "Carte du réseau Green Solutions dans 52 pays"}
+        aria-label={ariaLabel || "Carte du réseau Green Solutions dans 53 pays"}
       >
         {projectedNodes.map((node, i) => {
           const delay = `${(i % 6) * 0.28}s`;
