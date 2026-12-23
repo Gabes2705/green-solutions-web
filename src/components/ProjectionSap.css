@@ -1,0 +1,25 @@
+/* Projection des SAP agricoles, page EVERGREEN® & ECOSORB®. */
+.psap { margin-top: 4.5em; padding-top: 3em; border-top: 1px solid var(--hairline); scroll-margin-top: 84px; }
+.psap-kicker { margin: 0; font-size: 0.85rem; font-weight: 600; letter-spacing: 0.14em; text-transform: uppercase; color: var(--gold); }
+.psap h2 { margin: 0.3em 0 0.6em; font-family: var(--font-display); font-size: clamp(1.7rem, 3.4vw, 2.4rem); line-height: 1.15; }
+.psap p { line-height: 1.65; }
+.psap-figure { margin: 1.8em 0; }
+.psap-figure svg { display: block; width: 100%; height: auto; font-family: var(--font-numeric); font-size: 15px; fill: var(--muted); }
+.psap-figure figcaption { margin-top: 0.6em; font-size: 0.85rem; color: var(--muted); }
+.psap-grille { stroke: var(--hairline); }
+.psap-zone { fill: rgba(31, 138, 69, 0.14); }
+.psap-passe { fill: none; stroke: var(--navy); stroke-width: 3; }
+.psap-haut, .psap-bas { stroke: var(--leaf-light); stroke-width: 1.5; }
+.psap-centre { stroke: var(--leaf-strong); stroke-width: 3; stroke-dasharray: 8 6; }
+.psap-fort { font-weight: 700; fill: var(--ink); }
+.psap-cartes { display: grid; grid-template-columns: repeat(auto-fit, minmax(210px, 1fr)); gap: 1rem; margin: 0 0 1.5em; padding: 0; list-style: none; }
+.psap-cartes li { padding: 1.2em 1.3em; background: #fff; border: 1px solid var(--hairline); border-top: 4px solid var(--leaf-light); border-radius: 14px; }
+.psap-cartes .psap-carte-centre { border-top-color: var(--leaf-strong); }
+.psap-cartes h3 { margin: 0; font-size: 1rem; }
+.psap-cartes p { margin: 0.35em 0 0; font-size: 0.92rem; }
+.psap-cartes .psap-valeur { font-family: var(--font-numeric); font-size: 2rem; line-height: 1.1; }
+.psap-cartes .psap-unite { font-size: 0.8rem; color: var(--muted); }
+.psap-cartes .psap-pente { font-weight: 700; color: var(--gold); }
+.psap-avis { padding: 1em 1.2em; font-size: 0.9rem; background: var(--bg-mid); border-radius: 12px; }
+/* Le graphique se réduit avec l'écran : sur téléphone, les chiffres grossissent d'autant. */
+@media (max-width: 600px) { .psap-figure svg { font-size: 22px; } }

@@ -9,6 +9,7 @@ import EcofertUree from "@/components/EcofertUree";
 import WaterVitalAlgues from "@/components/WaterVitalAlgues";
 import WaterVitalMais from "@/components/WaterVitalMais";
 import WaterVitalFiches from "@/components/WaterVitalFiches";
+import ProjectionSap from "@/components/ProjectionSap";
 import { algues } from "@/lib/water-vital-algues-i18n";
 import { mais } from "@/lib/water-vital-mais-i18n";
 import { fiches } from "@/lib/water-vital-fiches";
@@ -254,6 +255,8 @@ export default function TechnologyPageClient() {
         })}
 
         {id === "retention-eau" && <EvergreenTomate langue={language} />}
+
+        {id === "retention-eau" && <ProjectionSap langue={language} />}
 
         {id === "fertilisation" && <EcofertUree langue={language} />}
 
