@@ -1,0 +1,73 @@
+/* Les SAP par secteur et par culture, page EVERGREEN® & ECOSORB®.
+   --sap et --sap-ombre : la couleur du secteur et la tranche de ses boutons. */
+.sap { margin-top: 4.5em; padding-top: 3em; border-top: 1px solid var(--hairline); }
+.sap h2 { margin: 0 0 0.5em; font-family: var(--font-display); font-size: clamp(1.7rem, 3.4vw, 2.4rem); line-height: 1.15; }
+.sap p { line-height: 1.65; }
+.sap-saut { display: flex; width: fit-content; align-items: center; min-height: 48px; margin: 0 0 2em; padding: 0.8em 1.6em; border-radius: 999px; font-weight: 700; text-decoration: none; }
+
+.sap button { font: inherit; cursor: pointer; transition: transform 0.15s ease, box-shadow 0.15s ease, filter 0.15s ease; }
+.sap button:focus-visible { outline: 3px solid var(--ink); outline-offset: 3px; }
+
+/* Les cinq grands boutons en relief. Le bouton choisi est enfoncé. */
+.sap-secteurs { display: grid; grid-template-columns: repeat(5, minmax(0, 1fr)); gap: 1rem; margin: 1.8em 0 1.6em; }
+.sap-secteur {
+  display: flex; flex-direction: column; align-items: center; padding: 0 0 1em; overflow: hidden;
+  color: #fff; text-align: center; background: var(--sap); border: 0; border-radius: 18px;
+  box-shadow: inset 0 1px 0 rgba(255, 255, 255, 0.4), 0 8px 0 var(--sap-ombre), 0 18px 24px -8px rgba(20, 40, 25, 0.5);
+}
+.sap-secteur img { width: 100%; height: auto; aspect-ratio: 16 / 10; object-fit: cover; }
+.sap-secteur:hover { filter: brightness(1.08); transform: translateY(-2px); }
+.sap-secteur:active,
+.sap-secteur[aria-pressed="true"] {
+  transform: translateY(6px);
+  box-shadow: 0 2px 0 var(--sap-ombre), 0 0 0 4px #fff, 0 0 0 8px var(--sap);
+}
+.sap-nom { display: flex; align-items: center; min-height: 2.6em; margin: 0.6em 0.6em 0; font-size: 1.05rem; font-weight: 700; line-height: 1.2; }
+.sap-chiffre { font-family: var(--font-numeric); font-size: 2.1rem; font-weight: 700; line-height: 1.2; }
+.sap-petit { padding: 0 0.5em; font-size: 0.88rem; line-height: 1.45; }
+
+/* Le détail du secteur choisi : ses cultures, puis l'évolution. */
+.sap-panneau {
+  display: grid; grid-template-columns: minmax(0, 2fr) minmax(0, 3fr); gap: 2rem; padding: 1.6rem;
+  background: #fff; border: 1px solid var(--hairline); border-top: 6px solid var(--sap); border-radius: 18px;
+}
+.sap-cultures { display: flex; flex-direction: column; gap: 0.85rem; }
+.sap-culture {
+  display: flex; justify-content: space-between; align-items: center; gap: 1em; min-height: 48px; padding: 0.55em 1.1em;
+  color: var(--ink); text-align: start; background: linear-gradient(180deg, #fff, #eef3ea); border: 1px solid var(--sap); border-radius: 12px;
+  box-shadow: inset 0 1px 0 #fff, 0 4px 0 var(--sap), 0 9px 12px -5px rgba(20, 40, 25, 0.35);
+}
+.sap-culture strong { font-family: var(--font-numeric); font-size: 1.25rem; white-space: nowrap; }
+.sap-culture:hover { transform: translateY(-1px); }
+.sap-culture:active,
+.sap-culture[aria-pressed="true"] { color: #fff; background: var(--sap); transform: translateY(3px); box-shadow: 0 1px 0 var(--sap-ombre); }
+
+.sap-detail h3 { margin: 0; font-size: 1.3rem; }
+.sap-detail .sap-gros { margin: 0.1em 0 0; text-align: start; }
+.sap-gros strong { font-family: var(--font-numeric); font-size: 3rem; line-height: 1.1; color: var(--sap); }
+.sap-detail .sap-gain { margin: 0; font-weight: 700; color: var(--sap); }
+.sap-detail figure { margin: 1.2em 0 0; }
+.sap-detail figcaption { margin-top: 0.7em; font-size: 0.88rem; color: #55635b; }
+.sap-graphe { display: flex; align-items: flex-end; gap: 6px; height: 262px; }
+.sap-colonne { display: flex; flex: 1 1 0; flex-direction: column; align-items: center; min-width: 0; }
+.sap-barre { width: 100%; background: var(--sap); border-radius: 5px 5px 0 0; transition: height 0.35s ease; }
+.sap-valeur { margin-bottom: 3px; font-size: 0.75rem; white-space: nowrap; }
+.sap-annee { margin-top: 5px; font-size: 0.8rem; }
+
+@media (max-width: 1000px) {
+  .sap-secteurs { grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 1.3rem 1rem; }
+  .sap-panneau { grid-template-columns: minmax(0, 1fr); }
+}
+@media (max-width: 700px) {
+  .sap-secteurs { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .sap-secteur:last-child { grid-column: 1 / -1; }
+  .sap-secteur:last-child img { aspect-ratio: 16 / 5; }
+  .sap-chiffre { font-size: 1.8rem; }
+  .sap-panneau { padding: 1.1rem; }
+  /* Onze colonnes étroites : on n'écrit que le début, le milieu et la fin. */
+  .sap-colonne:not(:nth-child(5n + 1)) :is(.sap-valeur, .sap-annee) { visibility: hidden; }
+  .sap-graphe { gap: 4px; }
+}
+@media (prefers-reduced-motion: reduce) {
+  .sap button, .sap-barre { transition: none; }
+}

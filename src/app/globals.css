@@ -2702,6 +2702,30 @@ body li {
   height: 100%;
 }
 
+.route {
+  stroke: #1D8A96;
+  stroke-width: 0.8;
+  opacity: 0.45;
+}
+.route-flux {
+  stroke: #1F8A45;
+  stroke-width: 1.8;
+  stroke-linecap: round;
+  stroke-dasharray: 14 100;
+  stroke-dashoffset: 14;
+  animation: route-flux 3.6s linear infinite;
+}
+@keyframes route-flux {
+  to {
+    stroke-dashoffset: -100;
+  }
+}
+@media (prefers-reduced-motion: reduce) {
+  .route-flux {
+    animation: none;
+  }
+}
+
 .world-network-count {
   position: absolute;
   top: 18px;

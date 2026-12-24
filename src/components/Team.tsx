@@ -18,7 +18,7 @@ function initials(name: string) {
 // reorder or append a title (e.g. zh's "Mohamed Hajlaoui 教授") that would
 // otherwise break an exact-string lookup.
 const PHOTOS_BY_SURNAME: [RegExp, string][] = [
-  [/correa/i, "michel-paul-correa"],
+  [/soset/i, "bernard-soset"],
   [/foucher/i, "jean-michel-foucher"],
   [/bonnat/i, "gabriel-bonnat"],
   [/petain|pétain/i, "franck-petain"],

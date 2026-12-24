@@ -10,9 +10,11 @@ import WaterVitalAlgues from "@/components/WaterVitalAlgues";
 import WaterVitalMais from "@/components/WaterVitalMais";
 import WaterVitalFiches from "@/components/WaterVitalFiches";
 import ProjectionSap from "@/components/ProjectionSap";
+import SapSecteurs from "@/components/SapSecteurs";
 import { algues } from "@/lib/water-vital-algues-i18n";
 import { mais } from "@/lib/water-vital-mais-i18n";
 import { fiches } from "@/lib/water-vital-fiches";
+import { TEXTES as SAP } from "@/lib/sap-secteurs";
 
 const TECH_IMAGES: Record<string, { hero: string; gallery: string[] }> = {
   "retention-eau": {
@@ -176,6 +178,12 @@ export default function TechnologyPageClient() {
           </ul>
         </Reveal>
 
+        {id === "retention-eau" && (
+          <a href="#secteurs" className="btn-3d btn-3d-light sap-saut">
+            {(SAP[language] ?? SAP.fr).jump} ↓
+          </a>
+        )}
+
         {id === "eau-restructuree" && (
           <div className="wv-sauts">
             <a href="#mais-ensilage" className="field-tests-cta">
@@ -255,6 +263,8 @@ export default function TechnologyPageClient() {
         })}
 
         {id === "retention-eau" && <EvergreenTomate langue={language} />}
+
+        {id === "retention-eau" && <SapSecteurs langue={language} />}
 
         {id === "retention-eau" && <ProjectionSap langue={language} />}
 
