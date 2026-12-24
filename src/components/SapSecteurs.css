@@ -5,6 +5,8 @@
 .sap p { line-height: 1.65; }
 .sap-saut { display: flex; width: fit-content; align-items: center; min-height: 48px; margin: 0 0 2em; padding: 0.8em 1.6em; border-radius: 999px; font-weight: 700; text-decoration: none; }
 
+.sap-excel { display: flex; width: fit-content; align-items: center; min-height: 48px; margin: 1.8em auto 0; padding: 0.8em 1.6em; border-radius: 999px; font-weight: 700; text-align: center; text-decoration: none; }
+
 .sap button { font: inherit; cursor: pointer; transition: transform 0.15s ease, box-shadow 0.15s ease, filter 0.15s ease; }
 .sap button:focus-visible { outline: 3px solid var(--ink); outline-offset: 3px; }
 

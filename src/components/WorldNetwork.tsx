@@ -3,9 +3,9 @@
 import { useEffect, useState } from "react";
 import Image from "next/image";
 
-// Départ de toutes les flèches. La France est le 53e pays du réseau : elle
-// n'est donc pas répétée dans NODES.
-const HUB = { lat: 47.2, lng: 2.4, label: "France" };
+// Départ de toutes les flèches : la Suisse. Ce n'est qu'un point de départ,
+// il n'est pas compté dans les 53 pays du réseau (NODES).
+const HUB = { lat: 46.88, lng: 6.89 };
 
 const NODES = [
   { lat: -30.5, lng: 22.9, label: "Afrique du Sud" },
@@ -45,6 +45,9 @@ const NODES = [
   { lat: 7.9, lng: -1.0, label: "Ghana" },
   { lat: 30.6, lng: 36.2, label: "Jordanie" },
   { lat: 33.9, lng: 35.9, label: "Liban" },
+  // Ouest de la France : au centre du pays, le point serait caché par le
+  // point pulsant du départ.
+  { lat: 48.1, lng: -1.7, label: "France" },
   { lat: 9.1, lng: 40.5, label: "Éthiopie" },
   { lat: 11.8, lng: 42.6, label: "Djibouti" },
   { lat: 29.3, lng: 47.5, label: "Koweït" },
@@ -161,7 +164,7 @@ export default function WorldNetwork({
         aria-label={ariaLabel || "Carte du réseau Green Solutions dans 53 pays"}
       >
         {/* La flèche reste toujours visible ; un trait vif la parcourt sans
-            arrêt, de la France vers le pays (animation dans globals.css). */}
+            arrêt, du départ vers le pays (animation dans globals.css). */}
         {hubPoint && projectedNodes.map((node, i) => (
           <g key={`route-${node.label}`} fill="none">
             <path className="route" d={curvedPath(hubPoint, node)} />

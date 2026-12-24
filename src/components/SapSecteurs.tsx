@@ -117,6 +117,11 @@ export default function SapSecteurs({ langue }: { langue: string }) {
             </figure>
           </div>
         </div>
+
+        {/* Libellé dans la langue du fichier, comme les dossiers. */}
+        <a href="/documents/sap-agriculture-2016-2026.xlsx" className="btn-3d btn-3d-light sap-excel" lang="fr" dir="ltr" download>
+          Télécharger le fichier Excel · Français
+        </a>
       </section>
     </Reveal>
   );
