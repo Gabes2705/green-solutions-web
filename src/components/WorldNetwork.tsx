@@ -2,6 +2,11 @@
 
 import { useEffect, useState } from "react";
 import Image from "next/image";
+
+// Départ de toutes les flèches : la Suisse. Ce n'est qu'un point de départ,
+// il n'est pas compté dans les 53 pays du réseau (NODES).
+const HUB = { lat: 46.88, lng: 6.89 };
+
 const NODES = [
   { lat: -30.5, lng: 22.9, label: "Afrique du Sud" },
   { lat: 34.0, lng: 9.5, label: "Tunisie" },
@@ -40,6 +45,8 @@ const NODES = [
   { lat: 7.9, lng: -1.0, label: "Ghana" },
   { lat: 30.6, lng: 36.2, label: "Jordanie" },
   { lat: 33.9, lng: 35.9, label: "Liban" },
+  // Ouest de la France : au centre du pays, le point serait caché par le
+  // point pulsant du départ.
   { lat: 48.1, lng: -1.7, label: "France" },
   { lat: 9.1, lng: 40.5, label: "Éthiopie" },
   { lat: 11.8, lng: 42.6, label: "Djibouti" },
@@ -61,6 +68,22 @@ const NODES = [
 type Point = { x: number; y: number };
 type ProjectedNode = Point & { label: string };
 
+function controlPoint(start: Point, end: Point): Point {
+  return { x: (start.x + end.x) / 2, y: Math.min(start.y, end.y) - 40 };
+}
+
+function curvedPath(start: Point, end: Point) {
+  const c = controlPoint(start, end);
+  return `M ${start.x} ${start.y} Q ${c.x} ${c.y} ${end.x} ${end.y}`;
+}
+
+function arrowTransform(start: Point, end: Point) {
+  const c = controlPoint(start, end);
+  const rawAngle = (Math.atan2(end.y - c.y, end.x - c.x) * 180) / Math.PI;
+  const angle = Math.round(rawAngle * 1000) / 1000;
+  return `translate(${end.x} ${end.y}) rotate(${angle})`;
+}
+
 export default function WorldNetwork({
   ariaLabel,
   countryCountLabel,
@@ -69,6 +92,7 @@ export default function WorldNetwork({
   countryCountLabel?: string;
 }) {
   const [dotsSvg, setDotsSvg] = useState<string | null>(null);
+  const [hubPoint, setHubPoint] = useState<Point | null>(null);
   const [projectedNodes, setProjectedNodes] = useState<ProjectedNode[]>([]);
 
   useEffect(() => {
@@ -92,11 +116,13 @@ export default function WorldNetwork({
         y: (p.y / height) * 400,
       });
 
+      const hubPin = map.getPin({ lat: HUB.lat, lng: HUB.lng });
       const nodes = NODES.map((node) => {
         const pin = map.getPin({ lat: node.lat, lng: node.lng });
         return pin ? { ...toOverlay(pin), label: node.label } : null;
       }).filter((node): node is ProjectedNode => Boolean(node));
 
+      if (hubPin) setHubPoint(toOverlay(hubPin));
       setProjectedNodes(nodes);
 
       const svg = map.getSVG({
@@ -137,6 +163,49 @@ export default function WorldNetwork({
         role="img"
         aria-label={ariaLabel || "Carte du réseau Green Solutions dans 53 pays"}
       >
+        {/* La flèche reste toujours visible ; un trait vif la parcourt sans
+            arrêt, du départ vers le pays (animation dans globals.css). */}
+        {hubPoint && projectedNodes.map((node, i) => (
+          <g key={`route-${node.label}`} fill="none">
+            <path className="route" d={curvedPath(hubPoint, node)} />
+            <path
+              className="route-flux"
+              d={curvedPath(hubPoint, node)}
+              pathLength={100}
+              style={{ animationDelay: `${-(i % 9) * 0.4}s` }}
+            />
+          </g>
+        ))}
+
+        {hubPoint && projectedNodes.map((node) => (
+          <g
+            key={`arrow-${node.label}`}
+            transform={arrowTransform(hubPoint, node)}
+          >
+            <path
+              className="route-arrow"
+              d="M -5.5 -3.2 L 0 0 L -5.5 3.2 Z"
+              fill="#1F8A45"
+            />
+          </g>
+        ))}
+
+        {hubPoint && (
+          <>
+            <circle cx={hubPoint.x} cy={hubPoint.y} r="3.2" fill="#1F8A45" />
+            <circle
+              cx={hubPoint.x}
+              cy={hubPoint.y}
+              r="3.2"
+              fill="#1F8A45"
+              opacity="0.5"
+            >
+              <animate attributeName="r" from="3.2" to="12" dur="1.8s" repeatCount="indefinite" />
+              <animate attributeName="opacity" from="0.5" to="0" dur="1.8s" repeatCount="indefinite" />
+            </circle>
+          </>
+        )}
+
         {projectedNodes.map((node, i) => {
           const delay = `${(i % 6) * 0.28}s`;
           return (
